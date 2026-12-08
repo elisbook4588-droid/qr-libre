@@ -102,6 +102,8 @@ internal fun HistoryScreen(
     onOpenNotificationSettings: () -> Unit,
     onOpenApps: () -> Unit,
     onOpenSettings: () -> Unit,
+    onOpenQr: (() -> Unit)? = null,
+    onOpenHistory: (() -> Unit)? = null,
 ) {
     val context = LocalContext.current
     val db = remember { CapturesDb.get(context) }
@@ -253,8 +255,15 @@ internal fun HistoryScreen(
     ) {
         item {
             val settingsLabel = stringResource(R.string.settings_open)
+            val home = tab == HistoryTab.TODAY
+            val headerInk = if (home) QrLibreColors.BrandOnBlue else MaterialTheme.colorScheme.onSurface
+            val headerSecondary = if (home) QrLibreColors.BrandOnBlue else MaterialTheme.colorScheme.onSurfaceVariant
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = if (home) Modifier.fillMaxWidth()
+                    .clip(MaterialTheme.shapes.large)
+                    .background(QrLibreColors.BrandBlue)
+                    .padding(horizontal = 16.dp, vertical = 14.dp)
+                else Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.Top,
             ) {
                 Column(
@@ -262,20 +271,14 @@ internal fun HistoryScreen(
                     verticalArrangement = Arrangement.spacedBy(4.dp),
                 ) {
                     Text(
-                        text = stringResource(
-                            if (tab == HistoryTab.ALL) {
-                                R.string.history_headline_history
-                            } else {
-                                R.string.history_headline
-                            },
-                        ),
+                        text = if (home) "ENVAX Pay" else stringResource(R.string.history_headline_history),
                         style = MaterialTheme.typography.headlineLarge,
-                        color = MaterialTheme.colorScheme.onSurface,
+                        color = headerInk,
                     )
                     Text(
                         text = stringResource(R.string.history_note),
                         style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        color = headerSecondary,
                     )
                     if (tab == HistoryTab.TODAY) {
                         val latest = todayCredits?.maxOfOrNull { it.epochMs }
@@ -301,7 +304,7 @@ internal fun HistoryScreen(
                         Text(
                             text = label,
                             style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            color = headerSecondary,
                         )
                     }
                 }
@@ -334,7 +337,7 @@ internal fun HistoryScreen(
                     Icon(
                         painter = painterResource(R.drawable.ic_settings),
                         contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onSurface,
+                        tint = headerInk,
                         modifier = Modifier.size(24.dp),
                     )
                 }
@@ -397,6 +400,19 @@ internal fun HistoryScreen(
                         onOpenApps = onOpenApps,
                         onOpenNotificationSettings = onOpenNotificationSettings,
                     )
+                }
+            }
+        }
+
+        if (tab == HistoryTab.TODAY && onOpenQr != null && onOpenHistory != null) {
+            item {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    HomeAction(R.drawable.ic_qr, stringResource(R.string.nav_qr), onOpenQr, Modifier.weight(1f))
+                    HomeAction(R.drawable.ic_list, stringResource(R.string.nav_history), onOpenHistory, Modifier.weight(1f))
+                    HomeAction(R.drawable.ic_settings, stringResource(R.string.settings_open), onOpenSettings, Modifier.weight(1f))
                 }
             }
         }
@@ -1001,3 +1017,29 @@ private fun classifyCapture(capture: Capture): NoticeKind =
 
 private fun formatTimestamp(epochMs: Long): String =
     SimpleDateFormat("HH:mm dd/MM", Locale.getDefault()).format(Date(epochMs))
+
+/** Real shortcuts only; no placeholder routes or financial state. */
+@Composable
+private fun HomeAction(
+    icon: Int,
+    label: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(
+        modifier = modifier
+            .clip(MaterialTheme.shapes.medium)
+            .clickable(onClick = onClick)
+            .padding(horizontal = 4.dp, vertical = 8.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        Box(
+            modifier = Modifier.size(52.dp).clip(CircleShape).background(QrLibreColors.LimeSoft),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(painterResource(icon), contentDescription = null, tint = QrLibreColors.BrandBlue, modifier = Modifier.size(25.dp))
+        }
+        Text(label, style = MaterialTheme.typography.labelMedium, color = QrLibreColors.Text, textAlign = TextAlign.Center)
+    }
+}

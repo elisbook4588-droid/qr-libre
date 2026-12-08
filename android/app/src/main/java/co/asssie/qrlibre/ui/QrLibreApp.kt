@@ -275,6 +275,8 @@ internal fun QrLibreApp(
                                 onOpenNotificationSettings = onOpenNotificationSettings,
                                 onOpenApps = { dest = Dest.APPS },
                                 onOpenSettings = { dest = gearDestination(target) },
+                                onOpenQr = { rootTab = RootTab.QR },
+                                onOpenHistory = { rootTab = RootTab.HISTORIAL },
                             )
 
                             // "Historial" is the stored evidence list, every
