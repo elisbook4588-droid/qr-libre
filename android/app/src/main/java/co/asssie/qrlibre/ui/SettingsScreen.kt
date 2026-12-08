@@ -53,6 +53,7 @@ import co.asssie.qrlibre.data.exportFileName
 import co.asssie.qrlibre.data.parseImport
 import co.asssie.qrlibre.pairing.pairingSummary
 import co.asssie.qrlibre.speaker.SpeakerService
+import co.asssie.qrlibre.speaker.VoicePreferences
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -70,6 +71,9 @@ internal fun SettingsScreen(
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    val voicePrefs = remember(context) { VoicePreferences(context) }
+    var repeatCount by remember { mutableStateOf(voicePrefs.count) }
+    var repeatGap by remember { mutableStateOf(voicePrefs.seconds) }
     val version by CaptureEvents.version.collectAsStateWithLifecycle()
     // Read on entry, so returning from Emparejamiento shows the current role
     // and peer. Leaving Settings drops this state with the composition.
@@ -242,6 +246,20 @@ internal fun SettingsScreen(
                         SpeakerService.reconcile(context)
                     },
                 )
+                SettingsDivider()
+            }
+            if (!BuildConfig.LITE) {
+                SettingsRow(title = "Cantidad de anuncios", detail = "$repeatCount veces · toca para cambiar", onClick = {
+                    val choices = listOf(1, 2, 3, 5)
+                    repeatCount = choices[(choices.indexOf(repeatCount)+1)%choices.size]
+                    voicePrefs.count = repeatCount
+                })
+                SettingsDivider()
+                SettingsRow(title = "Intervalo entre anuncios", detail = "$repeatGap segundos después de la voz · toca para cambiar", onClick = {
+                    val choices = listOf(3, 5, 10, 15, 30)
+                    repeatGap = choices[(choices.indexOf(repeatGap)+1)%choices.size]
+                    voicePrefs.seconds = repeatGap
+                })
                 SettingsDivider()
             }
             SettingsRow(

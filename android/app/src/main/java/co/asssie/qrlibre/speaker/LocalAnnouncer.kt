@@ -1,6 +1,8 @@
 package co.asssie.qrlibre.speaker
 
 import co.asssie.qrlibre.pairing.CaptureMessage
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -29,9 +31,17 @@ object LocalAnnouncer {
     /** The last stored capture with its package, or null when nothing was published. */
     val lastNotice: StateFlow<LocalNotice?> = _lastNotice.asStateFlow()
 
+    private val queue = Channel<LocalNotice>(Channel.UNLIMITED)
+    internal val notices = queue.receiveAsFlow()
+    private var active = false
+    @Synchronized internal fun activate() { while (queue.tryReceive().isSuccess) {} ; active = true }
+    @Synchronized internal fun deactivate() { active = false; while (queue.tryReceive().isSuccess) {} }
+
     /** Publishes [message]; called only after the row exists in the table. */
-    fun publish(packageName: String, message: CaptureMessage) {
-        _lastNotice.value = LocalNotice(packageName, message)
+    @Synchronized fun publish(packageName: String, message: CaptureMessage) {
+        val notice = LocalNotice(packageName, message)
+        _lastNotice.value = notice
+        if (active) queue.trySend(notice)
     }
 
     /** Drops the last notice, so a later service start does not replay it. */

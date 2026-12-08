@@ -101,9 +101,8 @@ class QrLibreNotificationListener : NotificationListenerService() {
                     packageName = sourcePackage,
                     providerVerified = providerVerified,
                 )
-                broadcastCapture(message)
                 // Only a row that exists reaches the local voice, and only
-                // after the Bluetooth send. The policy check happens at the
+                // before the Bluetooth send. The policy check happens at the
                 // decision point so a peer recorded in the middle of pairing
                 // cannot let this phone sound while the speaker also does.
                 val pairing = PairingStore(this)
@@ -116,6 +115,7 @@ class QrLibreNotificationListener : NotificationListenerService() {
                 if (announceHere && providerVerified) {
                     LocalAnnouncer.publish(sourcePackage, message)
                 }
+                broadcastCapture(message)
             }
         } catch (error: Exception) {
             // A listener must never crash the notification pipeline.

@@ -85,6 +85,13 @@ class SpeakerService : Service() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
 
     private var tts: TextToSpeech? = null
+    @Volatile private var voiceReady = false
+    private val voice by lazy {
+        VoiceWorker(scope, { tts }, { voiceReady }, VoicePreferences(this)) {
+            playCue()
+            try { delay(LocalCue.SPEECH_DELAY_MS) } finally { releaseTone() }
+        }
+    }
 
     /** The last message announced, so a replayed state does not speak twice. */
     private var spokenKey: String? = null
@@ -113,6 +120,7 @@ class SpeakerService : Service() {
     override fun onCreate() {
         super.onCreate()
         createChannel()
+        voice.start()
         initTextToSpeech()
         store.observe(storeListener)
         applyModes()
@@ -130,6 +138,7 @@ class SpeakerService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        if (intent?.action == "co.asssie.qrlibre.SILENCE_REPEATS") voice.silenceRepeats()
         // A role change or a settings toggle can arrive while the service is
         // already running, so the mode is re-read before deciding to stay.
         applyModes()
@@ -165,6 +174,8 @@ class SpeakerService : Service() {
 
     override fun onDestroy() {
         store.stopObserving(storeListener)
+        LocalAnnouncer.deactivate()
+        voice.close()
         scope.cancel()
         speakerJob = null
         localJob = null
@@ -221,6 +232,10 @@ class SpeakerService : Service() {
             displayBonded = store.displayAddress() != null,
         )
 
+        if (wantSpeaker != speakerMode || wantLocal != localMode) {
+            voice.reset()
+            stopCue()
+        }
         if (wantSpeaker != speakerMode) {
             speakerMode = wantSpeaker
             speakerJob?.cancel()
@@ -240,6 +255,7 @@ class SpeakerService : Service() {
             if (wantLocal) {
                 startLocalMode()
             } else {
+                LocalAnnouncer.deactivate()
                 // Leaving local mode, e.g. because a speaker just paired, must
                 // not let a queued cue sound after the delegation.
                 stopCue()
@@ -272,10 +288,9 @@ class SpeakerService : Service() {
         // Same rule as the speaker side: a notice stored before this mode
         // started is not replayed now.
         spokenKey = null
-        LocalAnnouncer.lastNotice.value?.let { spokenKey = keyOf(it.message) }
+        LocalAnnouncer.activate()
         localJob = scope.launch {
-            LocalAnnouncer.lastNotice.collect { notice ->
-                if (notice == null) return@collect
+            LocalAnnouncer.notices.collect { notice ->
                 val key = keyOf(notice.message)
                 if (key == spokenKey) return@collect
                 spokenKey = key
@@ -348,7 +363,11 @@ class SpeakerService : Service() {
             Intent(this, MainActivity::class.java),
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
         )
+        val silence = PendingIntent.getService(this, 1,
+            Intent(this, SpeakerService::class.java).setAction("co.asssie.qrlibre.SILENCE_REPEATS"),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         return NotificationCompat.Builder(this, CHANNEL_ID)
+            .addAction(R.drawable.ic_bell, "Silenciar repeticiones", silence)
             .setSmallIcon(R.drawable.ic_bell)
             .setContentTitle(strings.title)
             .setContentText(text)
@@ -421,6 +440,8 @@ class SpeakerService : Service() {
                 }
                 val engine = tts ?: return@TextToSpeech
                 applyVoiceLanguage(engine)
+                voice.attach(engine)
+                voiceReady = true
                 Log.d(TAG, "voice ready")
             }
         } catch (_: Exception) {
@@ -458,8 +479,7 @@ class SpeakerService : Service() {
     private fun announceFrame(frame: CaptureFrame) {
         val announcement = speakerAnnouncement(frame, speechStrings())
         val text = announcement.text ?: return
-        stopCue()
-        speak(frame.id, text)
+        voice.offer(frame.id, text, false)
     }
 
     /**
@@ -473,22 +493,8 @@ class SpeakerService : Service() {
      */
     private fun announceLocal(notice: LocalNotice) {
         val announcement = localAnnouncement(notice.packageName, notice.message, speechStrings())
-        stopCue()
         val text = announcement.text ?: return
-        if (!announcement.cue) {
-            speak(notice.message.id, text)
-            return
-        }
-
-        playCue()
-        cueJob = scope.launch {
-            delay(LocalCue.SPEECH_DELAY_MS)
-            speak(notice.message.id, text)
-            // The tone ends before the voice; release its audio track once the
-            // cue is over instead of holding it until the next notice.
-            delay(LocalCue.TONE_MS.toLong())
-            releaseTone()
-        }
+        voice.offer(notice.message.id, text, announcement.cue)
     }
 
     /** Drops a queued sentence, stops the tone and cancels any vibration. */
@@ -577,30 +583,6 @@ class SpeakerService : Service() {
      * A missing engine stays silent, and the message is still shown. The status
      * log is emitted once per accepted utterance, never the text itself.
      */
-    private fun speak(id: Long, text: String) {
-        val engine = tts
-        if (engine == null) {
-            Log.d(TAG, "speak skipped: no engine")
-            return
-        }
-        val result = try {
-            engine.speak(
-                text,
-                TextToSpeech.QUEUE_FLUSH,
-                null,
-                "$UTTERANCE_ID-$id",
-            )
-        } catch (_: Exception) {
-            TextToSpeech.ERROR
-        }
-        if (result == TextToSpeech.ERROR) {
-            Log.d(TAG, "speak failed for notice $id")
-        } else {
-            // Status only: the notice text itself never reaches the log.
-            Log.d(TAG, "speaking notice $id")
-        }
-    }
-
     companion object {
         private const val TAG = "QrLibreSpeakerService"
         private const val CHANNEL_ID = "speaker_foreground"
