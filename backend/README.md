@@ -20,3 +20,6 @@ Aplicar ambos SQL en entorno Supabase de pruebas con PostgreSQL 15+; ejecutar ba
 5. Android local-first, sincronización/outbox, PWA con Auth y permisos reales; pruebas E2E y publicación.
  
 Las cuentas se mantienen por workspace; compartir la misma cuenta física entre espacios requiere otro modelo de vínculo y privacidad, no se implementó aún. Las obligaciones son visibles a roles operativos del mismo espacio según política inicial; refinar por sede, cliente y permisos de negocio. No afirmar disponibilidad de saldo real. No habilitar billing ni CI.
+
+## Actualización incremento 02
+La migración 003 añade asignaciones posteriores, lectura por RPC y revocación. Ver INCREMENTO-02.md; los pendientes anteriores sobre esas tres funciones están parcialmente resueltos en código, no verificados en PostgreSQL.
