@@ -24,25 +24,28 @@ import co.asssie.qrlibre.R
  * constructs its [Color] values from this single source.
  */
 internal object QrLibreColorValues {
-    const val Page = 0xFFF7F7F7L
+    const val Page = 0xFFF6F8FCL
     const val Card = 0xFFFFFFFFL
-    const val Elevated = 0xFFF0F0F0L
-    const val Divider = 0xFFE7E7E7L
-    const val Lime = 0xFFCFFF2EL
-    const val OnLime = 0xFF121212L
-    const val Green = 0xFF1F7A3DL
+    const val Elevated = 0xFFEDF2F8L
+    const val Divider = 0xFFDFE7F0L
+    const val BrandBlue = 0xFF1550A5L
+    const val BrandOnBlue = Card
+    // Legacy accent names retained for source compatibility.
+    const val Lime = 0xFFDCE9FBL
+    const val OnLime = 0xFF16458BL
+    const val Green = 0xFF137344L
     const val Warning = 0xFF8A5A00L
     const val Danger = 0xFFC62828L
     const val DangerText = 0xFFC62828L
-    const val Text = 0xFF121212L
-    const val Muted = 0xFF6B6B6BL
-    const val SwitchOff = 0xFFDEDEDEL
+    const val Text = 0xFF14243AL
+    const val Muted = 0xFF53647AL
+    const val SwitchOff = 0xFFCBD5E1L
 
     /**
      * The active daily-total card is no longer lime: it is a white card with a
      * hairline border, so both tokens point at the neutral pair.
      */
-    const val LimeSoft = 0xFFF1FFC4L
+    const val LimeSoft = 0xFFEAF2FFL
     const val HeroSurface = Card
     const val HeroInk = Text
 
@@ -51,10 +54,12 @@ internal object QrLibreColorValues {
      * never a body-text colour on the light page, so this is a readable grey
      * with roughly 10:1 over white.
      */
-    const val CodeText = 0xFF3D3D3DL
+    const val CodeText = 0xFF34465DL
 }
 
 internal object QrLibreColors {
+    val BrandBlue = Color(QrLibreColorValues.BrandBlue)
+    val BrandOnBlue = Color(QrLibreColorValues.BrandOnBlue)
     val Page = Color(QrLibreColorValues.Page)
     val Card = Color(QrLibreColorValues.Card)
     val Elevated = Color(QrLibreColorValues.Elevated)
@@ -85,8 +90,8 @@ private val GeistFamily = FontFamily(
 )
 
 internal val QrLibreLightColors = lightColorScheme(
-    primary = QrLibreColors.Lime,
-    onPrimary = QrLibreColors.OnLime,
+    primary = QrLibreColors.BrandBlue,
+    onPrimary = QrLibreColors.BrandOnBlue,
     primaryContainer = QrLibreColors.Lime,
     onPrimaryContainer = QrLibreColors.OnLime,
     inversePrimary = QrLibreColors.Lime,
@@ -239,6 +244,7 @@ private val QrLibreShapes = Shapes(
     small = RoundedCornerShape(percent = 50),
     medium = RoundedCornerShape(20.dp),
     large = RoundedCornerShape(24.dp),
+    extraLarge = RoundedCornerShape(32.dp),
 )
 
 /** Technical text: capture bodies, package names and other machine output. */

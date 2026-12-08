@@ -52,7 +52,7 @@ internal fun QrLibreBottomBar(
             modifier = Modifier
                 .fillMaxWidth()
                 .height(60.dp)
-                .shadow(elevation = 12.dp, shape = FloatingShape, clip = false)
+                .shadow(elevation = 4.dp, shape = FloatingShape, clip = false)
                 .background(MaterialTheme.colorScheme.surface, FloatingShape)
                 .border(1.dp, QrLibreColors.Divider, FloatingShape)
                 .selectableGroup(),
@@ -97,8 +97,8 @@ private fun BottomBarItem(
         Icon(
             painter = painterResource(tab.iconRes),
             contentDescription = null,
-            tint = if (selected) QrLibreColors.Text else QrLibreColors.Muted,
-            modifier = Modifier.size(31.dp),
+            tint = if (selected) QrLibreColors.BrandBlue else QrLibreColors.Muted,
+            modifier = Modifier.size(27.dp),
         )
     }
 }

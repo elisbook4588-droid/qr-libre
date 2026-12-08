@@ -65,6 +65,14 @@ class ContrastTest {
     }
 
     @Test
+    fun envaxBrandMeetsContrast() {
+        assertContrast("white on ENVAX blue", QrLibreColorValues.BrandOnBlue, QrLibreColorValues.BrandBlue)
+        assertContrast("ENVAX blue on white", QrLibreColorValues.BrandBlue, QrLibreColorValues.Card)
+        assertContrast("ENVAX blue on soft accent", QrLibreColorValues.BrandBlue, QrLibreColorValues.LimeSoft)
+        assertContrast("ENVAX blue on page", QrLibreColorValues.BrandBlue, QrLibreColorValues.Page)
+    }
+
+    @Test
     fun errorTextOnFilledErrorSurfaceMeetsNormalTextContrast() {
         assertContrast(
             label = "onError on error",
@@ -148,13 +156,13 @@ class ContrastTest {
             QrLibreLightColors.onSurfaceVariant.argbLong(),
         )
         assertEquals(
-            "lime is only the accent",
-            QrLibreColorValues.Lime,
+            "ENVAX blue is primary",
+            QrLibreColorValues.BrandBlue,
             QrLibreLightColors.primary.argbLong(),
         )
         assertEquals(
-            "onPrimary stays the near-black ink",
-            QrLibreColorValues.OnLime,
+            "onPrimary is white",
+            QrLibreColorValues.BrandOnBlue,
             QrLibreLightColors.onPrimary.argbLong(),
         )
         assertEquals(

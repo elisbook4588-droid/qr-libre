@@ -777,7 +777,7 @@ private fun ActiveSummary(
             spokenApps,
         )
     }
-    val ink = QrLibreColors.HeroInk
+    val ink = QrLibreColors.BrandBlue
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
     Box(
         modifier = Modifier
