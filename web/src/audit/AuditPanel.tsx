@@ -1,1 +1,16 @@
-aW1wb3J0IHR5cGUgeyBBdWRpdEV2ZW50IH0gZnJvbSAnLi4vZmluYW5jZSc7Cgp0eXBlIFByb3BzID0gewogIGV2ZW50czogQXVkaXRFdmVudFtdOwogIGNhbkxvYWRNb3JlOiBib29sZWFuOwogIGxvYWRpbmc6IGJvb2xlYW47CiAgb25Mb2FkTW9yZTogKCkgPT4gdm9pZDsKfTsKCmV4cG9ydCBmdW5jdGlvbiBBdWRpdFBhbmVsKHsgZXZlbnRzLCBjYW5Mb2FkTW9yZSwgbG9hZGluZywgb25Mb2FkTW9yZSB9OiBQcm9wcykgewogIHJldHVybiA8c2VjdGlvbiBjbGFzc05hbWU9InBhbmVsIHBhZ2UtcGFuZWwiIGFyaWEtYnVzeT17bG9hZGluZ30+CiAgICA8ZGl2IGNsYXNzTmFtZT0icGFuZWwtdGl0bGUiPjxkaXY+PGgyPkhpc3RvcmlhbCBkZSBhdWRpdG9yw61hPC9oMj48cD5WaXN0YSBkZSBzb2xvIGxlY3R1cmEuIE11ZXN0cmEgcXVpw6luIGVqZWN1dMOzIHVuYSBhY2Npw7NuLCBjdcOhbmRvIHkgc29icmUgcXXDqSByZWdpc3Rybzsgbm8gaW5jbHV5ZSBzZWNyZXRvcyBuaSBpbXBvcnRlcy48L3A+PC9kaXY+PC9kaXY+CiAgICB7ZXZlbnRzLmxlbmd0aCA/IDxkaXYgY2xhc3NOYW1lPSJsaXN0Ij57ZXZlbnRzLm1hcCgoZXZlbnQpID0+IDxhcnRpY2xlIGNsYXNzTmFtZT0ibGlzdC1yb3ciIGtleT17ZXZlbnQuZXZlbnRfaWR9PjxkaXYgY2xhc3NOYW1lPSJyb3ctbWFpbiI+PHN0cm9uZz57ZXZlbnQuYWN0aW9ufTwvc3Ryb25nPjxzbWFsbD57bmV3IERhdGUoZXZlbnQuY3JlYXRlZF9hdCkudG9Mb2NhbGVTdHJpbmcoJ2VzLUNPJyl9IMK3IEFjdG9yIHtldmVudC5hY3Rvcl9pZH08L3NtYWxsPjxzbWFsbD5SZWdpc3RybyB7ZXZlbnQuZW50aXR5X2lkfSDCtyBFdmVudG8ge2V2ZW50LmV2ZW50X2lkfTwvc21hbGw+PC9kaXY+PC9hcnRpY2xlPil9PC9kaXY+IDogPGRpdiBjbGFzc05hbWU9ImVtcHR5Ij48c3BhbiBjbGFzc05hbWU9ImVtcHR5LW1hcmsiIGFyaWEtaGlkZGVuPSJ0cnVlIj7igJQ8L3NwYW4+PHA+e2xvYWRpbmcgPyAnQ2FyZ2FuZG8gaGlzdG9yaWFs4oCmJyA6ICdUb2RhdsOtYSBubyBoYXkgZXZlbnRvcyBkZSBhdWRpdG9yw61hIHBhcmEgZXN0ZSBlc3BhY2lvLid9PC9wPjwvZGl2Pn0KICAgIHtjYW5Mb2FkTW9yZSAmJiA8YnV0dG9uIGNsYXNzTmFtZT0iYnV0dG9uIHNlY29uZGFyeSIgZGlzYWJsZWQ9e2xvYWRpbmd9IG9uQ2xpY2s9e29uTG9hZE1vcmV9PkNhcmdhciBldmVudG9zIGFudGVyaW9yZXM8L2J1dHRvbj59CiAgPC9zZWN0aW9uPjsKfQo=
+import type { AuditEvent } from '../finance';
+
+type Props = {
+  events: AuditEvent[];
+  canLoadMore: boolean;
+  loading: boolean;
+  onLoadMore: () => void;
+};
+
+export function AuditPanel({ events, canLoadMore, loading, onLoadMore }: Props) {
+  return <section className="panel page-panel" aria-busy={loading}>
+    <div className="panel-title"><div><h2>Historial de auditoría</h2><p>Vista de solo lectura. Muestra quién ejecutó una acción, cuándo y sobre qué registro; no incluye secretos ni importes.</p></div></div>
+    {events.length ? <div className="list">{events.map((event) => <article className="list-row" key={event.event_id}><div className="row-main"><strong>{event.action}</strong><small>{new Date(event.created_at).toLocaleString('es-CO')} · Actor {event.actor_id}</small><small>Registro {event.entity_id} · Evento {event.event_id}</small></div></article>)}</div> : <div className="empty"><span className="empty-mark" aria-hidden="true">—</span><p>{loading ? 'Cargando historial…' : 'Todavía no hay eventos de auditoría para este espacio.'}</p></div>}
+    {canLoadMore && <button className="button secondary" disabled={loading} onClick={onLoadMore}>Cargar eventos anteriores</button>}
+  </section>;
+}

@@ -1,1 +1,271 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhDQoNCmltcG9ydCBva2h0dHAzLm1vY2t3ZWJzZXJ2ZXIuTW9ja1Jlc3BvbnNlDQppbXBvcnQgb2todHRwMy5tb2Nrd2Vic2VydmVyLk1vY2tXZWJTZXJ2ZXINCmltcG9ydCBvcmcuanVuaXQuQWZ0ZXINCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscw0KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbA0KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQ0KaW1wb3J0IG9yZy5qdW5pdC5CZWZvcmUNCmltcG9ydCBvcmcuanVuaXQuVGVzdA0KDQpjbGFzcyBCYWNrZW5kQ2xpZW50VGVzdCB7DQoNCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBzZXJ2ZXI6IE1vY2tXZWJTZXJ2ZXINCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBjbGllbnQ6IEJhY2tlbmRDbGllbnQNCg0KICAgIEBCZWZvcmUNCiAgICBmdW4gc2V0VXAoKSB7DQogICAgICAgIHNlcnZlciA9IE1vY2tXZWJTZXJ2ZXIoKQ0KICAgICAgICBzZXJ2ZXIuc3RhcnQoKQ0KICAgICAgICAvLyBFeGVyY2lzZSB0aGUgYWN0dWFsIExpdGUvbmV0d29yay1jYXBhYmxlIGJlaGF2aW9yIGluZGVwZW5kZW50IG9mIHRoZQ0KICAgICAgICAvLyBmbGF2b3IgdGhhdCBoYXBwZW5zIHRvIGNvbXBpbGUgdGhpcyBzaGFyZWQgdW5pdC10ZXN0IHNvdXJjZSBzZXQuDQogICAgICAgIGNsaWVudCA9IEJhY2tlbmRDbGllbnQoc2VydmVyLnVybCgiLyIpLnRvU3RyaW5nKCkudHJpbUVuZCgnLycpLCBhbGxvd1JlbW90ZU9wZXJhdGlvbnMgPSB0cnVlKQ0KICAgIH0NCg0KICAgIEBBZnRlcg0KICAgIGZ1biB0ZWFyRG93bigpIHsNCiAgICAgICAgc2VydmVyLnNodXRkb3duKCkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBwYWlyU2VuZHNUaGVOb3JtYWxpemVkQ29kZUFuZFBhcnNlc1RoZURldmljZSgpIHsNCiAgICAgICAgc2VydmVyLmVucXVldWUoDQogICAgICAgICAgICBNb2NrUmVzcG9uc2UoKQ0KICAgICAgICAgICAgICAgIC5zZXRSZXNwb25zZUNvZGUoMjAxKQ0KICAgICAgICAgICAgICAgIC5zZXRCb2R5KA0KICAgICAgICAgICAgICAgICAgICAiIiJ7ImRldmljZV9pZCI6IjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMSIsIm1lcmNoYW50X2lkIjoibWVyY2hhbnQtMSIsInRva2VuIjoicXJkX3NlY3JldCJ9IiIiLA0KICAgICAgICAgICAgICAgICksDQogICAgICAgICkNCg0KICAgICAgICB2YWwgcmVzdWx0ID0gY2xpZW50LnBhaXIoImFiY2RlLWZnaGprIiwgIlBpeGVsIDkiKQ0KDQogICAgICAgIGFzc2VydFRydWUocmVzdWx0IGlzIFBhaXJSZXN1bHQuU3VjY2VzcykNCiAgICAgICAgdmFsIGRldmljZSA9IChyZXN1bHQgYXMgUGFpclJlc3VsdC5TdWNjZXNzKS5kZXZpY2UNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDEiLCBkZXZpY2UuZGV2aWNlSWQpDQogICAgICAgIGFzc2VydEVxdWFscygibWVyY2hhbnQtMSIsIGRldmljZS5tZXJjaGFudElkKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoInFyZF9zZWNyZXQiLCBkZXZpY2UudG9rZW4pDQoNCiAgICAgICAgdmFsIHJlcXVlc3QgPSBzZXJ2ZXIudGFrZVJlcXVlc3QoKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIlBPU1QiLCByZXF1ZXN0Lm1ldGhvZCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIvdjEvcGFpciIsIHJlcXVlc3QucGF0aCkNCiAgICAgICAgYXNzZXJ0TnVsbChyZXF1ZXN0LmdldEhlYWRlcigiQXV0aG9yaXphdGlvbiIpKQ0KICAgICAgICB2YWwgYm9keSA9IHJlcXVlc3QuYm9keS5yZWFkVXRmOCgpDQogICAgICAgIGFzc2VydFRydWUoYm9keS5jb250YWlucygiXCJjb2RlXCI6XCJBQkNERUZHSEpLXCIiKSkNCiAgICAgICAgYXNzZXJ0VHJ1ZShib2R5LmNvbnRhaW5zKCJcImRldmljZV9sYWJlbFwiOlwiUGl4ZWwgOVwiIikpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gcGFpck1hcHNFeHBpcmVkT3JJbnZhbGlkQ29kZXMoKSB7DQogICAgICAgIHNlcnZlci5lbnF1ZXVlKE1vY2tSZXNwb25zZSgpLnNldFJlc3BvbnNlQ29kZSg0MDEpKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoUGFpclJlc3VsdC5JbnZhbGlkQ29kZSwgY2xpZW50LnBhaXIoIkFCQ0RFLUZHSEpLIiwgInBob25lIikpDQoNCiAgICAgICAgc2VydmVyLmVucXVldWUoTW9ja1Jlc3BvbnNlKCkuc2V0UmVzcG9uc2VDb2RlKDQyMikpDQogICAgICAgIGFzc2VydEVxdWFscyhQYWlyUmVzdWx0LkludmFsaWRDb2RlLCBjbGllbnQucGFpcigiQUJDREUtRkdISksiLCAicGhvbmUiKSkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBwYWlyUmVqZWN0c0FTaG9ydENvZGVXaXRob3V0VG91Y2hpbmdUaGVOZXR3b3JrKCkgew0KICAgICAgICBhc3NlcnRFcXVhbHMoUGFpclJlc3VsdC5JbnZhbGlkQ29kZSwgY2xpZW50LnBhaXIoIkFCQyIsICJwaG9uZSIpKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMCwgc2VydmVyLnJlcXVlc3RDb3VudCkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBwYWlyUmVqZWN0c0FOb25VdWlkRGV2aWNlSWRBbmRNYWxmb3JtZWRCb2RpZXMoKSB7DQogICAgICAgIHNlcnZlci5lbnF1ZXVlKA0KICAgICAgICAgICAgTW9ja1Jlc3BvbnNlKCkNCiAgICAgICAgICAgICAgICAuc2V0UmVzcG9uc2VDb2RlKDIwMSkNCiAgICAgICAgICAgICAgICAuc2V0Qm9keSgiIiJ7ImRldmljZV9pZCI6ImRldmljZS0xIiwibWVyY2hhbnRfaWQiOiJtIiwidG9rZW4iOiJ0In0iIiIpLA0KICAgICAgICApDQogICAgICAgIGFzc2VydEVxdWFscyhQYWlyUmVzdWx0LlVuYXZhaWxhYmxlLCBjbGllbnQucGFpcigiQUJDREUtRkdISksiLCAicGhvbmUiKSkNCg0KICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UoKS5zZXRSZXNwb25zZUNvZGUoNTAwKSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBhaXJSZXN1bHQuVW5hdmFpbGFibGUsIGNsaWVudC5wYWlyKCJBQkNERS1GR0hKSyIsICJwaG9uZSIpKQ0KDQogICAgICAgIHNlcnZlci5lbnF1ZXVlKE1vY2tSZXNwb25zZSgpLnNldFJlc3BvbnNlQ29kZSgyMDEpLnNldEJvZHkoIm5vdCBqc29uIikpDQogICAgICAgIGFzc2VydEVxdWFscyhQYWlyUmVzdWx0LlVuYXZhaWxhYmxlLCBjbGllbnQucGFpcigiQUJDREUtRkdISksiLCAicGhvbmUiKSkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBvYnNlcnZhdGlvbnNTZW5kc1RoZUJlYXJlclRva2VuQW5kUGFyc2VzVGhlU2VxQ3Vyc29yKCkgew0KICAgICAgICBzZXJ2ZXIuZW5xdWV1ZSgNCiAgICAgICAgICAgIE1vY2tSZXNwb25zZSgpDQogICAgICAgICAgICAgICAgLnNldFJlc3BvbnNlQ29kZSgyMDApDQogICAgICAgICAgICAgICAgLnNldEJvZHkoDQogICAgICAgICAgICAgICAgICAgICIiIlt7InNlcSI6MywicHJvdmlkZXIiOiJOZXF1aSIsImFtb3VudF9taW5vciI6MzAwMDAwMDAwLCJjdXJyZW5jeSI6IkNPUCIsIm9jY3VycmVkX2F0IjoiMjAyNi0xMS0yNVQxMToxNTowMC0wNTowMCIsInN0YXR1cyI6InVudmVyaWZpZWQifV0iIiIsDQogICAgICAgICAgICAgICAgKSwNCiAgICAgICAgKQ0KDQogICAgICAgIHZhbCByZXN1bHQgPSBjbGllbnQub2JzZXJ2YXRpb25zKCJxcmRfc2VjcmV0IiwgMiwgMTAwKQ0KDQogICAgICAgIGFzc2VydFRydWUocmVzdWx0IGlzIE9ic2VydmF0aW9uc1Jlc3VsdC5TdWNjZXNzKQ0KICAgICAgICB2YWwgb2JzZXJ2YXRpb24gPSAocmVzdWx0IGFzIE9ic2VydmF0aW9uc1Jlc3VsdC5TdWNjZXNzKS5vYnNlcnZhdGlvbnMuc2luZ2xlKCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDNMLCBvYnNlcnZhdGlvbi5zZXEpDQogICAgICAgIGFzc2VydEVxdWFscygiTmVxdWkiLCBvYnNlcnZhdGlvbi5wcm92aWRlcikNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMwMF8wMDBfMDAwTCwgb2JzZXJ2YXRpb24uYW1vdW50TWlub3IpDQogICAgICAgIGFzc2VydEVxdWFscygiMjAyNi0xMS0yNVQxMToxNTowMC0wNTowMCIsIG9ic2VydmF0aW9uLm9jY3VycmVkQXQpDQogICAgICAgIGFzc2VydEVxdWFscygidW52ZXJpZmllZCIsIG9ic2VydmF0aW9uLnN0YXR1cykNCg0KICAgICAgICB2YWwgcmVxdWVzdCA9IHNlcnZlci50YWtlUmVxdWVzdCgpDQogICAgICAgIGFzc2VydEVxdWFscygiR0VUIiwgcmVxdWVzdC5tZXRob2QpDQogICAgICAgIGFzc2VydEVxdWFscygiL3YxL29ic2VydmF0aW9ucz9zaW5jZT0yJmxpbWl0PTEwMCIsIHJlcXVlc3QucGF0aCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJCZWFyZXIgcXJkX3NlY3JldCIsIHJlcXVlc3QuZ2V0SGVhZGVyKCJBdXRob3JpemF0aW9uIikpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gb2JzZXJ2YXRpb25zTWFwc1VuYXV0aG9yaXplZEFuZFNlcnZlckVycm9ycygpIHsNCiAgICAgICAgc2VydmVyLmVucXVldWUoTW9ja1Jlc3BvbnNlKCkuc2V0UmVzcG9uc2VDb2RlKDQwMSkpDQogICAgICAgIGFzc2VydEVxdWFscyhPYnNlcnZhdGlvbnNSZXN1bHQuVW5hdXRob3JpemVkLCBjbGllbnQub2JzZXJ2YXRpb25zKCJxcmRfc2VjcmV0IiwgMCkpDQoNCiAgICAgICAgc2VydmVyLmVucXVldWUoTW9ja1Jlc3BvbnNlKCkuc2V0UmVzcG9uc2VDb2RlKDUwMCkpDQogICAgICAgIGFzc2VydEVxdWFscyhPYnNlcnZhdGlvbnNSZXN1bHQuVW5hdmFpbGFibGUsIGNsaWVudC5vYnNlcnZhdGlvbnMoInFyZF9zZWNyZXQiLCAwKSkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBvYnNlcnZhdGlvbnNDbGFtcFRoZUN1cnNvckFuZFJlamVjdE1hbGZvcm1lZEJvZGllcygpIHsNCiAgICAgICAgc2VydmVyLmVucXVldWUoTW9ja1Jlc3BvbnNlKCkuc2V0UmVzcG9uc2VDb2RlKDIwMCkuc2V0Qm9keSgiW10iKSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKA0KICAgICAgICAgICAgT2JzZXJ2YXRpb25zUmVzdWx0LlN1Y2Nlc3MoZW1wdHlMaXN0KCkpLA0KICAgICAgICAgICAgY2xpZW50Lm9ic2VydmF0aW9ucygicXJkX3NlY3JldCIsIC01LCA5OTkpLA0KICAgICAgICApDQogICAgICAgIGFzc2VydEVxdWFscygNCiAgICAgICAgICAgICIvdjEvb2JzZXJ2YXRpb25zP3NpbmNlPTAmbGltaXQ9NTAwIiwNCiAgICAgICAgICAgIHNlcnZlci50YWtlUmVxdWVzdCgpLnBhdGgsDQogICAgICAgICkNCg0KICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UoKS5zZXRSZXNwb25zZUNvZGUoMjAwKS5zZXRCb2R5KCJub3QganNvbiIpKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoT2JzZXJ2YXRpb25zUmVzdWx0LlVuYXZhaWxhYmxlLCBjbGllbnQub2JzZXJ2YXRpb25zKCJxcmRfc2VjcmV0IiwgMCkpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gYVJlZGlyZWN0SXNOb3RGb2xsb3dlZCgpIHsNCiAgICAgICAgc2VydmVyLmVucXVldWUoDQogICAgICAgICAgICBNb2NrUmVzcG9uc2UoKQ0KICAgICAgICAgICAgICAgIC5zZXRSZXNwb25zZUNvZGUoMzAyKQ0KICAgICAgICAgICAgICAgIC5zZXRIZWFkZXIoIkxvY2F0aW9uIiwgc2VydmVyLnVybCgiL290aGVyIikudG9TdHJpbmcoKSksDQogICAgICAgICkNCg0KICAgICAgICBhc3NlcnRFcXVhbHMoT2JzZXJ2YXRpb25zUmVzdWx0LlVuYXZhaWxhYmxlLCBjbGllbnQub2JzZXJ2YXRpb25zKCJxcmRfc2VjcmV0IiwgMCkpDQogICAgICAgIGFzc2VydEVxdWFscygxLCBzZXJ2ZXIucmVxdWVzdENvdW50KQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIi92MS9vYnNlcnZhdGlvbnM/c2luY2U9MCZsaW1pdD0xMDAiLCBzZXJ2ZXIudGFrZVJlcXVlc3QoKS5wYXRoKQ0KICAgIH0NCg0KICAgIEBUZXN0DQogICAgZnVuIHJldm9rZVNlbmRzRGVsZXRlQW5kTWFwc1RoZVJlc3VsdCgpIHsNCiAgICAgICAgdmFsIGRldmljZUlkID0gIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMCINCiAgICAgICAgc2VydmVyLmVucXVldWUoTW9ja1Jlc3BvbnNlKCkuc2V0UmVzcG9uc2VDb2RlKDIwNCkpDQoNCiAgICAgICAgYXNzZXJ0RXF1YWxzKFJldm9rZVJlc3VsdC5SZXZva2VkLCBjbGllbnQucmV2b2tlKCJxcmRfc2VjcmV0IiwgZGV2aWNlSWQpKQ0KDQogICAgICAgIHZhbCByZXF1ZXN0ID0gc2VydmVyLnRha2VSZXF1ZXN0KCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJERUxFVEUiLCByZXF1ZXN0Lm1ldGhvZCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIvdjEvZGV2aWNlcy8kZGV2aWNlSWQiLCByZXF1ZXN0LnBhdGgpDQogICAgICAgIGFzc2VydEVxdWFscygiQmVhcmVyIHFyZF9zZWNyZXQiLCByZXF1ZXN0LmdldEhlYWRlcigiQXV0aG9yaXphdGlvbiIpKQ0KDQogICAgICAgIHNlcnZlci5lbnF1ZXVlKE1vY2tSZXNwb25zZSgpLnNldFJlc3BvbnNlQ29kZSg0MDEpKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoUmV2b2tlUmVzdWx0LlVuYXV0aG9yaXplZCwgY2xpZW50LnJldm9rZSgicXJkX3NlY3JldCIsIGRldmljZUlkKSkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biByZXZva2VSZWplY3RzQU5vblV1aWREZXZpY2VXaXRob3V0VG91Y2hpbmdUaGVOZXR3b3JrKCkgew0KICAgICAgICBhc3NlcnRFcXVhbHMoUmV2b2tlUmVzdWx0LlVuYXZhaWxhYmxlLCBjbGllbnQucmV2b2tlKCJxcmRfc2VjcmV0IiwgIm5vdC1hLXV1aWQiKSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHNlcnZlci5yZXF1ZXN0Q291bnQpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gbm9ybWFsaXplUGFpcmluZ0NvZGVTdHJpcHNTZXBhcmF0b3JzQW5kRm9sZHNDYXNlKCkgew0KICAgICAgICBhc3NlcnRFcXVhbHMoIkFCQ0RFRkdISksiLCBub3JtYWxpemVQYWlyaW5nQ29kZSgiYWJjIGRlLWZnaGprIikpDQogICAgICAgIGFzc2VydEVxdWFscygxMCwgbm9ybWFsaXplUGFpcmluZ0NvZGUoIkFCQ0RFLUZHSEpLIikubGVuZ3RoKQ0KICAgIH0NCg0KICAgIEBUZXN0DQogICAgZnVuIHJlcXVlc3RQYWlyaW5nQ29kZVNlbmRzVGhlTm9ybWFsaXplZEVtYWlsQW5kTWFwc1NlbnQoKSB7DQogICAgICAgIHNlcnZlci5lbnF1ZXVlKE1vY2tSZXNwb25zZSgpLnNldFJlc3BvbnNlQ29kZSgyMDIpKQ0KDQogICAgICAgIGFzc2VydEVxdWFscyhSZXF1ZXN0Q29kZVJlc3VsdC5TZW50LCBjbGllbnQucmVxdWVzdFBhaXJpbmdDb2RlKCIgRHVlbm9ARWplbXBsby5jb20gIikpDQoNCiAgICAgICAgdmFsIHJlcXVlc3QgPSBzZXJ2ZXIudGFrZVJlcXVlc3QoKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIlBPU1QiLCByZXF1ZXN0Lm1ldGhvZCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIvdjEvcGFpci9zdGFydCIsIHJlcXVlc3QucGF0aCkNCiAgICAgICAgYXNzZXJ0TnVsbChyZXF1ZXN0LmdldEhlYWRlcigiQXV0aG9yaXphdGlvbiIpKQ0KICAgICAgICBhc3NlcnRUcnVlKHJlcXVlc3QuYm9keS5yZWFkVXRmOCgpLmNvbnRhaW5zKCJcImVtYWlsXCI6XCJkdWVub0BlamVtcGxvLmNvbVwiIikpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gcmVxdWVzdFBhaXJpbmdDb2RlTWFwc0Rpc2FibGVkQW5kU2VydmVyRXJyb3JzKCkgew0KICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UoKS5zZXRSZXNwb25zZUNvZGUoNTAzKSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKFJlcXVlc3RDb2RlUmVzdWx0LkRpc2FibGVkLCBjbGllbnQucmVxdWVzdFBhaXJpbmdDb2RlKCJkdWVub0BlamVtcGxvLmNvbSIpKQ0KDQogICAgICAgIHNlcnZlci5lbnF1ZXVlKE1vY2tSZXNwb25zZSgpLnNldFJlc3BvbnNlQ29kZSg1MDApKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoUmVxdWVzdENvZGVSZXN1bHQuVW5hdmFpbGFibGUsIGNsaWVudC5yZXF1ZXN0UGFpcmluZ0NvZGUoImR1ZW5vQGVqZW1wbG8uY29tIikpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gdmVyaWZ5UGFpcmluZ0NvZGVTZW5kc1RoZUNvZGVBbmRQYXJzZXNUaGVEZXZpY2UoKSB7DQogICAgICAgIHNlcnZlci5lbnF1ZXVlKA0KICAgICAgICAgICAgTW9ja1Jlc3BvbnNlKCkNCiAgICAgICAgICAgICAgICAuc2V0UmVzcG9uc2VDb2RlKDIwMSkNCiAgICAgICAgICAgICAgICAuc2V0Qm9keSgNCiAgICAgICAgICAgICAgICAgICAgIiIieyJkZXZpY2VfaWQiOiIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDEiLCJtZXJjaGFudF9pZCI6Im1lcmNoYW50LTEiLCJ0b2tlbiI6InFyZF9zZWNyZXQifSIiIiwNCiAgICAgICAgICAgICAgICApLA0KICAgICAgICApDQoNCiAgICAgICAgdmFsIHJlc3VsdCA9IGNsaWVudC52ZXJpZnlQYWlyaW5nQ29kZSgiZHVlbm9AZWplbXBsby5jb20iLCAiMTIzNDU2IiwgIlBpeGVsIDkiKQ0KDQogICAgICAgIGFzc2VydFRydWUocmVzdWx0IGlzIFBhaXJSZXN1bHQuU3VjY2VzcykNCiAgICAgICAgdmFsIGRldmljZSA9IChyZXN1bHQgYXMgUGFpclJlc3VsdC5TdWNjZXNzKS5kZXZpY2UNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJtZXJjaGFudC0xIiwgZGV2aWNlLm1lcmNoYW50SWQpDQogICAgICAgIHZhbCByZXF1ZXN0ID0gc2VydmVyLnRha2VSZXF1ZXN0KCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJQT1NUIiwgcmVxdWVzdC5tZXRob2QpDQogICAgICAgIGFzc2VydEVxdWFscygiL3YxL3BhaXIvdmVyaWZ5IiwgcmVxdWVzdC5wYXRoKQ0KICAgICAgICB2YWwgYm9keSA9IHJlcXVlc3QuYm9keS5yZWFkVXRmOCgpDQogICAgICAgIGFzc2VydFRydWUoYm9keS5jb250YWlucygiXCJlbWFpbFwiOlwiZHVlbm9AZWplbXBsby5jb21cIiIpKQ0KICAgICAgICBhc3NlcnRUcnVlKGJvZHkuY29udGFpbnMoIlwiY29kZVwiOlwiMTIzNDU2XCIiKSkNCiAgICAgICAgYXNzZXJ0VHJ1ZShib2R5LmNvbnRhaW5zKCJcImRldmljZV9sYWJlbFwiOlwiUGl4ZWwgOVwiIikpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gdmVyaWZ5UGFpcmluZ0NvZGVSZWplY3RzQVNob3J0Q29kZVdpdGhvdXRUb3VjaGluZ1RoZU5ldHdvcmsoKSB7DQogICAgICAgIGFzc2VydEVxdWFscygNCiAgICAgICAgICAgIFBhaXJSZXN1bHQuSW52YWxpZENvZGUsDQogICAgICAgICAgICBjbGllbnQudmVyaWZ5UGFpcmluZ0NvZGUoImR1ZW5vQGVqZW1wbG8uY29tIiwgIjEyMzQ1IiwgInBob25lIiksDQogICAgICAgICkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHNlcnZlci5yZXF1ZXN0Q291bnQpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gdmVyaWZ5UGFpcmluZ0NvZGVNYXBzVW5hdXRob3JpemVkQW5kU2VydmVyRXJyb3JzKCkgew0KICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UoKS5zZXRSZXNwb25zZUNvZGUoNDAxKSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKA0KICAgICAgICAgICAgUGFpclJlc3VsdC5JbnZhbGlkQ29kZSwNCiAgICAgICAgICAgIGNsaWVudC52ZXJpZnlQYWlyaW5nQ29kZSgiZHVlbm9AZWplbXBsby5jb20iLCAiMTIzNDU2IiwgInBob25lIiksDQogICAgICAgICkNCg0KICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UoKS5zZXRSZXNwb25zZUNvZGUoNTAwKSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKA0KICAgICAgICAgICAgUGFpclJlc3VsdC5VbmF2YWlsYWJsZSwNCiAgICAgICAgICAgIGNsaWVudC52ZXJpZnlQYWlyaW5nQ29kZSgiZHVlbm9AZWplbXBsby5jb20iLCAiMTIzNDU2IiwgInBob25lIiksDQogICAgICAgICkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biByZXF1ZXN0UGFpcmluZ0NvZGVSZWplY3RzTWFsZm9ybWVkRW1haWxzV2l0aG91dE5ldHdvcmsoKSB7DQogICAgICAgIGZvciAoZW1haWwgaW4gbGlzdE9mKCJhQCIsICJhIGJAYy5jb20iLCAic2luLWFycm9iYSIsICJAZWplbXBsby5jb20iLCAiYUBiIikpIHsNCiAgICAgICAgICAgIGFzc2VydEVxdWFscygNCiAgICAgICAgICAgICAgICBlbWFpbCwNCiAgICAgICAgICAgICAgICBSZXF1ZXN0Q29kZVJlc3VsdC5JbnZhbGlkRW1haWwsDQogICAgICAgICAgICAgICAgY2xpZW50LnJlcXVlc3RQYWlyaW5nQ29kZShlbWFpbCksDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHNlcnZlci5yZXF1ZXN0Q291bnQpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gdmVyaWZ5UGFpcmluZ0NvZGVSZWplY3RzQU1hbGZvcm1lZEVtYWlsV2l0aG91dE5ldHdvcmsoKSB7DQogICAgICAgIGFzc2VydEVxdWFscygNCiAgICAgICAgICAgIFBhaXJSZXN1bHQuSW52YWxpZENvZGUsDQogICAgICAgICAgICBjbGllbnQudmVyaWZ5UGFpcmluZ0NvZGUoImFAYiIsICIxMjM0NTYiLCAicGhvbmUiKSwNCiAgICAgICAgKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMCwgc2VydmVyLnJlcXVlc3RDb3VudCkNCiAgICB9DQp9DQo=
+package co.asssie.qrlibre.data
+
+import okhttp3.mockwebserver.MockResponse
+import okhttp3.mockwebserver.MockWebServer
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+
+class BackendClientTest {
+
+    private lateinit var server: MockWebServer
+    private lateinit var client: BackendClient
+
+    @Before
+    fun setUp() {
+        server = MockWebServer()
+        server.start()
+        // Exercise the actual Lite/network-capable behavior independent of the
+        // flavor that happens to compile this shared unit-test source set.
+        client = BackendClient(server.url("/").toString().trimEnd('/'), allowRemoteOperations = true)
+    }
+
+    @After
+    fun tearDown() {
+        server.shutdown()
+    }
+
+    @Test
+    fun pairSendsTheNormalizedCodeAndParsesTheDevice() {
+        server.enqueue(
+            MockResponse()
+                .setResponseCode(201)
+                .setBody(
+                    """{"device_id":"00000000-0000-0000-0000-000000000001","merchant_id":"merchant-1","token":"qrd_secret"}""",
+                ),
+        )
+
+        val result = client.pair("abcde-fghjk", "Pixel 9")
+
+        assertTrue(result is PairResult.Success)
+        val device = (result as PairResult.Success).device
+        assertEquals("00000000-0000-0000-0000-000000000001", device.deviceId)
+        assertEquals("merchant-1", device.merchantId)
+        assertEquals("qrd_secret", device.token)
+
+        val request = server.takeRequest()
+        assertEquals("POST", request.method)
+        assertEquals("/v1/pair", request.path)
+        assertNull(request.getHeader("Authorization"))
+        val body = request.body.readUtf8()
+        assertTrue(body.contains("\"code\":\"ABCDEFGHJK\""))
+        assertTrue(body.contains("\"device_label\":\"Pixel 9\""))
+    }
+
+    @Test
+    fun pairMapsExpiredOrInvalidCodes() {
+        server.enqueue(MockResponse().setResponseCode(401))
+        assertEquals(PairResult.InvalidCode, client.pair("ABCDE-FGHJK", "phone"))
+
+        server.enqueue(MockResponse().setResponseCode(422))
+        assertEquals(PairResult.InvalidCode, client.pair("ABCDE-FGHJK", "phone"))
+    }
+
+    @Test
+    fun pairRejectsAShortCodeWithoutTouchingTheNetwork() {
+        assertEquals(PairResult.InvalidCode, client.pair("ABC", "phone"))
+        assertEquals(0, server.requestCount)
+    }
+
+    @Test
+    fun pairRejectsANonUuidDeviceIdAndMalformedBodies() {
+        server.enqueue(
+            MockResponse()
+                .setResponseCode(201)
+                .setBody("""{"device_id":"device-1","merchant_id":"m","token":"t"}"""),
+        )
+        assertEquals(PairResult.Unavailable, client.pair("ABCDE-FGHJK", "phone"))
+
+        server.enqueue(MockResponse().setResponseCode(500))
+        assertEquals(PairResult.Unavailable, client.pair("ABCDE-FGHJK", "phone"))
+
+        server.enqueue(MockResponse().setResponseCode(201).setBody("not json"))
+        assertEquals(PairResult.Unavailable, client.pair("ABCDE-FGHJK", "phone"))
+    }
+
+    @Test
+    fun observationsSendsTheBearerTokenAndParsesTheSeqCursor() {
+        server.enqueue(
+            MockResponse()
+                .setResponseCode(200)
+                .setBody(
+                    """[{"seq":3,"provider":"Nequi","amount_minor":300000000,"currency":"COP","occurred_at":"2026-11-25T11:15:00-05:00","status":"unverified"}]""",
+                ),
+        )
+
+        val result = client.observations("qrd_secret", 2, 100)
+
+        assertTrue(result is ObservationsResult.Success)
+        val observation = (result as ObservationsResult.Success).observations.single()
+        assertEquals(3L, observation.seq)
+        assertEquals("Nequi", observation.provider)
+        assertEquals(300_000_000L, observation.amountMinor)
+        assertEquals("2026-11-25T11:15:00-05:00", observation.occurredAt)
+        assertEquals("unverified", observation.status)
+
+        val request = server.takeRequest()
+        assertEquals("GET", request.method)
+        assertEquals("/v1/observations?since=2&limit=100", request.path)
+        assertEquals("Bearer qrd_secret", request.getHeader("Authorization"))
+    }
+
+    @Test
+    fun observationsMapsUnauthorizedAndServerErrors() {
+        server.enqueue(MockResponse().setResponseCode(401))
+        assertEquals(ObservationsResult.Unauthorized, client.observations("qrd_secret", 0))
+
+        server.enqueue(MockResponse().setResponseCode(500))
+        assertEquals(ObservationsResult.Unavailable, client.observations("qrd_secret", 0))
+    }
+
+    @Test
+    fun observationsClampTheCursorAndRejectMalformedBodies() {
+        server.enqueue(MockResponse().setResponseCode(200).setBody("[]"))
+        assertEquals(
+            ObservationsResult.Success(emptyList()),
+            client.observations("qrd_secret", -5, 999),
+        )
+        assertEquals(
+            "/v1/observations?since=0&limit=500",
+            server.takeRequest().path,
+        )
+
+        server.enqueue(MockResponse().setResponseCode(200).setBody("not json"))
+        assertEquals(ObservationsResult.Unavailable, client.observations("qrd_secret", 0))
+    }
+
+    @Test
+    fun aRedirectIsNotFollowed() {
+        server.enqueue(
+            MockResponse()
+                .setResponseCode(302)
+                .setHeader("Location", server.url("/other").toString()),
+        )
+
+        assertEquals(ObservationsResult.Unavailable, client.observations("qrd_secret", 0))
+        assertEquals(1, server.requestCount)
+        assertEquals("/v1/observations?since=0&limit=100", server.takeRequest().path)
+    }
+
+    @Test
+    fun revokeSendsDeleteAndMapsTheResult() {
+        val deviceId = "00000000-0000-0000-0000-000000000000"
+        server.enqueue(MockResponse().setResponseCode(204))
+
+        assertEquals(RevokeResult.Revoked, client.revoke("qrd_secret", deviceId))
+
+        val request = server.takeRequest()
+        assertEquals("DELETE", request.method)
+        assertEquals("/v1/devices/$deviceId", request.path)
+        assertEquals("Bearer qrd_secret", request.getHeader("Authorization"))
+
+        server.enqueue(MockResponse().setResponseCode(401))
+        assertEquals(RevokeResult.Unauthorized, client.revoke("qrd_secret", deviceId))
+    }
+
+    @Test
+    fun revokeRejectsANonUuidDeviceWithoutTouchingTheNetwork() {
+        assertEquals(RevokeResult.Unavailable, client.revoke("qrd_secret", "not-a-uuid"))
+        assertEquals(0, server.requestCount)
+    }
+
+    @Test
+    fun normalizePairingCodeStripsSeparatorsAndFoldsCase() {
+        assertEquals("ABCDEFGHJK", normalizePairingCode("abc de-fghjk"))
+        assertEquals(10, normalizePairingCode("ABCDE-FGHJK").length)
+    }
+
+    @Test
+    fun requestPairingCodeSendsTheNormalizedEmailAndMapsSent() {
+        server.enqueue(MockResponse().setResponseCode(202))
+
+        assertEquals(RequestCodeResult.Sent, client.requestPairingCode(" Dueno@Ejemplo.com "))
+
+        val request = server.takeRequest()
+        assertEquals("POST", request.method)
+        assertEquals("/v1/pair/start", request.path)
+        assertNull(request.getHeader("Authorization"))
+        assertTrue(request.body.readUtf8().contains("\"email\":\"dueno@ejemplo.com\""))
+    }
+
+    @Test
+    fun requestPairingCodeMapsDisabledAndServerErrors() {
+        server.enqueue(MockResponse().setResponseCode(503))
+        assertEquals(RequestCodeResult.Disabled, client.requestPairingCode("dueno@ejemplo.com"))
+
+        server.enqueue(MockResponse().setResponseCode(500))
+        assertEquals(RequestCodeResult.Unavailable, client.requestPairingCode("dueno@ejemplo.com"))
+    }
+
+    @Test
+    fun verifyPairingCodeSendsTheCodeAndParsesTheDevice() {
+        server.enqueue(
+            MockResponse()
+                .setResponseCode(201)
+                .setBody(
+                    """{"device_id":"00000000-0000-0000-0000-000000000001","merchant_id":"merchant-1","token":"qrd_secret"}""",
+                ),
+        )
+
+        val result = client.verifyPairingCode("dueno@ejemplo.com", "123456", "Pixel 9")
+
+        assertTrue(result is PairResult.Success)
+        val device = (result as PairResult.Success).device
+        assertEquals("merchant-1", device.merchantId)
+        val request = server.takeRequest()
+        assertEquals("POST", request.method)
+        assertEquals("/v1/pair/verify", request.path)
+        val body = request.body.readUtf8()
+        assertTrue(body.contains("\"email\":\"dueno@ejemplo.com\""))
+        assertTrue(body.contains("\"code\":\"123456\""))
+        assertTrue(body.contains("\"device_label\":\"Pixel 9\""))
+    }
+
+    @Test
+    fun verifyPairingCodeRejectsAShortCodeWithoutTouchingTheNetwork() {
+        assertEquals(
+            PairResult.InvalidCode,
+            client.verifyPairingCode("dueno@ejemplo.com", "12345", "phone"),
+        )
+        assertEquals(0, server.requestCount)
+    }
+
+    @Test
+    fun verifyPairingCodeMapsUnauthorizedAndServerErrors() {
+        server.enqueue(MockResponse().setResponseCode(401))
+        assertEquals(
+            PairResult.InvalidCode,
+            client.verifyPairingCode("dueno@ejemplo.com", "123456", "phone"),
+        )
+
+        server.enqueue(MockResponse().setResponseCode(500))
+        assertEquals(
+            PairResult.Unavailable,
+            client.verifyPairingCode("dueno@ejemplo.com", "123456", "phone"),
+        )
+    }
+
+    @Test
+    fun requestPairingCodeRejectsMalformedEmailsWithoutNetwork() {
+        for (email in listOf("a@", "a b@c.com", "sin-arroba", "@ejemplo.com", "a@b")) {
+            assertEquals(
+                email,
+                RequestCodeResult.InvalidEmail,
+                client.requestPairingCode(email),
+            )
+        }
+        assertEquals(0, server.requestCount)
+    }
+
+    @Test
+    fun verifyPairingCodeRejectsAMalformedEmailWithoutNetwork() {
+        assertEquals(
+            PairResult.InvalidCode,
+            client.verifyPairingCode("a@b", "123456", "phone"),
+        )
+        assertEquals(0, server.requestCount)
+    }
+}

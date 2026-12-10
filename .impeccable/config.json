@@ -1,1 +1,14 @@
-ewogICJkZXRlY3RvciI6IHsKICAgICJpZ25vcmVSdWxlcyI6IFtdLAogICAgImlnbm9yZUZpbGVzIjogW10sCiAgICAiaWdub3JlVmFsdWVzIjogWwogICAgICB7CiAgICAgICAgInJ1bGUiOiAib3ZlcnVzZWQtZm9udCIsCiAgICAgICAgInZhbHVlIjogImdlaXN0IiwKICAgICAgICAiY3JlYXRlZEF0IjogIjIwMjYtMTItMDhUMTM6MTk6MDMuNjIzWiIsCiAgICAgICAgInJlYXNvbiI6ICJVc2VyIHNwZWNpZmllZCBHZWlzdCBpbiB0aGUgRU5WQVggUGF5IGRlc2lnbiBicmllZjsgcmV0YWluIHRoZSBzZWxlY3RlZCBicmFuZCB0eXBvZ3JhcGh5LiIKICAgICAgfQogICAgXQogIH0KfQo=
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-12-08T13:19:03.623Z",
+        "reason": "User specified Geist in the ENVAX Pay design brief; retain the selected brand typography."
+      }
+    ]
+  }
+}

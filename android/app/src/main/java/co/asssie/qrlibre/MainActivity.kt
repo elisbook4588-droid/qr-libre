@@ -1,1 +1,198 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZQ0KDQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkFjdGl2aXR5Tm90Rm91bmRFeGNlcHRpb24NCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50DQppbXBvcnQgYW5kcm9pZC5uZXQuVXJpDQppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUNCmltcG9ydCBhbmRyb2lkLnByb3ZpZGVyLlNldHRpbmdzDQppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuQ29tcG9uZW50QWN0aXZpdHkNCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5TeXN0ZW1CYXJTdHlsZQ0KaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2Uuc2V0Q29udGVudA0KaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmVuYWJsZUVkZ2VUb0VkZ2UNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuSW50ZW50Q29tcGF0DQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmNvbXBvc2UuY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlDQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlDQppbXBvcnQgY28uYXNzc2llLnFybGlicmUuY3Jhc2guQ3Jhc2hSZXBvcnQNCmltcG9ydCBjby5hc3NzaWUucXJsaWJyZS5jcmFzaC5DcmFzaFN0b3JlDQppbXBvcnQgY28uYXNzc2llLnFybGlicmUuY3Jhc2guY3Jhc2hGaWxlDQppbXBvcnQgY28uYXNzc2llLnFybGlicmUuZGF0YS5PbmJvYXJkaW5nU3RvcmUNCmltcG9ydCBjby5hc3NzaWUucXJsaWJyZS5kYXRhLlBhaXJpbmdTdG9yZQ0KaW1wb3J0IGNvLmFzc3NpZS5xcmxpYnJlLmRhdGEuZGVjb2RlUXJGcm9tSW1hZ2UNCmltcG9ydCBjby5hc3NzaWUucXJsaWJyZS5ub3RpZmljYXRpb25zLkxpc3RlbmVyQ29ubmVjdGlvbg0KaW1wb3J0IGNvLmFzc3NpZS5xcmxpYnJlLmRhdGEuRGV2aWNlVG9rZW5TdG9yZQ0KaW1wb3J0IGNvLmFzc3NpZS5xcmxpYnJlLmVtYWlsLkVtYWlsV2F0Y2hTZXR0aW5nDQppbXBvcnQgY28uYXNzc2llLnFybGlicmUubm90aWZpY2F0aW9ucy5Ob3RpZmljYXRpb25BY2Nlc3MNCmltcG9ydCBjby5hc3NzaWUucXJsaWJyZS5zcGVha2VyLlNwZWFrZXJTZXJ2aWNlDQppbXBvcnQgY28uYXNzc2llLnFybGlicmUudWkuQnJlQlNoYXJlDQppbXBvcnQgY28uYXNzc2llLnFybGlicmUudWkuQnJlQlNoYXJlT3V0Y29tZQ0KaW1wb3J0IGNvLmFzc3NpZS5xcmxpYnJlLnVpLlFyTGlicmVBcHANCmltcG9ydCBjby5hc3NzaWUucXJsaWJyZS51aS5icmVCU2hhcmVPdXRjb21lDQppbXBvcnQgY28uYXNzc2llLnFybGlicmUudWkuUXJMaWJyZVRoZW1lDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dA0KDQpjbGFzcyBNYWluQWN0aXZpdHkgOiBDb21wb25lbnRBY3Rpdml0eSgpIHsNCg0KICAgIHByaXZhdGUgdmFyIG5vdGlmaWNhdGlvbkFjY2VzcyBieSBtdXRhYmxlU3RhdGVPZihmYWxzZSkNCiAgICBwcml2YXRlIHZhciBjcmFzaFJlcG9ydCBieSBtdXRhYmxlU3RhdGVPZjxTdHJpbmc/PihudWxsKQ0KDQogICAgLy8gQSBzaGFyZSBpcyBoYW5kZWQgdG8gdGhlIHNoZWxsIGFzIHRoZSBvdXRjb21lIG9ubHk7IHRoZSBwYXlsb2FkIHN0YXlzIGluDQogICAgLy8gdGhlIHByaXZhdGUgc3RvcmUgYW5kIGlzIG5ldmVyIGxvZ2dlZC4NCiAgICBwcml2YXRlIHZhciBicmVCU2hhcmUgYnkgbXV0YWJsZVN0YXRlT2Y8QnJlQlNoYXJlPz4obnVsbCkNCiAgICBwcml2YXRlIHZhciBzaGFyZVNlcXVlbmNlID0gMEwNCg0KICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsNCiAgICAgICAgc3VwZXIub25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlKQ0KICAgICAgICAvLyBUaGUgYXBwIGlzIGxpZ2h0IG9ubHksIHNvIGJvdGggc3lzdGVtIGJhcnMga2VlcCBkYXJrIGljb25zLiBUaGUgc2NyaW0NCiAgICAgICAgLy8gbWF0Y2hlcyB0aGUgcGFnZSBzbyBkZXZpY2VzIHRoYXQgcmVzcGVjdCBpdCBkbyBub3Qgc2hvdyBhIG1pc21hdGNoZWQNCiAgICAgICAgLy8gYmFuZCBhbmQgdGhlIGZpcnN0IGZyYW1lIG5ldmVyIGZsYXNoZXMgd2hpdGUtb24td2hpdGUuDQogICAgICAgIHZhbCBwYWdlU2NyaW0gPSAweEZGRjdGN0Y3LnRvSW50KCkNCiAgICAgICAgZW5hYmxlRWRnZVRvRWRnZSgNCiAgICAgICAgICAgIHN0YXR1c0JhclN0eWxlID0gU3lzdGVtQmFyU3R5bGUubGlnaHQocGFnZVNjcmltLCBwYWdlU2NyaW0pLA0KICAgICAgICAgICAgbmF2aWdhdGlvbkJhclN0eWxlID0gU3lzdGVtQmFyU3R5bGUubGlnaHQocGFnZVNjcmltLCBwYWdlU2NyaW0pLA0KICAgICAgICApDQogICAgICAgIHZhbCBjcmFzaFN0b3JlID0gQ3Jhc2hTdG9yZShjcmFzaEZpbGUoZmlsZXNEaXIpKQ0KICAgICAgICBjcmFzaFJlcG9ydCA9IGNyYXNoU3RvcmUucmVhZCgpDQogICAgICAgIHZhbCBvbmJvYXJkaW5nU3RvcmUgPSBPbmJvYXJkaW5nU3RvcmUodGhpcykNCiAgICAgICAgc2V0Q29udGVudCB7DQogICAgICAgICAgICBRckxpYnJlVGhlbWUgew0KICAgICAgICAgICAgICAgIHZhbCBsaXN0ZW5lckNvbm5lY3RlZCBieQ0KICAgICAgICAgICAgICAgICAgICBMaXN0ZW5lckNvbm5lY3Rpb24uY29ubmVjdGVkLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZSgpDQogICAgICAgICAgICAgICAgLy8gVGhlIHNwZWFrZXIgbGluayBhbmQgaXRzIHZvaWNlIGJlbG9uZyB0byBTcGVha2VyU2VydmljZS4gVGhlDQogICAgICAgICAgICAgICAgLy8gYWN0aXZpdHkgb25seSByZW5kZXJzIHRoZSBzZXR0aW5ncyBzdXJmYWNlOyB0aGUgcGFpcmluZw0KICAgICAgICAgICAgICAgIC8vIHNjcmVlbiByZWFkcyB0aGUgc2VydmljZSBzdGF0ZSBkaXJlY3RseS4NCiAgICAgICAgICAgICAgICBRckxpYnJlQXBwKA0KICAgICAgICAgICAgICAgICAgICBub3RpZmljYXRpb25BY2Nlc3MgPSBub3RpZmljYXRpb25BY2Nlc3MsDQogICAgICAgICAgICAgICAgICAgIGxpc3RlbmVyQ29ubmVjdGVkID0gbGlzdGVuZXJDb25uZWN0ZWQsDQogICAgICAgICAgICAgICAgICAgIG9uT3Blbk5vdGlmaWNhdGlvblNldHRpbmdzID0gOjpvcGVuTm90aWZpY2F0aW9uU2V0dGluZ3MsDQogICAgICAgICAgICAgICAgICAgIGJyZUJTaGFyZSA9IGJyZUJTaGFyZSwNCiAgICAgICAgICAgICAgICAgICAgY3Jhc2hSZXBvcnQgPSBjcmFzaFJlcG9ydCwNCiAgICAgICAgICAgICAgICAgICAgb25SZXBvcnRDcmFzaCA9IHsgcmVwb3J0IC0+DQogICAgICAgICAgICAgICAgICAgICAgICBvcGVuQ3Jhc2hSZXBvcnQocmVwb3J0KQ0KICAgICAgICAgICAgICAgICAgICAgICAgY3Jhc2hTdG9yZS5jbGVhcigpDQogICAgICAgICAgICAgICAgICAgICAgICBjcmFzaFJlcG9ydCA9IG51bGwNCiAgICAgICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICAgICAgb25EaXNtaXNzQ3Jhc2ggPSB7DQogICAgICAgICAgICAgICAgICAgICAgICBjcmFzaFN0b3JlLmNsZWFyKCkNCiAgICAgICAgICAgICAgICAgICAgICAgIGNyYXNoUmVwb3J0ID0gbnVsbA0KICAgICAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgICAgICBvbmJvYXJkaW5nU2VlbiA9IG9uYm9hcmRpbmdTdG9yZS5zZWVuKCksDQogICAgICAgICAgICAgICAgICAgIG9uT25ib2FyZGluZ1NlZW4gPSBvbmJvYXJkaW5nU3RvcmU6Om1hcmtTZWVuLA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICAvLyBBIHJvdGF0aW9uIHJlY3JlYXRlcyB0aGUgYWN0aXZpdHkgd2l0aCB0aGUgc2FtZSBTRU5EIGludGVudC4gVGhlDQogICAgICAgIC8vIHN0b3JlZCBjb2RlIGFscmVhZHkgc3Vydml2ZXMgaW4gcHJlZmVyZW5jZXMsIHNvIG9ubHkgYSBmcmVzaCBsYXVuY2gNCiAgICAgICAgLy8gaW1wb3J0cyBpdC4NCiAgICAgICAgaWYgKHNhdmVkSW5zdGFuY2VTdGF0ZSA9PSBudWxsKSBoYW5kbGVTaGFyZShpbnRlbnQpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW4gb3BlbkNyYXNoUmVwb3J0KHJlcG9ydDogU3RyaW5nKSB7DQogICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoSW50ZW50LkFDVElPTl9WSUVXLCBVcmkucGFyc2UoQ3Jhc2hSZXBvcnQuaXNzdWVVcmwocmVwb3J0KSkpDQogICAgICAgIHRyeSB7DQogICAgICAgICAgICBzdGFydEFjdGl2aXR5KGludGVudCkNCiAgICAgICAgfSBjYXRjaCAoXzogQWN0aXZpdHlOb3RGb3VuZEV4Y2VwdGlvbikgew0KICAgICAgICB9DQogICAgfQ0KDQogICAgb3ZlcnJpZGUgZnVuIG9uTmV3SW50ZW50KGludGVudDogSW50ZW50KSB7DQogICAgICAgIHN1cGVyLm9uTmV3SW50ZW50KGludGVudCkNCiAgICAgICAgc2V0SW50ZW50KGludGVudCkNCiAgICAgICAgaGFuZGxlU2hhcmUoaW50ZW50KQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1biBvblN0YXJ0KCkgew0KICAgICAgICBzdXBlci5vblN0YXJ0KCkNCiAgICAgICAgLy8gVGhlIHNlcnZpY2Uga2VlcHMgdGhlIHNwZWFrZXIgbGluayBhbGl2ZSBhY3Jvc3MgYSBsb2NrIG9yIGENCiAgICAgICAgLy8gYmFja2dyb3VuZGVkIGFwcC4gUmVjb25jaWxlIG9uIGxhdW5jaCBzbyBhIHNwZWFrZXIgdGhhdCB3YXMgZm9yY2UtDQogICAgICAgIC8vIHN0b3BwZWQgb3IgcmVzdGFydGVkIGNvbWVzIGJhY2sgbGlzdGVuaW5nOyB0aGUgY2FwdHVyZSByb2xlIG9ubHkNCiAgICAgICAgLy8gc3RvcHMgYSBsZWZ0b3ZlciBzZXJ2aWNlLg0KICAgICAgICBpZiAoIUJ1aWxkQ29uZmlnLkxJVEUpIHsNCiAgICAgICAgICAgIFNwZWFrZXJTZXJ2aWNlLnJlY29uY2lsZSh0aGlzKQ0KICAgICAgICB9DQogICAgICAgIC8vIFRoZSBlbWFpbCB3YXRjaCBpcyBhIGZvcmVncm91bmQgc2VydmljZSwgc28gY2xvc2luZyB0aGUgVUkgZG9lcyBub3QNCiAgICAgICAgLy8gc3RvcCBpdC4gQSByZWluc3RhbGwsIGEgcmVib290IG9yIGFuIE9FTSBraWxsIGNhbiBsZWF2ZSBpdCBzdG9wcGVkDQogICAgICAgIC8vIHdoaWxlIHRoZSBwcmVmZXJlbmNlIHN0YXlzIG9uOyBhc2tpbmcgYWdhaW4gb24gZXZlcnkgZm9yZWdyb3VuZGluZw0KICAgICAgICAvLyBicmluZ3MgaXQgYmFjayB3aXRob3V0IGEgbWFudWFsIHRvZ2dsZS4NCiAgICAgICAgaWYgKEJ1aWxkQ29uZmlnLkxJVEUgJiYNCiAgICAgICAgICAgIEVtYWlsV2F0Y2hTZXR0aW5nLmlzRW5hYmxlZCh0aGlzKSAmJg0KICAgICAgICAgICAgRGV2aWNlVG9rZW5TdG9yZSh0aGlzKS5sb2FkKCkgIT0gbnVsbA0KICAgICAgICApIHsNCiAgICAgICAgICAgIEVtYWlsV2F0Y2hTZXR0aW5nLnN0YXJ0KHRoaXMpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBvdmVycmlkZSBmdW4gb25SZXN1bWUoKSB7DQogICAgICAgIHN1cGVyLm9uUmVzdW1lKCkNCiAgICAgICAgLy8gVGhlIHVzZXIgbWF5IGhhdmUgZmxpcHBlZCB0aGUgc3dpdGNoIGluIHN5c3RlbSBzZXR0aW5ncy4NCiAgICAgICAgaWYgKEJ1aWxkQ29uZmlnLkxJVEUpIHsNCiAgICAgICAgICAgIG5vdGlmaWNhdGlvbkFjY2VzcyA9IGZhbHNlDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBub3RpZmljYXRpb25BY2Nlc3MgPSBOb3RpZmljYXRpb25BY2Nlc3MuaXNHcmFudGVkKHRoaXMpDQogICAgICAgICAgICAvLyBBIGZvcmNlLXN0b3Agb3IgYSByZWJvb3QgbGVhdmVzIHRoZSBsaXN0ZW5lciB1bmJvdW5kIGV2ZW4gd2hpbGUNCiAgICAgICAgICAgIC8vIHRoZSBzZXR0aW5nIHN0YXlzIG9uLiBBc2tpbmcgdGhlIHN5c3RlbSB0byByZWJpbmQgZml4ZXMgdGhhdC4NCiAgICAgICAgICAgIE5vdGlmaWNhdGlvbkFjY2Vzcy5yZXF1ZXN0UmViaW5kKHRoaXMpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiBIYW5kbGVzIEFDVElPTl9TRU5EIGZyb20gdGhlIHNoYXJlIHNoZWV0LiBBbiBpbWFnZSBpcyBkZWNvZGVkIHdpdGggWlhpbmcNCiAgICAgKiBvZmYgdGhlIG1haW4gdGhyZWFkOyBwbGFpbiB0ZXh0IGlzIHVzZWQgYXMtaXMuIE9ubHkgYSBwYXlsb2FkIHRoYXQNCiAgICAgKiBwYXNzZXMgdGhlIEJyZS1CIHNoYXBlIGNoZWNrIGlzIHN0b3JlZCwgYW5kIHRoZSBRUiB0YWIgaXMgc2hvd24gd2l0aA0KICAgICAqIHRoZSByZXN1bHQuIEFuIGltYWdlIHdob3NlIFFSIGNhbm5vdCBiZSByZWFkIGlzIHJlcG9ydGVkIGFzIHN1Y2ggYW5kDQogICAgICogbmV2ZXIgZmFsbHMgYmFjayB0byB0aGUgY2FwdGlvbiB0ZXh0OyBhbiB1bnVzYWJsZSB0ZXh0IHNoYXJlIHN0b3Jlcw0KICAgICAqIG5vdGhpbmcgYW5kIHNob3dzIHRoZSBnZW5lcmFsIGlubGluZSBtZXNzYWdlLg0KICAgICAqLw0KICAgIHByaXZhdGUgZnVuIGhhbmRsZVNoYXJlKGludGVudDogSW50ZW50Pykgew0KICAgICAgICBpZiAoaW50ZW50Py5hY3Rpb24gIT0gSW50ZW50LkFDVElPTl9TRU5EKSByZXR1cm4NCiAgICAgICAgdmFsIHNoYXJlZFRleHQgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoSW50ZW50LkVYVFJBX1RFWFQpDQogICAgICAgIHZhbCBzdHJlYW0gPSBJbnRlbnRDb21wYXQuZ2V0UGFyY2VsYWJsZUV4dHJhKA0KICAgICAgICAgICAgaW50ZW50LA0KICAgICAgICAgICAgSW50ZW50LkVYVFJBX1NUUkVBTSwNCiAgICAgICAgICAgIFVyaTo6Y2xhc3MuamF2YSwNCiAgICAgICAgKQ0KICAgICAgICBpZiAoc3RyZWFtID09IG51bGwgJiYgc2hhcmVkVGV4dC5pc051bGxPckJsYW5rKCkpIHJldHVybg0KDQogICAgICAgIGlmIChzdHJlYW0gPT0gbnVsbCkgew0KICAgICAgICAgICAgcHVibGlzaFNoYXJlKHNoYXJlZFRleHQsIGhhZEltYWdlID0gZmFsc2UpDQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgfQ0KICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgdmFsIGRlY29kZWQgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgew0KICAgICAgICAgICAgICAgIGRlY29kZVFyRnJvbUltYWdlKHRoaXNATWFpbkFjdGl2aXR5LCBzdHJlYW0pDQogICAgICAgICAgICB9DQogICAgICAgICAgICBwdWJsaXNoU2hhcmUoZGVjb2RlZCwgaGFkSW1hZ2UgPSB0cnVlKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW4gcHVibGlzaFNoYXJlKGRlY29kZWQ6IFN0cmluZz8sIGhhZEltYWdlOiBCb29sZWFuKSB7DQogICAgICAgIHZhbCBzdG9yZSA9IFBhaXJpbmdTdG9yZSh0aGlzKQ0KICAgICAgICB2YWwgb3V0Y29tZSA9IHdoZW4gKHZhbCBjbGFzc2lmaWVkID0gYnJlQlNoYXJlT3V0Y29tZShkZWNvZGVkLCBoYWRJbWFnZSkpIHsNCiAgICAgICAgICAgIEJyZUJTaGFyZU91dGNvbWUuSU1QT1JURUQgLT4NCiAgICAgICAgICAgICAgICBpZiAoZGVjb2RlZCAhPSBudWxsICYmIHN0b3JlLnNhdmVCcmVCQ29kZShkZWNvZGVkKSkgew0KICAgICAgICAgICAgICAgICAgICBjbGFzc2lmaWVkDQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgQnJlQlNoYXJlT3V0Y29tZS5OT1RfQlJFQg0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIEJyZUJTaGFyZU91dGNvbWUuTk9UX0JSRUIsIEJyZUJTaGFyZU91dGNvbWUuSU1BR0VfVU5SRUFEQUJMRSAtPiBjbGFzc2lmaWVkDQogICAgICAgIH0NCiAgICAgICAgYnJlQlNoYXJlID0gQnJlQlNoYXJlKGlkID0gKytzaGFyZVNlcXVlbmNlLCBvdXRjb21lID0gb3V0Y29tZSkNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBvcGVuTm90aWZpY2F0aW9uU2V0dGluZ3MoKSB7DQogICAgICAgIHRyeSB7DQogICAgICAgICAgICBzdGFydEFjdGl2aXR5KEludGVudChTZXR0aW5ncy5BQ1RJT05fTk9USUZJQ0FUSU9OX0xJU1RFTkVSX1NFVFRJTkdTKSkNCiAgICAgICAgfSBjYXRjaCAoXzogQWN0aXZpdHlOb3RGb3VuZEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICBzdGFydEFjdGl2aXR5KEludGVudChTZXR0aW5ncy5BQ1RJT05fU0VUVElOR1MpKQ0KICAgICAgICAgICAgfSBjYXRjaCAoXzogQWN0aXZpdHlOb3RGb3VuZEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgICAgIC8vIE5vIHNldHRpbmdzIGFjdGl2aXR5IHRvIG9wZW4gb24gdGhpcyBkZXZpY2UuIFRoZSBwZXJtaXNzaW9uDQogICAgICAgICAgICAgICAgLy8gY2FyZCBzdGlsbCBleHBsYWlucyB3aGF0IGlzIG1pc3NpbmcuDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQp9DQo=
+package co.asssie.qrlibre
+
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.net.Uri
+import android.os.Bundle
+import android.provider.Settings
+import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.core.content.IntentCompat
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
+import co.asssie.qrlibre.crash.CrashReport
+import co.asssie.qrlibre.crash.CrashStore
+import co.asssie.qrlibre.crash.crashFile
+import co.asssie.qrlibre.data.OnboardingStore
+import co.asssie.qrlibre.data.PairingStore
+import co.asssie.qrlibre.data.decodeQrFromImage
+import co.asssie.qrlibre.notifications.ListenerConnection
+import co.asssie.qrlibre.data.DeviceTokenStore
+import co.asssie.qrlibre.email.EmailWatchSetting
+import co.asssie.qrlibre.notifications.NotificationAccess
+import co.asssie.qrlibre.speaker.SpeakerService
+import co.asssie.qrlibre.ui.BreBShare
+import co.asssie.qrlibre.ui.BreBShareOutcome
+import co.asssie.qrlibre.ui.QrLibreApp
+import co.asssie.qrlibre.ui.breBShareOutcome
+import co.asssie.qrlibre.ui.QrLibreTheme
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class MainActivity : ComponentActivity() {
+
+    private var notificationAccess by mutableStateOf(false)
+    private var crashReport by mutableStateOf<String?>(null)
+
+    // A share is handed to the shell as the outcome only; the payload stays in
+    // the private store and is never logged.
+    private var breBShare by mutableStateOf<BreBShare?>(null)
+    private var shareSequence = 0L
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        // The app is light only, so both system bars keep dark icons. The scrim
+        // matches the page so devices that respect it do not show a mismatched
+        // band and the first frame never flashes white-on-white.
+        val pageScrim = 0xFFF7F7F7.toInt()
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.light(pageScrim, pageScrim),
+            navigationBarStyle = SystemBarStyle.light(pageScrim, pageScrim),
+        )
+        val crashStore = CrashStore(crashFile(filesDir))
+        crashReport = crashStore.read()
+        val onboardingStore = OnboardingStore(this)
+        setContent {
+            QrLibreTheme {
+                val listenerConnected by
+                    ListenerConnection.connected.collectAsStateWithLifecycle()
+                // The speaker link and its voice belong to SpeakerService. The
+                // activity only renders the settings surface; the pairing
+                // screen reads the service state directly.
+                QrLibreApp(
+                    notificationAccess = notificationAccess,
+                    listenerConnected = listenerConnected,
+                    onOpenNotificationSettings = ::openNotificationSettings,
+                    breBShare = breBShare,
+                    crashReport = crashReport,
+                    onReportCrash = { report ->
+                        openCrashReport(report)
+                        crashStore.clear()
+                        crashReport = null
+                    },
+                    onDismissCrash = {
+                        crashStore.clear()
+                        crashReport = null
+                    },
+                    onboardingSeen = onboardingStore.seen(),
+                    onOnboardingSeen = onboardingStore::markSeen,
+                )
+            }
+        }
+        // A rotation recreates the activity with the same SEND intent. The
+        // stored code already survives in preferences, so only a fresh launch
+        // imports it.
+        if (savedInstanceState == null) handleShare(intent)
+    }
+
+    private fun openCrashReport(report: String) {
+        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(CrashReport.issueUrl(report)))
+        try {
+            startActivity(intent)
+        } catch (_: ActivityNotFoundException) {
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        handleShare(intent)
+    }
+
+    override fun onStart() {
+        super.onStart()
+        // The service keeps the speaker link alive across a lock or a
+        // backgrounded app. Reconcile on launch so a speaker that was force-
+        // stopped or restarted comes back listening; the capture role only
+        // stops a leftover service.
+        if (!BuildConfig.LITE) {
+            SpeakerService.reconcile(this)
+        }
+        // The email watch is a foreground service, so closing the UI does not
+        // stop it. A reinstall, a reboot or an OEM kill can leave it stopped
+        // while the preference stays on; asking again on every foregrounding
+        // brings it back without a manual toggle.
+        if (BuildConfig.LITE &&
+            EmailWatchSetting.isEnabled(this) &&
+            DeviceTokenStore(this).load() != null
+        ) {
+            EmailWatchSetting.start(this)
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // The user may have flipped the switch in system settings.
+        if (BuildConfig.LITE) {
+            notificationAccess = false
+        } else {
+            notificationAccess = NotificationAccess.isGranted(this)
+            // A force-stop or a reboot leaves the listener unbound even while
+            // the setting stays on. Asking the system to rebind fixes that.
+            NotificationAccess.requestRebind(this)
+        }
+    }
+
+    /**
+     * Handles ACTION_SEND from the share sheet. An image is decoded with ZXing
+     * off the main thread; plain text is used as-is. Only a payload that
+     * passes the Bre-B shape check is stored, and the QR tab is shown with
+     * the result. An image whose QR cannot be read is reported as such and
+     * never falls back to the caption text; an unusable text share stores
+     * nothing and shows the general inline message.
+     */
+    private fun handleShare(intent: Intent?) {
+        if (intent?.action != Intent.ACTION_SEND) return
+        val sharedText = intent.getStringExtra(Intent.EXTRA_TEXT)
+        val stream = IntentCompat.getParcelableExtra(
+            intent,
+            Intent.EXTRA_STREAM,
+            Uri::class.java,
+        )
+        if (stream == null && sharedText.isNullOrBlank()) return
+
+        if (stream == null) {
+            publishShare(sharedText, hadImage = false)
+            return
+        }
+        lifecycleScope.launch {
+            val decoded = withContext(Dispatchers.IO) {
+                decodeQrFromImage(this@MainActivity, stream)
+            }
+            publishShare(decoded, hadImage = true)
+        }
+    }
+
+    private fun publishShare(decoded: String?, hadImage: Boolean) {
+        val store = PairingStore(this)
+        val outcome = when (val classified = breBShareOutcome(decoded, hadImage)) {
+            BreBShareOutcome.IMPORTED ->
+                if (decoded != null && store.saveBreBCode(decoded)) {
+                    classified
+                } else {
+                    BreBShareOutcome.NOT_BREB
+                }
+            BreBShareOutcome.NOT_BREB, BreBShareOutcome.IMAGE_UNREADABLE -> classified
+        }
+        breBShare = BreBShare(id = ++shareSequence, outcome = outcome)
+    }
+
+    private fun openNotificationSettings() {
+        try {
+            startActivity(Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))
+        } catch (_: ActivityNotFoundException) {
+            try {
+                startActivity(Intent(Settings.ACTION_SETTINGS))
+            } catch (_: ActivityNotFoundException) {
+                // No settings activity to open on this device. The permission
+                // card still explains what is missing.
+            }
+        }
+    }
+}

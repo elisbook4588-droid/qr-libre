@@ -1,1 +1,65 @@
-LS0gUnVuIE9OTFkgYWdhaW5zdCBhIGRpc3Bvc2FibGUgU3VwYWJhc2UgbG9jYWwvdGVzdCBkYXRhYmFzZSBhZnRlciBtaWdyYXRpb25zLg0KLS0gcHNxbCAtdiBPTl9FUlJPUl9TVE9QPTEgLWYgYmFja2VuZC90ZXN0cy9maW5hbmNlX3Ntb2tlLnNxbA0KLS0gU2V0IHVwIHRlc3QgdXNlcnMgdmlhIFN1cGFiYXNlIEF1dGggYWRtaW4gaW4gdGhlIGRpc3Bvc2FibGUgcHJvamVjdCBmaXJzdC4NCi0tIFN1cHBseSBJRHMgd2l0aCBwc3FsIC12IG93bmVyX2lkPS4uLiAtdiBjYXNoaWVyX2lkPS4uLiAtdiBvdXRzaWRlcl9pZD0uLi4NClxzZXQgT05fRVJST1JfU1RPUCBvbg0KYmVnaW47DQpzZWxlY3Qgc2V0X2NvbmZpZygncmVxdWVzdC5qd3QuY2xhaW0uc3ViJywgOidvd25lcl9pZCcsIHRydWUpOw0Kc2VsZWN0IHNldF9jb25maWcoJ3Rlc3Qub3duZXInLCA6J293bmVyX2lkJywgdHJ1ZSk7DQpzZWxlY3Qgc2V0X2NvbmZpZygndGVzdC5jYXNoaWVyJywgOidjYXNoaWVyX2lkJywgdHJ1ZSk7DQpzZWxlY3Qgc2V0X2NvbmZpZygndGVzdC5vdXRzaWRlcicsIDonb3V0c2lkZXJfaWQnLCB0cnVlKTsNCmNyZWF0ZSBvciByZXBsYWNlIGZ1bmN0aW9uIHBnX3RlbXAudGVzdF9pbnZpdGVfbWVtYmVyKHBfd29ya3NwYWNlIHV1aWQscF91c2VyIHV1aWQscF9yb2xlIHRleHQpDQpyZXR1cm5zIHZvaWQgbGFuZ3VhZ2UgcGxwZ3NxbCBzZWN1cml0eSBkZWZpbmVyIHNldCBzZWFyY2hfcGF0aD0nJyBhcyAkJA0KZGVjbGFyZSB2X2ludml0YXRpb24gdXVpZDsgdl90b2tlbiB0ZXh0OyB2X2VtYWlsIHRleHQ7DQpiZWdpbg0KIHNlbGVjdCB1LmVtYWlsIGludG8gdl9lbWFpbCBmcm9tIGF1dGgudXNlcnMgdSB3aGVyZSB1LmlkPXBfdXNlcjsNCiBwZXJmb3JtIHNldF9jb25maWcoJ3JlcXVlc3Quand0LmNsYWltLnN1YicsY3VycmVudF9zZXR0aW5nKCd0ZXN0Lm93bmVyJyksdHJ1ZSk7DQogc2VsZWN0IGkuaW52aXRhdGlvbl9pZCxpLmludml0YXRpb25fdG9rZW4gaW50byB2X2ludml0YXRpb24sdl90b2tlbg0KIGZyb20gcHVibGljLmVudmF4X2NyZWF0ZV9pbnZpdGF0aW9uKHBfd29ya3NwYWNlLHZfZW1haWwscF9yb2xlKSBpOw0KIHBlcmZvcm0gc2V0X2NvbmZpZygncmVxdWVzdC5qd3QuY2xhaW0uc3ViJyxwX3VzZXI6OnRleHQsdHJ1ZSk7DQogcGVyZm9ybSBwdWJsaWMuZW52YXhfYWNjZXB0X2ludml0YXRpb24odl9pbnZpdGF0aW9uLHZfdG9rZW4pOw0KIHBlcmZvcm0gc2V0X2NvbmZpZygncmVxdWVzdC5qd3QuY2xhaW0uc3ViJyxjdXJyZW50X3NldHRpbmcoJ3Rlc3Qub3duZXInKSx0cnVlKTsNCmVuZCAkJDsNCnNldCBsb2NhbCByb2xlIGF1dGhlbnRpY2F0ZWQ7DQpkbyAkJA0KZGVjbGFyZSB3IHV1aWQ7IHByaXZhdGVfdyB1dWlkOyBhIHV1aWQ7IGJhbmsgdXVpZDsgcHJpdmF0ZV9hIHV1aWQ7IG8gdXVpZDsgbzIgdXVpZDsgcCB1dWlkOyByIHV1aWQ7IGsgdXVpZDo9Z2VuX3JhbmRvbV91dWlkKCk7IHRzIHRpbWVzdGFtcHR6Oj1ub3coKTsgcGF5bG9hZCBqc29uYjsgYiBudW1lcmljOyBibG9ja2VkIGJvb2xlYW46PWZhbHNlOw0KYmVnaW4NCiB3Oj1wdWJsaWMuZW52YXhfY3JlYXRlX3dvcmtzcGFjZSgnVGVzdCBidXNpbmVzcycsJ2J1c2luZXNzJyk7DQogcHJpdmF0ZV93Oj1wdWJsaWMuZW52YXhfY3JlYXRlX3dvcmtzcGFjZSgnVGVzdCBwcml2YXRlJywncGVyc29uYWwnKTsNCiBhOj1wdWJsaWMuZW52YXhfY3JlYXRlX2FjY291bnQodywnVGlsbCcsJ2Nhc2gnKTsNCiBiYW5rOj1wdWJsaWMuZW52YXhfY3JlYXRlX2FjY291bnQodywnQmFuaycsJ2JhbmsnKTsNCiBwcml2YXRlX2E6PXB1YmxpYy5lbnZheF9jcmVhdGVfYWNjb3VudChwcml2YXRlX3csJ1ByaXZhdGUgYmFuaycsJ2JhbmsnKTsNCiBvOj1wdWJsaWMuZW52YXhfY3JlYXRlX29ibGlnYXRpb24odywnc2FsZScsJ2NyZWRpdCcsJ3JlY2VpdmFibGUnLDUwMDAwMDAwLCdDT1AnLGN1cnJlbnRfZGF0ZSszMCwnQTctVEVTVCcsZ2VuX3JhbmRvbV91dWlkKCkpOw0KIG8yOj1wdWJsaWMuZW52YXhfY3JlYXRlX29ibGlnYXRpb24odywnc2FsZScsJ2NyZWRpdCcsJ3JlY2VpdmFibGUnLDEwMDAwMDAwLCdDT1AnLGN1cnJlbnRfZGF0ZSszMCwnQTctVEVTVDInLGdlbl9yYW5kb21fdXVpZCgpKTsNCiBwZXJmb3JtIHBnX3RlbXAudGVzdF9pbnZpdGVfbWVtYmVyKHcsY3VycmVudF9zZXR0aW5nKCd0ZXN0LmNhc2hpZXInKTo6dXVpZCwnY2FzaGllcicpOw0KIHBlcmZvcm0gcHVibGljLmVudmF4X2dyYW50X2FjY291bnQodyxhLGN1cnJlbnRfc2V0dGluZygndGVzdC5jYXNoaWVyJyk6OnV1aWQsdHJ1ZSk7DQogcGF5bG9hZDo9anNvbmJfYnVpbGRfYXJyYXkoanNvbmJfYnVpbGRfb2JqZWN0KCdvYmxpZ2F0aW9uX2lkJyxvLCdhbW91bnRfbWlub3InLDIwMDAwMDAwKSk7DQogcDo9cHVibGljLmVudmF4X3JlY29yZF9wYXltZW50KHcsYSwnaW4nLCdjYXNoJywyMDAwMDAwMCwnQ09QJyx0cyxrLHBheWxvYWQpOw0KIHI6PXB1YmxpYy5lbnZheF9yZWNvcmRfcGF5bWVudCh3LGEsJ2luJywnY2FzaCcsMjAwMDAwMDAsJ0NPUCcsdHMsayxwYXlsb2FkKTsNCiBpZiBwPD5yIHRoZW4gcmFpc2UgZXhjZXB0aW9uICdJREVNUE9URU5DWV9GQUlMRUQnOyBlbmQgaWY7DQogc2VsZWN0IGJhbGFuY2VfbWlub3IgaW50byBiIGZyb20gcHVibGljLmVudmF4X29ibGlnYXRpb25fYmFsYW5jZXModykgd2hlcmUgaWQ9bzsNCiBpZiBiIGlzIGRpc3RpbmN0IGZyb20gMzAwMDAwMDAgdGhlbiByYWlzZSBleGNlcHRpb24gJ1BBUlRJQUxfQkFMQU5DRV9GQUlMRUQnOyBlbmQgaWY7DQogcGVyZm9ybSBwdWJsaWMuZW52YXhfcmVjb3JkX3BheW1lbnQodyxiYW5rLCdpbicsJ3RyYW5zZmVyJyw0MDAwMDAwMCwnQ09QJyx0cyxnZW5fcmFuZG9tX3V1aWQoKSxqc29uYl9idWlsZF9hcnJheShqc29uYl9idWlsZF9vYmplY3QoJ29ibGlnYXRpb25faWQnLG8sJ2Ftb3VudF9taW5vcicsMzAwMDAwMDApLGpzb25iX2J1aWxkX29iamVjdCgnb2JsaWdhdGlvbl9pZCcsbzIsJ2Ftb3VudF9taW5vcicsMTAwMDAwMDApKSk7DQogaWYgZXhpc3RzKHNlbGVjdCAxIGZyb20gcHVibGljLmVudmF4X29ibGlnYXRpb25fYmFsYW5jZXModykgd2hlcmUgcGF5bWVudF9zdGF0dXM8PidwYWlkJykgdGhlbiByYWlzZSBleGNlcHRpb24gJ01JWEVEX0dST1VQRURfRkFJTEVEJzsgZW5kIGlmOw0KIGJlZ2luDQogIHBlcmZvcm0gcHVibGljLmVudmF4X3JlY29yZF9wYXltZW50KHcsYSwnaW4nLCdjYXNoJywxLCdDT1AnLHRzLGdlbl9yYW5kb21fdXVpZCgpLGpzb25iX2J1aWxkX2FycmF5KGpzb25iX2J1aWxkX29iamVjdCgnb2JsaWdhdGlvbl9pZCcsbywnYW1vdW50X21pbm9yJywxKSkpOw0KIGV4Y2VwdGlvbiB3aGVuIHJhaXNlX2V4Y2VwdGlvbiB0aGVuDQogIGlmIHNxbGVycm08PidPQkxJR0FUSU9OX09WRVJQQVlNRU5UJyB0aGVuIHJhaXNlOyBlbmQgaWY7IGJsb2NrZWQ6PXRydWU7DQogZW5kOw0KIGlmIG5vdCBibG9ja2VkIHRoZW4gcmFpc2UgZXhjZXB0aW9uICdPVkVSUEFZTUVOVF9OT1RfQkxPQ0tFRCc7IGVuZCBpZjsNCiBpZiBleGlzdHMoc2VsZWN0IDEgZnJvbSBlbnZheC5jYXNoX3Bvc3Rpbmcgd2hlcmUgd29ya3NwYWNlX2lkPXcgZ3JvdXAgYnkgcGF5bWVudF9pZCxjdXJyZW5jeSBoYXZpbmcgc3VtKGRlYml0X21pbm9yKTw+c3VtKGNyZWRpdF9taW5vcikpIHRoZW4gcmFpc2UgZXhjZXB0aW9uICdVTkJBTEFOQ0VEJzsgZW5kIGlmOw0KIHBlcmZvcm0gc2V0X2NvbmZpZygncmVxdWVzdC5qd3QuY2xhaW0uc3ViJyxjdXJyZW50X3NldHRpbmcoJ3Rlc3QuY2FzaGllcicpLHRydWUpOw0KIGlmIGV4aXN0cyhzZWxlY3QgMSBmcm9tIGVudmF4LmFjY291bnQgd2hlcmUgaWQgaW4gKHByaXZhdGVfYSxiYW5rKSkgdGhlbiByYWlzZSBleGNlcHRpb24gJ0FDQ09VTlRfTEVBSyc7IGVuZCBpZjsNCiBpZiBleGlzdHMoc2VsZWN0IDEgZnJvbSBlbnZheC5wYXltZW50IHdoZXJlIGFjY291bnRfaWQ9YmFuaykgdGhlbiByYWlzZSBleGNlcHRpb24gJ1BBWU1FTlRfTEVBSyc7IGVuZCBpZjsNCiBpZiBub3QgZXhpc3RzKHNlbGVjdCAxIGZyb20gZW52YXguYWNjb3VudCB3aGVyZSBpZD1hKSB0aGVuIHJhaXNlIGV4Y2VwdGlvbiAnQUxMT1dFRF9BQ0NPVU5UX0hJRERFTic7IGVuZCBpZjsNCiBwZXJmb3JtIHNldF9jb25maWcoJ3JlcXVlc3Quand0LmNsYWltLnN1YicsY3VycmVudF9zZXR0aW5nKCd0ZXN0Lm91dHNpZGVyJyksdHJ1ZSk7DQogaWYgZXhpc3RzKHNlbGVjdCAxIGZyb20gZW52YXgud29ya3NwYWNlIHdoZXJlIGlkIGluICh3LHByaXZhdGVfdykpIHRoZW4gcmFpc2UgZXhjZXB0aW9uICdXT1JLU1BBQ0VfTEVBSyc7IGVuZCBpZjsNCiBibG9ja2VkOj1mYWxzZTsNCiBiZWdpbg0KICBwZXJmb3JtIHB1YmxpYy5lbnZheF9yZWNvcmRfcGF5bWVudCh3LGEsJ2luJywnY2FzaCcsMSwnQ09QJyx0cyxnZW5fcmFuZG9tX3V1aWQoKSwnW10nKTsNCiBleGNlcHRpb24gd2hlbiByYWlzZV9leGNlcHRpb24gdGhlbg0KICBpZiBzcWxlcnJtPD4nRk9SQklEREVOJyB0aGVuIHJhaXNlOyBlbmQgaWY7IGJsb2NrZWQ6PXRydWU7DQogZW5kOw0KIGlmIG5vdCBibG9ja2VkIHRoZW4gcmFpc2UgZXhjZXB0aW9uICdVTkFVVEhPUklaRURfV1JJVEUnOyBlbmQgaWY7DQplbmQgJCQ7DQpyb2xsYmFjazsNCg==
+-- Run ONLY against a disposable Supabase local/test database after migrations.
+-- psql -v ON_ERROR_STOP=1 -f backend/tests/finance_smoke.sql
+-- Set up test users via Supabase Auth admin in the disposable project first.
+-- Supply IDs with psql -v owner_id=... -v cashier_id=... -v outsider_id=...
+\set ON_ERROR_STOP on
+begin;
+select set_config('request.jwt.claim.sub', :'owner_id', true);
+select set_config('test.owner', :'owner_id', true);
+select set_config('test.cashier', :'cashier_id', true);
+select set_config('test.outsider', :'outsider_id', true);
+create or replace function pg_temp.test_invite_member(p_workspace uuid,p_user uuid,p_role text)
+returns void language plpgsql security definer set search_path='' as $$
+declare v_invitation uuid; v_token text; v_email text;
+begin
+ select u.email into v_email from auth.users u where u.id=p_user;
+ perform set_config('request.jwt.claim.sub',current_setting('test.owner'),true);
+ select i.invitation_id,i.invitation_token into v_invitation,v_token
+ from public.envax_create_invitation(p_workspace,v_email,p_role) i;
+ perform set_config('request.jwt.claim.sub',p_user::text,true);
+ perform public.envax_accept_invitation(v_invitation,v_token);
+ perform set_config('request.jwt.claim.sub',current_setting('test.owner'),true);
+end $$;
+set local role authenticated;
+do $$
+declare w uuid; private_w uuid; a uuid; bank uuid; private_a uuid; o uuid; o2 uuid; p uuid; r uuid; k uuid:=gen_random_uuid(); ts timestamptz:=now(); payload jsonb; b numeric; blocked boolean:=false;
+begin
+ w:=public.envax_create_workspace('Test business','business');
+ private_w:=public.envax_create_workspace('Test private','personal');
+ a:=public.envax_create_account(w,'Till','cash');
+ bank:=public.envax_create_account(w,'Bank','bank');
+ private_a:=public.envax_create_account(private_w,'Private bank','bank');
+ o:=public.envax_create_obligation(w,'sale','credit','receivable',50000000,'COP',current_date+30,'A7-TEST',gen_random_uuid());
+ o2:=public.envax_create_obligation(w,'sale','credit','receivable',10000000,'COP',current_date+30,'A7-TEST2',gen_random_uuid());
+ perform pg_temp.test_invite_member(w,current_setting('test.cashier')::uuid,'cashier');
+ perform public.envax_grant_account(w,a,current_setting('test.cashier')::uuid,true);
+ payload:=jsonb_build_array(jsonb_build_object('obligation_id',o,'amount_minor',20000000));
+ p:=public.envax_record_payment(w,a,'in','cash',20000000,'COP',ts,k,payload);
+ r:=public.envax_record_payment(w,a,'in','cash',20000000,'COP',ts,k,payload);
+ if p<>r then raise exception 'IDEMPOTENCY_FAILED'; end if;
+ select balance_minor into b from public.envax_obligation_balances(w) where id=o;
+ if b is distinct from 30000000 then raise exception 'PARTIAL_BALANCE_FAILED'; end if;
+ perform public.envax_record_payment(w,bank,'in','transfer',40000000,'COP',ts,gen_random_uuid(),jsonb_build_array(jsonb_build_object('obligation_id',o,'amount_minor',30000000),jsonb_build_object('obligation_id',o2,'amount_minor',10000000)));
+ if exists(select 1 from public.envax_obligation_balances(w) where payment_status<>'paid') then raise exception 'MIXED_GROUPED_FAILED'; end if;
+ begin
+  perform public.envax_record_payment(w,a,'in','cash',1,'COP',ts,gen_random_uuid(),jsonb_build_array(jsonb_build_object('obligation_id',o,'amount_minor',1)));
+ exception when raise_exception then
+  if sqlerrm<>'OBLIGATION_OVERPAYMENT' then raise; end if; blocked:=true;
+ end;
+ if not blocked then raise exception 'OVERPAYMENT_NOT_BLOCKED'; end if;
+ if exists(select 1 from envax.cash_posting where workspace_id=w group by payment_id,currency having sum(debit_minor)<>sum(credit_minor)) then raise exception 'UNBALANCED'; end if;
+ perform set_config('request.jwt.claim.sub',current_setting('test.cashier'),true);
+ if exists(select 1 from envax.account where id in (private_a,bank)) then raise exception 'ACCOUNT_LEAK'; end if;
+ if exists(select 1 from envax.payment where account_id=bank) then raise exception 'PAYMENT_LEAK'; end if;
+ if not exists(select 1 from envax.account where id=a) then raise exception 'ALLOWED_ACCOUNT_HIDDEN'; end if;
+ perform set_config('request.jwt.claim.sub',current_setting('test.outsider'),true);
+ if exists(select 1 from envax.workspace where id in (w,private_w)) then raise exception 'WORKSPACE_LEAK'; end if;
+ blocked:=false;
+ begin
+  perform public.envax_record_payment(w,a,'in','cash',1,'COP',ts,gen_random_uuid(),'[]');
+ exception when raise_exception then
+  if sqlerrm<>'FORBIDDEN' then raise; end if; blocked:=true;
+ end;
+ if not blocked then raise exception 'UNAUTHORIZED_WRITE'; end if;
+end $$;
+rollback;

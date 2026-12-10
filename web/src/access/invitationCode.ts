@@ -1,1 +1,11 @@
-Y29uc3QgVVVJRCA9IC9eWzAtOWEtZl17OH0tWzAtOWEtZl17NH0tWzEtOF1bMC05YS1mXXszfS1bODlhYl1bMC05YS1mXXszfS1bMC05YS1mXXsxMn0kL2k7CmNvbnN0IFRPS0VOID0gL15bMC05YS1mXXs5Nn0kL2k7CgpleHBvcnQgZnVuY3Rpb24gcGFyc2VJbnZpdGF0aW9uQ29kZSh2YWx1ZTogc3RyaW5nKTogeyBpbnZpdGF0aW9uSWQ6IHN0cmluZzsgdG9rZW46IHN0cmluZyB9IHwgbnVsbCB7CiAgY29uc3Qgc2VwYXJhdG9yID0gdmFsdWUuaW5kZXhPZignLicpOwogIGlmIChzZXBhcmF0b3IgPCAwIHx8IHZhbHVlLmluZGV4T2YoJy4nLCBzZXBhcmF0b3IgKyAxKSA+PSAwKSByZXR1cm4gbnVsbDsKICBjb25zdCBpbnZpdGF0aW9uSWQgPSB2YWx1ZS5zbGljZSgwLCBzZXBhcmF0b3IpLnRyaW0oKTsKICBjb25zdCB0b2tlbiA9IHZhbHVlLnNsaWNlKHNlcGFyYXRvciArIDEpLnRyaW0oKTsKICBpZiAoIVVVSUQudGVzdChpbnZpdGF0aW9uSWQpIHx8ICFUT0tFTi50ZXN0KHRva2VuKSkgcmV0dXJuIG51bGw7CiAgcmV0dXJuIHsgaW52aXRhdGlvbklkLCB0b2tlbiB9Owp9Cg==
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+const TOKEN = /^[0-9a-f]{96}$/i;
+
+export function parseInvitationCode(value: string): { invitationId: string; token: string } | null {
+  const separator = value.indexOf('.');
+  if (separator < 0 || value.indexOf('.', separator + 1) >= 0) return null;
+  const invitationId = value.slice(0, separator).trim();
+  const token = value.slice(separator + 1).trim();
+  if (!UUID.test(invitationId) || !TOKEN.test(token)) return null;
+  return { invitationId, token };
+}

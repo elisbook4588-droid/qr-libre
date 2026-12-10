@@ -1,1 +1,27 @@
-aW1wb3J0IHsgZmlyZUV2ZW50LCByZW5kZXIsIHNjcmVlbiB9IGZyb20gJ0B0ZXN0aW5nLWxpYnJhcnkvcmVhY3QnOwppbXBvcnQgeyBkZXNjcmliZSwgZXhwZWN0LCBpdCwgdmkgfSBmcm9tICd2aXRlc3QnOwppbXBvcnQgeyBBdWRpdFBhbmVsIH0gZnJvbSAnLi9BdWRpdFBhbmVsJzsKCmNvbnN0IGV2ZW50ID0gewogIGV2ZW50X2lkOiAnMTEnLCBhY3Rvcl9pZDogJzAwMDAwMDAwLTAwMDAtNDAwMC04MDAwLTAwMDAwMDAwMDAwMScsCiAgYWN0aW9uOiAncGF5bWVudC5tYW51YWxfcmVjb3JkZWQnLCBlbnRpdHlfaWQ6ICcwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDInLAogIGNyZWF0ZWRfYXQ6ICcyMDI2LTEyLTA4VDEyOjAwOjAwLjAwMFonLAp9OwoKZGVzY3JpYmUoJ0F1ZGl0UGFuZWwnLCAoKSA9PiB7CiAgaXQoJ3Nob3dzIGFuIGltbXV0YWJsZSBldmVudCBzdW1tYXJ5IHdpdGhvdXQgbXV0YXRpb24gY29udHJvbHMnLCAoKSA9PiB7CiAgICByZW5kZXIoPEF1ZGl0UGFuZWwgZXZlbnRzPXtbZXZlbnRdfSBjYW5Mb2FkTW9yZT17ZmFsc2V9IGxvYWRpbmc9e2ZhbHNlfSBvbkxvYWRNb3JlPXt2aS5mbigpfSAvPik7CiAgICBleHBlY3Qoc2NyZWVuLmdldEJ5Um9sZSgnaGVhZGluZycsIHsgbmFtZTogJ0hpc3RvcmlhbCBkZSBhdWRpdG9yw61hJyB9KSkudG9CZUluVGhlRG9jdW1lbnQoKTsKICAgIGV4cGVjdChzY3JlZW4uZ2V0QnlUZXh0KCdwYXltZW50Lm1hbnVhbF9yZWNvcmRlZCcpKS50b0JlSW5UaGVEb2N1bWVudCgpOwogICAgZXhwZWN0KHNjcmVlbi5nZXRCeVRleHQoL0FjdG9yIDAwMDAwMDAwLykpLnRvQmVJblRoZURvY3VtZW50KCk7CiAgICBleHBlY3Qoc2NyZWVuLnF1ZXJ5QnlSb2xlKCdidXR0b24nKSkubm90LnRvQmVJblRoZURvY3VtZW50KCk7CiAgICBleHBlY3Qoc2NyZWVuLnF1ZXJ5QnlSb2xlKCdmb3JtJykpLm5vdC50b0JlSW5UaGVEb2N1bWVudCgpOwogIH0pOwoKICBpdCgncGFnaW5hdGVzIG9sZGVyIGV2ZW50cyBvbmx5IHdoZW4gcmVxdWVzdGVkJywgKCkgPT4gewogICAgY29uc3Qgb25Mb2FkTW9yZSA9IHZpLmZuKCk7CiAgICByZW5kZXIoPEF1ZGl0UGFuZWwgZXZlbnRzPXtbXX0gY2FuTG9hZE1vcmUgbG9hZGluZz17ZmFsc2V9IG9uTG9hZE1vcmU9e29uTG9hZE1vcmV9IC8+KTsKICAgIGZpcmVFdmVudC5jbGljayhzY3JlZW4uZ2V0QnlSb2xlKCdidXR0b24nLCB7IG5hbWU6ICdDYXJnYXIgZXZlbnRvcyBhbnRlcmlvcmVzJyB9KSk7CiAgICBleHBlY3Qob25Mb2FkTW9yZSkudG9IYXZlQmVlbkNhbGxlZE9uY2UoKTsKICB9KTsKfSk7Cg==
+import { fireEvent, render, screen } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
+import { AuditPanel } from './AuditPanel';
+
+const event = {
+  event_id: '11', actor_id: '00000000-0000-4000-8000-000000000001',
+  action: 'payment.manual_recorded', entity_id: '00000000-0000-4000-8000-000000000002',
+  created_at: '2026-12-08T12:00:00.000Z',
+};
+
+describe('AuditPanel', () => {
+  it('shows an immutable event summary without mutation controls', () => {
+    render(<AuditPanel events={[event]} canLoadMore={false} loading={false} onLoadMore={vi.fn()} />);
+    expect(screen.getByRole('heading', { name: 'Historial de auditoría' })).toBeInTheDocument();
+    expect(screen.getByText('payment.manual_recorded')).toBeInTheDocument();
+    expect(screen.getByText(/Actor 00000000/)).toBeInTheDocument();
+    expect(screen.queryByRole('button')).not.toBeInTheDocument();
+    expect(screen.queryByRole('form')).not.toBeInTheDocument();
+  });
+
+  it('paginates older events only when requested', () => {
+    const onLoadMore = vi.fn();
+    render(<AuditPanel events={[]} canLoadMore loading={false} onLoadMore={onLoadMore} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Cargar eventos anteriores' }));
+    expect(onLoadMore).toHaveBeenCalledOnce();
+  });
+});

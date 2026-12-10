@@ -1,1 +1,174 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSwgdHlwZSBGb3JtRXZlbnQgfSBmcm9tICdyZWFjdCc7Cgp0eXBlIFdvcmtzcGFjZVJvbGUgPSAnYWRtaW4nIHwgJ2Nhc2hpZXInIHwgJ3NlbGxlcicgfCAndmVyaWZpZXInIHwgJ2FjY291bnRhbnQnIHwgJ2NvbGxlY3RvcicgfCAnYW5ub3VuY2VyJzsKdHlwZSBNZW1iZXIgPSB7IHVzZXJfaWQ6IHN0cmluZzsgZW1haWw6IHN0cmluZzsgcm9sZTogc3RyaW5nOyBhY3RpdmU6IGJvb2xlYW47IGpvaW5lZF9hdDogc3RyaW5nIHwgbnVsbCB9Owp0eXBlIEludml0YXRpb24gPSB7IGludml0YXRpb25faWQ6IHN0cmluZzsgZW1haWw6IHN0cmluZzsgcm9sZTogc3RyaW5nOyBjcmVhdGVkX2F0OiBzdHJpbmc7IGV4cGlyZXNfYXQ6IHN0cmluZzsgY3JlYXRlZF9ieTogc3RyaW5nIH07CnR5cGUgQ3JlYXRlZEludml0YXRpb24gPSB7IGludml0YXRpb25faWQ6IHN0cmluZzsgaW52aXRhdGlvbl90b2tlbjogc3RyaW5nOyBleHBpcmVzX2F0OiBzdHJpbmcgfTsKZXhwb3J0IHR5cGUgQWNjZXNzUnBjID0gKG5hbWU6IHN0cmluZywgYXJncz86IFJlY29yZDxzdHJpbmcsIHVua25vd24+KSA9PiBQcm9taXNlPHVua25vd24+Owpjb25zdCBjYWxsUnBjID0gYXN5bmMgPFQsPihycGM6IEFjY2Vzc1JwYywgbmFtZTogc3RyaW5nLCBhcmdzPzogUmVjb3JkPHN0cmluZywgdW5rbm93bj4pOiBQcm9taXNlPFQ+ID0+IGF3YWl0IHJwYyhuYW1lLCBhcmdzKSBhcyBUOwoKY29uc3Qgcm9sZXM6IHsgdmFsdWU6IFdvcmtzcGFjZVJvbGU7IGxhYmVsOiBzdHJpbmcgfVtdID0gWwogIHsgdmFsdWU6ICdhZG1pbicsIGxhYmVsOiAnQWRtaW5pc3RyYWRvcicgfSwKICB7IHZhbHVlOiAnY2FzaGllcicsIGxhYmVsOiAnQ2FqYScgfSwKICB7IHZhbHVlOiAnc2VsbGVyJywgbGFiZWw6ICdWZW5kZWRvcicgfSwKICB7IHZhbHVlOiAndmVyaWZpZXInLCBsYWJlbDogJ1ZlcmlmaWNhZG9yJyB9LAogIHsgdmFsdWU6ICdhY2NvdW50YW50JywgbGFiZWw6ICdDb250YWRvcicgfSwKICB7IHZhbHVlOiAnY29sbGVjdG9yJywgbGFiZWw6ICdDb2JyYWRvcicgfSwKICB7IHZhbHVlOiAnYW5ub3VuY2VyJywgbGFiZWw6ICdBbnVuY2lhZG9yJyB9LApdOwoKY29uc3Qgcm9sZUxhYmVsID0gKHJvbGU6IHN0cmluZykgPT4gcm9sZXMuZmluZCgoaXRlbSkgPT4gaXRlbS52YWx1ZSA9PT0gcm9sZSk/LmxhYmVsID8/IHJvbGU7CmNvbnN0IGRhdGVMYWJlbCA9ICh2YWx1ZTogc3RyaW5nIHwgbnVsbCkgPT4gdmFsdWUgPyBuZXcgRGF0ZSh2YWx1ZSkudG9Mb2NhbGVTdHJpbmcoJ2VzLUNPJykgOiAnU2luIGZlY2hhIHJlZ2lzdHJhZGEnOwpjb25zdCByZXF1aXJlUm93cyA9IDxULD4odmFsdWU6IHVua25vd24pOiBUW10gPT4gewogIGlmICghQXJyYXkuaXNBcnJheSh2YWx1ZSkpIHRocm93IG5ldyBFcnJvcignSU5WQUxJRF9ESVJFQ1RPUllfUkVTUE9OU0UnKTsKICByZXR1cm4gdmFsdWUgYXMgVFtdOwp9OwoKZXhwb3J0IGZ1bmN0aW9uIFdvcmtzcGFjZUFjY2Vzc1BhbmVsKHsgd29ya3NwYWNlSWQsIGFjdG9yUm9sZSA9ICdvd25lcicsIHJwYyB9OiB7IHdvcmtzcGFjZUlkOiBzdHJpbmc7IGFjdG9yUm9sZT86IHN0cmluZzsgcnBjOiBBY2Nlc3NScGMgfSkgewogIGNvbnN0IFttZW1iZXJzLCBzZXRNZW1iZXJzXSA9IHVzZVN0YXRlPE1lbWJlcltdPihbXSk7CiAgY29uc3QgW2ludml0YXRpb25zLCBzZXRJbnZpdGF0aW9uc10gPSB1c2VTdGF0ZTxJbnZpdGF0aW9uW10+KFtdKTsKICBjb25zdCBbZW1haWwsIHNldEVtYWlsXSA9IHVzZVN0YXRlKCcnKTsKICBjb25zdCBbaW52aXRlUm9sZSwgc2V0SW52aXRlUm9sZV0gPSB1c2VTdGF0ZTxXb3Jrc3BhY2VSb2xlPignY2FzaGllcicpOwogIGNvbnN0IFttZW1iZXJSb2xlcywgc2V0TWVtYmVyUm9sZXNdID0gdXNlU3RhdGU8UmVjb3JkPHN0cmluZywgV29ya3NwYWNlUm9sZT4+KHt9KTsKICBjb25zdCBbY3JlYXRlZEludml0YXRpb24sIHNldENyZWF0ZWRJbnZpdGF0aW9uXSA9IHVzZVN0YXRlPHsgaWQ6IHN0cmluZzsgdG9rZW46IHN0cmluZyB9IHwgbnVsbD4obnVsbCk7CiAgY29uc3QgW2xvYWRpbmcsIHNldExvYWRpbmddID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFtlcnJvciwgc2V0RXJyb3JdID0gdXNlU3RhdGUoJycpOwogIGNvbnN0IFtub3RpY2UsIHNldE5vdGljZV0gPSB1c2VTdGF0ZSgnJyk7CiAgY29uc3QgYXZhaWxhYmxlUm9sZXMgPSBhY3RvclJvbGUgPT09ICdvd25lcicgPyByb2xlcyA6IHJvbGVzLmZpbHRlcigocm9sZSkgPT4gcm9sZS52YWx1ZSAhPT0gJ2FkbWluJyk7CgogIGFzeW5jIGZ1bmN0aW9uIGxvYWREaXJlY3RvcnkoKSB7CiAgICBjb25zdCBbbWVtYmVyUm93cywgaW52aXRhdGlvblJvd3NdID0gYXdhaXQgUHJvbWlzZS5hbGwoWwogICAgICBjYWxsUnBjPHVua25vd24+KHJwYywgJ2VudmF4X2xpc3RfbWVtYmVycycsIHsgcF93b3Jrc3BhY2U6IHdvcmtzcGFjZUlkIH0pLAogICAgICBjYWxsUnBjPHVua25vd24+KHJwYywgJ2VudmF4X2xpc3RfaW52aXRhdGlvbnMnLCB7IHBfd29ya3NwYWNlOiB3b3Jrc3BhY2VJZCB9KSwKICAgIF0pOwogICAgY29uc3QgbmV4dE1lbWJlcnMgPSByZXF1aXJlUm93czxNZW1iZXI+KG1lbWJlclJvd3MpOwogICAgY29uc3QgbmV4dEludml0YXRpb25zID0gcmVxdWlyZVJvd3M8SW52aXRhdGlvbj4oaW52aXRhdGlvblJvd3MpOwogICAgc2V0TWVtYmVycyhuZXh0TWVtYmVycyk7CiAgICBzZXRJbnZpdGF0aW9ucyhuZXh0SW52aXRhdGlvbnMpOwogIH0KCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGxldCBhY3RpdmUgPSB0cnVlOwogICAgc2V0TWVtYmVycyhbXSk7CiAgICBzZXRJbnZpdGF0aW9ucyhbXSk7CiAgICBzZXRDcmVhdGVkSW52aXRhdGlvbihudWxsKTsKICAgIHNldEVycm9yKCcnKTsKICAgIHNldExvYWRpbmcodHJ1ZSk7CiAgICBQcm9taXNlLmFsbChbCiAgICAgIGNhbGxScGM8dW5rbm93bj4ocnBjLCAnZW52YXhfbGlzdF9tZW1iZXJzJywgeyBwX3dvcmtzcGFjZTogd29ya3NwYWNlSWQgfSksCiAgICAgIGNhbGxScGM8dW5rbm93bj4ocnBjLCAnZW52YXhfbGlzdF9pbnZpdGF0aW9ucycsIHsgcF93b3Jrc3BhY2U6IHdvcmtzcGFjZUlkIH0pLAogICAgXSkudGhlbigoW21lbWJlclJvd3MsIGludml0YXRpb25Sb3dzXSkgPT4gewogICAgICBjb25zdCBuZXh0TWVtYmVycyA9IHJlcXVpcmVSb3dzPE1lbWJlcj4obWVtYmVyUm93cyk7CiAgICAgIGNvbnN0IG5leHRJbnZpdGF0aW9ucyA9IHJlcXVpcmVSb3dzPEludml0YXRpb24+KGludml0YXRpb25Sb3dzKTsKICAgICAgaWYgKGFjdGl2ZSkgeyBzZXRNZW1iZXJzKG5leHRNZW1iZXJzKTsgc2V0SW52aXRhdGlvbnMobmV4dEludml0YXRpb25zKTsgfQogICAgfSkuY2F0Y2goKCkgPT4gewogICAgICBpZiAoYWN0aXZlKSBzZXRFcnJvcignTm8gc2UgcHVkbyBjYXJnYXIgbGEgYWRtaW5pc3RyYWNpw7NuIGRlIGFjY2Vzby4gVm9sdsOpIGEgaW50ZW50YXIuJyk7CiAgICB9KS5maW5hbGx5KCgpID0+IHsgaWYgKGFjdGl2ZSkgc2V0TG9hZGluZyhmYWxzZSk7IH0pOwogICAgcmV0dXJuICgpID0+IHsgYWN0aXZlID0gZmFsc2U7IH07CiAgfSwgW3dvcmtzcGFjZUlkLCBycGNdKTsKCiAgYXN5bmMgZnVuY3Rpb24gcGVyZm9ybShhY3Rpb246ICgpID0+IFByb21pc2U8dm9pZD4sIHN1Y2Nlc3NNZXNzYWdlOiBzdHJpbmcpIHsKICAgIHNldEVycm9yKCcnKTsKICAgIHNldE5vdGljZSgnJyk7CiAgICBzZXRMb2FkaW5nKHRydWUpOwogICAgdHJ5IHsKICAgICAgYXdhaXQgYWN0aW9uKCk7CiAgICAgIGF3YWl0IGxvYWREaXJlY3RvcnkoKTsKICAgICAgc2V0Tm90aWNlKHN1Y2Nlc3NNZXNzYWdlKTsKICAgIH0gY2F0Y2ggewogICAgICBzZXRFcnJvcignTm8gc2UgcHVkbyBjb21wbGV0YXIgbGEgYWNjacOzbiBkZSBhY2Nlc28uIFJldmlzw6EgdHVzIHBlcm1pc29zIGUgaW50ZW50w6EgZGUgbnVldm8uJyk7CiAgICB9IGZpbmFsbHkgewogICAgICBzZXRMb2FkaW5nKGZhbHNlKTsKICAgIH0KICB9CgogIGFzeW5jIGZ1bmN0aW9uIGNyZWF0ZUludml0YXRpb24oZXZlbnQ6IEZvcm1FdmVudDxIVE1MRm9ybUVsZW1lbnQ+KSB7CiAgICBldmVudC5wcmV2ZW50RGVmYXVsdCgpOwogICAgc2V0RXJyb3IoJycpOwogICAgc2V0Tm90aWNlKCcnKTsKICAgIHNldENyZWF0ZWRJbnZpdGF0aW9uKG51bGwpOwogICAgc2V0TG9hZGluZyh0cnVlKTsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGNhbGxScGM8Q3JlYXRlZEludml0YXRpb25bXT4ocnBjLCAnZW52YXhfY3JlYXRlX2ludml0YXRpb24nLCB7CiAgICAgICAgcF93b3Jrc3BhY2U6IHdvcmtzcGFjZUlkLAogICAgICAgIHBfZW1haWw6IGVtYWlsLnRyaW0oKSwKICAgICAgICBwX3JvbGU6IGludml0ZVJvbGUsCiAgICAgICAgcF92YWxpZF9mb3I6ICc3IGRheXMnLAogICAgICB9KTsKICAgICAgY29uc3QgY3JlYXRlZCA9IHJlc3VsdFswXTsKICAgICAgaWYgKCFjcmVhdGVkPy5pbnZpdGF0aW9uX3Rva2VuKSB0aHJvdyBuZXcgRXJyb3IoJ0lOVklUQVRJT05fVE9LRU5fTUlTU0lORycpOwogICAgICBzZXRDcmVhdGVkSW52aXRhdGlvbih7IGlkOiBjcmVhdGVkLmludml0YXRpb25faWQsIHRva2VuOiBjcmVhdGVkLmludml0YXRpb25fdG9rZW4gfSk7CiAgICAgIHNldEVtYWlsKCcnKTsKICAgICAgYXdhaXQgbG9hZERpcmVjdG9yeSgpOwogICAgICBzZXROb3RpY2UoJ0ludml0YWNpw7NuIGNyZWFkYS4gQ29wacOhIGVsIHRva2VuIGFob3JhOyBubyBzZSB2b2x2ZXLDoSBhIG1vc3RyYXIuJyk7CiAgICB9IGNhdGNoIHsKICAgICAgc2V0RXJyb3IoJ05vIHNlIHB1ZG8gY3JlYXIgbGEgaW52aXRhY2nDs24uIFJldmlzw6EgZWwgY29ycmVvLCB0dXMgcGVybWlzb3MgZSBpbnRlbnTDoSBkZSBudWV2by4nKTsKICAgIH0gZmluYWxseSB7CiAgICAgIHNldExvYWRpbmcoZmFsc2UpOwogICAgfQogIH0KCiAgZnVuY3Rpb24gY29uZmlybUFjdGlvbihtZXNzYWdlOiBzdHJpbmcpIHsKICAgIHJldHVybiB0eXBlb2Ygd2luZG93ICE9PSAndW5kZWZpbmVkJyAmJiB3aW5kb3cuY29uZmlybShtZXNzYWdlKTsKICB9CgogIHJldHVybiA8c2VjdGlvbiBjbGFzc05hbWU9InBhbmVsIHBhZ2UtcGFuZWwiIGFyaWEtYnVzeT17bG9hZGluZ30+CiAgICA8ZGl2IGNsYXNzTmFtZT0icGFuZWwtdGl0bGUiPjxkaXY+PGgyPkFkbWluaXN0cmFjacOzbiBkZSBhY2Nlc288L2gyPjxwPkdlc3Rpb27DoSBxdWnDqW4gcHVlZGUgZW50cmFyIGEgZXN0ZSBlc3BhY2lvIHkgcXXDqSByb2wgdGllbmUuPC9wPjwvZGl2PjwvZGl2PgogICAge2xvYWRpbmcgJiYgPHAgcm9sZT0ic3RhdHVzIiBhcmlhLWxpdmU9InBvbGl0ZSI+Q2FyZ2FuZG8gYWNjZXNv4oCmPC9wPn0KICAgIHtlcnJvciAmJiA8ZGl2IGNsYXNzTmFtZT0iYWxlcnQgZXJyb3IiIHJvbGU9ImFsZXJ0Ij57ZXJyb3J9PC9kaXY+fQogICAge25vdGljZSAmJiA8ZGl2IGNsYXNzTmFtZT0iYWxlcnQgc3VjY2VzcyIgcm9sZT0ic3RhdHVzIj57bm90aWNlfTwvZGl2Pn0KCiAgICA8c2VjdGlvbiBhcmlhLWxhYmVsbGVkYnk9Imludml0ZS1oZWFkaW5nIj4KICAgICAgPGgzIGlkPSJpbnZpdGUtaGVhZGluZyI+SW52aXRhciBhIHVuYSBwZXJzb25hPC9oMz4KICAgICAgPGZvcm0gY2xhc3NOYW1lPSJpbmxpbmUtZm9ybSIgb25TdWJtaXQ9e2NyZWF0ZUludml0YXRpb259PgogICAgICAgIDxsYWJlbD5Db3JyZW8gZGUgaW52aXRhY2nDs248aW5wdXQgdHlwZT0iZW1haWwiIHJlcXVpcmVkIG1heExlbmd0aD17MjU0fSB2YWx1ZT17ZW1haWx9IG9uQ2hhbmdlPXsoZXZlbnQpID0+IHNldEVtYWlsKGV2ZW50LnRhcmdldC52YWx1ZSl9IC8+PC9sYWJlbD4KICAgICAgICA8bGFiZWw+Um9sIGRlIGludml0YWNpw7NuPHNlbGVjdCB2YWx1ZT17aW52aXRlUm9sZX0gb25DaGFuZ2U9eyhldmVudCkgPT4gc2V0SW52aXRlUm9sZShldmVudC50YXJnZXQudmFsdWUgYXMgV29ya3NwYWNlUm9sZSl9PnthdmFpbGFibGVSb2xlcy5tYXAoKHJvbGUpID0+IDxvcHRpb24ga2V5PXtyb2xlLnZhbHVlfSB2YWx1ZT17cm9sZS52YWx1ZX0+e3JvbGUubGFiZWx9PC9vcHRpb24+KX08L3NlbGVjdD48L2xhYmVsPgogICAgICAgIDxidXR0b24gY2xhc3NOYW1lPSJidXR0b24gcHJpbWFyeSIgZGlzYWJsZWQ9e2xvYWRpbmd9PkNyZWFyIGludml0YWNpw7NuPC9idXR0b24+CiAgICAgIDwvZm9ybT4KICAgICAgPHAgY2xhc3NOYW1lPSJmb3JtLW5vdGUiPkxhIGludml0YWNpw7NuIHZlbmNlIGVuIDcgZMOtYXMuIEVsIHRva2VuIHNlIG11ZXN0cmEgdW5hIHNvbGEgdmV6OyBjb21wYXJ0aWxvIMO6bmljYW1lbnRlIGNvbiBsYSBwZXJzb25hIGluZGljYWRhIHkgcG9yIHVuIGNhbmFsIHNlZ3Vyby48L3A+CiAgICAgIHtjcmVhdGVkSW52aXRhdGlvbiAmJiA8ZGl2IGNsYXNzTmFtZT0iaW5saW5lLWNhbGxvdXQiIHJvbGU9ImFsZXJ0IiBhcmlhLWxpdmU9ImFzc2VydGl2ZSI+CiAgICAgICAgPHN0cm9uZz5Dw7NkaWdvIGRlIGludml0YWNpw7NuIOKAlCBjb3BpYWxvIGFob3JhPC9zdHJvbmc+CiAgICAgICAgPHA+RWwgY8OzZGlnbyBjb21wbGV0byBzb2xvIHNlIG11ZXN0cmEgdW5hIHZlei4gSW5jbHV5ZSBlbCBpZGVudGlmaWNhZG9yIHkgZWwgdG9rZW4gc2VjcmV0bzsgY29tcGFydGlsbyDDum5pY2FtZW50ZSBjb24gbGEgcGVyc29uYSBpbmRpY2FkYSB5IHBvciB1biBjYW5hbCBzZWd1cm8uPC9wPgogICAgICAgIDxjb2RlPntjcmVhdGVkSW52aXRhdGlvbi5pZH0ue2NyZWF0ZWRJbnZpdGF0aW9uLnRva2VufTwvY29kZT4KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJidXR0b24gcXVpZXQiIG9uQ2xpY2s9eygpID0+IHsgc2V0Q3JlYXRlZEludml0YXRpb24obnVsbCk7IHNldE5vdGljZSgnJyk7IH19PkNlcnJhciB5IGJvcnJhciBjw7NkaWdvPC9idXR0b24+CiAgICAgIDwvZGl2Pn0KICAgIDwvc2VjdGlvbj4KCiAgICA8c2VjdGlvbiBhcmlhLWxhYmVsbGVkYnk9Im1lbWJlcnMtaGVhZGluZyI+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJwYW5lbC10aXRsZSI+PGRpdj48aDMgaWQ9Im1lbWJlcnMtaGVhZGluZyI+TWllbWJyb3M8L2gzPjxwPlBlcnNvbmFzIGNvbiBhY2Nlc28gYWN0aXZvIG8gcmV2b2NhZG8uPC9wPjwvZGl2PjwvZGl2PgogICAgICB7bWVtYmVycy5sZW5ndGggPT09IDAgJiYgIWxvYWRpbmcgPyA8cCBjbGFzc05hbWU9ImVtcHR5Ij5ObyBoYXkgbWllbWJyb3MgcGFyYSBtb3N0cmFyLjwvcD4gOiA8ZGl2IGNsYXNzTmFtZT0ibGlzdCI+e21lbWJlcnMubWFwKChtZW1iZXIpID0+IDxkaXYgY2xhc3NOYW1lPSJsaXN0LXJvdyIgZGF0YS10ZXN0aWQ9Im1lbWJlci1yb3ciIGtleT17bWVtYmVyLnVzZXJfaWR9PgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyb3ctbWFpbiI+PHN0cm9uZz57bWVtYmVyLmVtYWlsfTwvc3Ryb25nPjxzbWFsbD57cm9sZUxhYmVsKG1lbWJlci5yb2xlKX0gwrcgU2UgdW5pw7Mge2RhdGVMYWJlbChtZW1iZXIuam9pbmVkX2F0KX0gwrcge21lbWJlci5hY3RpdmUgPyAnQWN0aXZvJyA6ICdBY2Nlc28gcmV2b2NhZG8nfTwvc21hbGw+PC9kaXY+CiAgICAgICAge21lbWJlci5hY3RpdmUgJiYgbWVtYmVyLnJvbGUgIT09ICdvd25lcicgJiYgIShhY3RvclJvbGUgPT09ICdhZG1pbicgJiYgbWVtYmVyLnJvbGUgPT09ICdhZG1pbicpICYmIDxkaXYgY2xhc3NOYW1lPSJyb3ctZW5kIj4KICAgICAgICAgIDxsYWJlbD5Sb2wgcGFyYSB7bWVtYmVyLmVtYWlsfTxzZWxlY3QgdmFsdWU9e21lbWJlclJvbGVzW21lbWJlci51c2VyX2lkXSA/PyBtZW1iZXIucm9sZSBhcyBXb3Jrc3BhY2VSb2xlfSBkaXNhYmxlZD17bG9hZGluZ30gb25DaGFuZ2U9eyhldmVudCkgPT4gc2V0TWVtYmVyUm9sZXMoKGN1cnJlbnQpID0+ICh7IC4uLmN1cnJlbnQsIFttZW1iZXIudXNlcl9pZF06IGV2ZW50LnRhcmdldC52YWx1ZSBhcyBXb3Jrc3BhY2VSb2xlIH0pKX0+e2F2YWlsYWJsZVJvbGVzLm1hcCgocm9sZSkgPT4gPG9wdGlvbiBrZXk9e3JvbGUudmFsdWV9IHZhbHVlPXtyb2xlLnZhbHVlfT57cm9sZS5sYWJlbH08L29wdGlvbj4pfTwvc2VsZWN0PjwvbGFiZWw+CiAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJidXR0b24gc2Vjb25kYXJ5IiBkaXNhYmxlZD17bG9hZGluZyB8fCAobWVtYmVyUm9sZXNbbWVtYmVyLnVzZXJfaWRdID8/IG1lbWJlci5yb2xlKSA9PT0gbWVtYmVyLnJvbGV9IG9uQ2xpY2s9eygpID0+IHsKICAgICAgICAgICAgY29uc3Qgcm9sZSA9IG1lbWJlclJvbGVzW21lbWJlci51c2VyX2lkXSA/PyBtZW1iZXIucm9sZTsKICAgICAgICAgICAgaWYgKGNvbmZpcm1BY3Rpb24oYMK/Q2FtYmlhciBlbCByb2wgZGUgJHttZW1iZXIuZW1haWx9IGEgJHtyb2xlTGFiZWwocm9sZSl9P2ApKSB2b2lkIHBlcmZvcm0oYXN5bmMgKCkgPT4gewogICAgICAgICAgICAgIGF3YWl0IHJwYygnZW52YXhfY2hhbmdlX21lbWJlcl9yb2xlJywgeyBwX3dvcmtzcGFjZTogd29ya3NwYWNlSWQsIHBfdXNlcjogbWVtYmVyLnVzZXJfaWQsIHBfcm9sZTogcm9sZSB9KTsKICAgICAgICAgICAgICBzZXRNZW1iZXJSb2xlcygoY3VycmVudCkgPT4geyBjb25zdCBuZXh0ID0geyAuLi5jdXJyZW50IH07IGRlbGV0ZSBuZXh0W21lbWJlci51c2VyX2lkXTsgcmV0dXJuIG5leHQ7IH0pOwogICAgICAgICAgICB9LCAnUm9sIGFjdHVhbGl6YWRvLicpOwogICAgICAgICAgfX0+Q2FtYmlhciByb2wgZGUge21lbWJlci5lbWFpbH08L2J1dHRvbj4KICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9ImJ1dHRvbiBxdWlldCIgZGlzYWJsZWQ9e2xvYWRpbmd9IG9uQ2xpY2s9eygpID0+IHsKICAgICAgICAgICAgaWYgKGNvbmZpcm1BY3Rpb24oYMK/UmV2b2NhciBlbCBhY2Nlc28gZGUgJHttZW1iZXIuZW1haWx9PyBFc3RhIGFjY2nDs24gbm8gc2UgcHVlZGUgZGVzaGFjZXIgZGVzZGUgYWPDoS5gKSkgdm9pZCBwZXJmb3JtKGFzeW5jICgpID0+IHsKICAgICAgICAgICAgICBhd2FpdCBycGMoJ2VudmF4X3Jldm9rZV9tZW1iZXInLCB7IHBfd29ya3NwYWNlOiB3b3Jrc3BhY2VJZCwgcF91c2VyOiBtZW1iZXIudXNlcl9pZCB9KTsKICAgICAgICAgICAgfSwgJ0FjY2VzbyByZXZvY2Fkby4nKTsKICAgICAgICAgIH19PlJldm9jYXIgYWNjZXNvIGRlIHttZW1iZXIuZW1haWx9PC9idXR0b24+CiAgICAgICAgPC9kaXY+fQogICAgICA8L2Rpdj4pfTwvZGl2Pn0KICAgIDwvc2VjdGlvbj4KCiAgICA8c2VjdGlvbiBhcmlhLWxhYmVsbGVkYnk9Imludml0YXRpb25zLWhlYWRpbmciPgogICAgICA8ZGl2IGNsYXNzTmFtZT0icGFuZWwtdGl0bGUiPjxkaXY+PGgzIGlkPSJpbnZpdGF0aW9ucy1oZWFkaW5nIj5JbnZpdGFjaW9uZXM8L2gzPjxwPkludml0YWNpb25lcyBhYmllcnRhcyB5IHZlbmNpZGFzLiBMb3MgdG9rZW5zIG5vIHNlIGluY2x1eWVuIGVuIGVzdGUgbGlzdGFkby48L3A+PC9kaXY+PC9kaXY+CiAgICAgIHtpbnZpdGF0aW9ucy5sZW5ndGggPT09IDAgJiYgIWxvYWRpbmcgPyA8cCBjbGFzc05hbWU9ImVtcHR5Ij5ObyBoYXkgaW52aXRhY2lvbmVzIGFiaWVydGFzIG8gdmVuY2lkYXMuPC9wPiA6IDxkaXYgY2xhc3NOYW1lPSJsaXN0Ij57aW52aXRhdGlvbnMubWFwKChpbnZpdGF0aW9uKSA9PiB7CiAgICAgICAgY29uc3QgZXhwaXJlZCA9IG5ldyBEYXRlKGludml0YXRpb24uZXhwaXJlc19hdCkuZ2V0VGltZSgpIDw9IERhdGUubm93KCk7CiAgICAgICAgcmV0dXJuIDxkaXYgY2xhc3NOYW1lPSJsaXN0LXJvdyIga2V5PXtpbnZpdGF0aW9uLmludml0YXRpb25faWR9PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InJvdy1tYWluIj48c3Ryb25nPntpbnZpdGF0aW9uLmVtYWlsfTwvc3Ryb25nPjxzbWFsbD57cm9sZUxhYmVsKGludml0YXRpb24ucm9sZSl9IMK3IENyZWFkYSB7ZGF0ZUxhYmVsKGludml0YXRpb24uY3JlYXRlZF9hdCl9IMK3IFZlbmNlIHtkYXRlTGFiZWwoaW52aXRhdGlvbi5leHBpcmVzX2F0KX08L3NtYWxsPjwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InJvdy1lbmQiPjxzcGFuIGNsYXNzTmFtZT17YHN0YXR1cy1waWxsJHtleHBpcmVkID8gJycgOiAnIHBhaWQnfWB9PntleHBpcmVkID8gJ0V4cGlyYWRhJyA6ICdBYmllcnRhJ308L3NwYW4+eyFleHBpcmVkICYmICEoYWN0b3JSb2xlID09PSAnYWRtaW4nICYmIGludml0YXRpb24ucm9sZSA9PT0gJ2FkbWluJykgJiYgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT0iYnV0dG9uIHF1aWV0IiBkaXNhYmxlZD17bG9hZGluZ30gb25DbGljaz17KCkgPT4gewogICAgICAgICAgICBpZiAoY29uZmlybUFjdGlvbihgwr9SZXZvY2FyIGxhIGludml0YWNpw7NuIHBhcmEgJHtpbnZpdGF0aW9uLmVtYWlsfT9gKSkgdm9pZCBwZXJmb3JtKGFzeW5jICgpID0+IHsKICAgICAgICAgICAgICBhd2FpdCBycGMoJ2VudmF4X3Jldm9rZV9pbnZpdGF0aW9uJywgeyBwX3dvcmtzcGFjZTogd29ya3NwYWNlSWQsIHBfaW52aXRhdGlvbjogaW52aXRhdGlvbi5pbnZpdGF0aW9uX2lkIH0pOwogICAgICAgICAgICB9LCAnSW52aXRhY2nDs24gcmV2b2NhZGEuJyk7CiAgICAgICAgICB9fT5SZXZvY2FyIGludml0YWNpw7NuIGRlIHtpbnZpdGF0aW9uLmVtYWlsfTwvYnV0dG9uPn08L2Rpdj4KICAgICAgICA8L2Rpdj47CiAgICAgIH0pfTwvZGl2Pn0KICAgIDwvc2VjdGlvbj4KICA8L3NlY3Rpb24+Owp9Cg==
+import { useEffect, useState, type FormEvent } from 'react';
+
+type WorkspaceRole = 'admin' | 'cashier' | 'seller' | 'verifier' | 'accountant' | 'collector' | 'announcer';
+type Member = { user_id: string; email: string; role: string; active: boolean; joined_at: string | null };
+type Invitation = { invitation_id: string; email: string; role: string; created_at: string; expires_at: string; created_by: string };
+type CreatedInvitation = { invitation_id: string; invitation_token: string; expires_at: string };
+export type AccessRpc = (name: string, args?: Record<string, unknown>) => Promise<unknown>;
+const callRpc = async <T,>(rpc: AccessRpc, name: string, args?: Record<string, unknown>): Promise<T> => await rpc(name, args) as T;
+
+const roles: { value: WorkspaceRole; label: string }[] = [
+  { value: 'admin', label: 'Administrador' },
+  { value: 'cashier', label: 'Caja' },
+  { value: 'seller', label: 'Vendedor' },
+  { value: 'verifier', label: 'Verificador' },
+  { value: 'accountant', label: 'Contador' },
+  { value: 'collector', label: 'Cobrador' },
+  { value: 'announcer', label: 'Anunciador' },
+];
+
+const roleLabel = (role: string) => roles.find((item) => item.value === role)?.label ?? role;
+const dateLabel = (value: string | null) => value ? new Date(value).toLocaleString('es-CO') : 'Sin fecha registrada';
+const requireRows = <T,>(value: unknown): T[] => {
+  if (!Array.isArray(value)) throw new Error('INVALID_DIRECTORY_RESPONSE');
+  return value as T[];
+};
+
+export function WorkspaceAccessPanel({ workspaceId, actorRole = 'owner', rpc }: { workspaceId: string; actorRole?: string; rpc: AccessRpc }) {
+  const [members, setMembers] = useState<Member[]>([]);
+  const [invitations, setInvitations] = useState<Invitation[]>([]);
+  const [email, setEmail] = useState('');
+  const [inviteRole, setInviteRole] = useState<WorkspaceRole>('cashier');
+  const [memberRoles, setMemberRoles] = useState<Record<string, WorkspaceRole>>({});
+  const [createdInvitation, setCreatedInvitation] = useState<{ id: string; token: string } | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
+  const [notice, setNotice] = useState('');
+  const availableRoles = actorRole === 'owner' ? roles : roles.filter((role) => role.value !== 'admin');
+
+  async function loadDirectory() {
+    const [memberRows, invitationRows] = await Promise.all([
+      callRpc<unknown>(rpc, 'envax_list_members', { p_workspace: workspaceId }),
+      callRpc<unknown>(rpc, 'envax_list_invitations', { p_workspace: workspaceId }),
+    ]);
+    const nextMembers = requireRows<Member>(memberRows);
+    const nextInvitations = requireRows<Invitation>(invitationRows);
+    setMembers(nextMembers);
+    setInvitations(nextInvitations);
+  }
+
+  useEffect(() => {
+    let active = true;
+    setMembers([]);
+    setInvitations([]);
+    setCreatedInvitation(null);
+    setError('');
+    setLoading(true);
+    Promise.all([
+      callRpc<unknown>(rpc, 'envax_list_members', { p_workspace: workspaceId }),
+      callRpc<unknown>(rpc, 'envax_list_invitations', { p_workspace: workspaceId }),
+    ]).then(([memberRows, invitationRows]) => {
+      const nextMembers = requireRows<Member>(memberRows);
+      const nextInvitations = requireRows<Invitation>(invitationRows);
+      if (active) { setMembers(nextMembers); setInvitations(nextInvitations); }
+    }).catch(() => {
+      if (active) setError('No se pudo cargar la administración de acceso. Volvé a intentar.');
+    }).finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [workspaceId, rpc]);
+
+  async function perform(action: () => Promise<void>, successMessage: string) {
+    setError('');
+    setNotice('');
+    setLoading(true);
+    try {
+      await action();
+      await loadDirectory();
+      setNotice(successMessage);
+    } catch {
+      setError('No se pudo completar la acción de acceso. Revisá tus permisos e intentá de nuevo.');
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function createInvitation(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setError('');
+    setNotice('');
+    setCreatedInvitation(null);
+    setLoading(true);
+    try {
+      const result = await callRpc<CreatedInvitation[]>(rpc, 'envax_create_invitation', {
+        p_workspace: workspaceId,
+        p_email: email.trim(),
+        p_role: inviteRole,
+        p_valid_for: '7 days',
+      });
+      const created = result[0];
+      if (!created?.invitation_token) throw new Error('INVITATION_TOKEN_MISSING');
+      setCreatedInvitation({ id: created.invitation_id, token: created.invitation_token });
+      setEmail('');
+      await loadDirectory();
+      setNotice('Invitación creada. Copiá el token ahora; no se volverá a mostrar.');
+    } catch {
+      setError('No se pudo crear la invitación. Revisá el correo, tus permisos e intentá de nuevo.');
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  function confirmAction(message: string) {
+    return typeof window !== 'undefined' && window.confirm(message);
+  }
+
+  return <section className="panel page-panel" aria-busy={loading}>
+    <div className="panel-title"><div><h2>Administración de acceso</h2><p>Gestioná quién puede entrar a este espacio y qué rol tiene.</p></div></div>
+    {loading && <p role="status" aria-live="polite">Cargando acceso…</p>}
+    {error && <div className="alert error" role="alert">{error}</div>}
+    {notice && <div className="alert success" role="status">{notice}</div>}
+
+    <section aria-labelledby="invite-heading">
+      <h3 id="invite-heading">Invitar a una persona</h3>
+      <form className="inline-form" onSubmit={createInvitation}>
+        <label>Correo de invitación<input type="email" required maxLength={254} value={email} onChange={(event) => setEmail(event.target.value)} /></label>
+        <label>Rol de invitación<select value={inviteRole} onChange={(event) => setInviteRole(event.target.value as WorkspaceRole)}>{availableRoles.map((role) => <option key={role.value} value={role.value}>{role.label}</option>)}</select></label>
+        <button className="button primary" disabled={loading}>Crear invitación</button>
+      </form>
+      <p className="form-note">La invitación vence en 7 días. El token se muestra una sola vez; compartilo únicamente con la persona indicada y por un canal seguro.</p>
+      {createdInvitation && <div className="inline-callout" role="alert" aria-live="assertive">
+        <strong>Código de invitación — copialo ahora</strong>
+        <p>El código completo solo se muestra una vez. Incluye el identificador y el token secreto; compartilo únicamente con la persona indicada y por un canal seguro.</p>
+        <code>{createdInvitation.id}.{createdInvitation.token}</code>
+        <button type="button" className="button quiet" onClick={() => { setCreatedInvitation(null); setNotice(''); }}>Cerrar y borrar código</button>
+      </div>}
+    </section>
+
+    <section aria-labelledby="members-heading">
+      <div className="panel-title"><div><h3 id="members-heading">Miembros</h3><p>Personas con acceso activo o revocado.</p></div></div>
+      {members.length === 0 && !loading ? <p className="empty">No hay miembros para mostrar.</p> : <div className="list">{members.map((member) => <div className="list-row" data-testid="member-row" key={member.user_id}>
+        <div className="row-main"><strong>{member.email}</strong><small>{roleLabel(member.role)} · Se unió {dateLabel(member.joined_at)} · {member.active ? 'Activo' : 'Acceso revocado'}</small></div>
+        {member.active && member.role !== 'owner' && !(actorRole === 'admin' && member.role === 'admin') && <div className="row-end">
+          <label>Rol para {member.email}<select value={memberRoles[member.user_id] ?? member.role as WorkspaceRole} disabled={loading} onChange={(event) => setMemberRoles((current) => ({ ...current, [member.user_id]: event.target.value as WorkspaceRole }))}>{availableRoles.map((role) => <option key={role.value} value={role.value}>{role.label}</option>)}</select></label>
+          <button type="button" className="button secondary" disabled={loading || (memberRoles[member.user_id] ?? member.role) === member.role} onClick={() => {
+            const role = memberRoles[member.user_id] ?? member.role;
+            if (confirmAction(`¿Cambiar el rol de ${member.email} a ${roleLabel(role)}?`)) void perform(async () => {
+              await rpc('envax_change_member_role', { p_workspace: workspaceId, p_user: member.user_id, p_role: role });
+              setMemberRoles((current) => { const next = { ...current }; delete next[member.user_id]; return next; });
+            }, 'Rol actualizado.');
+          }}>Cambiar rol de {member.email}</button>
+          <button type="button" className="button quiet" disabled={loading} onClick={() => {
+            if (confirmAction(`¿Revocar el acceso de ${member.email}? Esta acción no se puede deshacer desde acá.`)) void perform(async () => {
+              await rpc('envax_revoke_member', { p_workspace: workspaceId, p_user: member.user_id });
+            }, 'Acceso revocado.');
+          }}>Revocar acceso de {member.email}</button>
+        </div>}
+      </div>)}</div>}
+    </section>
+
+    <section aria-labelledby="invitations-heading">
+      <div className="panel-title"><div><h3 id="invitations-heading">Invitaciones</h3><p>Invitaciones abiertas y vencidas. Los tokens no se incluyen en este listado.</p></div></div>
+      {invitations.length === 0 && !loading ? <p className="empty">No hay invitaciones abiertas o vencidas.</p> : <div className="list">{invitations.map((invitation) => {
+        const expired = new Date(invitation.expires_at).getTime() <= Date.now();
+        return <div className="list-row" key={invitation.invitation_id}>
+          <div className="row-main"><strong>{invitation.email}</strong><small>{roleLabel(invitation.role)} · Creada {dateLabel(invitation.created_at)} · Vence {dateLabel(invitation.expires_at)}</small></div>
+          <div className="row-end"><span className={`status-pill${expired ? '' : ' paid'}`}>{expired ? 'Expirada' : 'Abierta'}</span>{!expired && !(actorRole === 'admin' && invitation.role === 'admin') && <button type="button" className="button quiet" disabled={loading} onClick={() => {
+            if (confirmAction(`¿Revocar la invitación para ${invitation.email}?`)) void perform(async () => {
+              await rpc('envax_revoke_invitation', { p_workspace: workspaceId, p_invitation: invitation.invitation_id });
+            }, 'Invitación revocada.');
+          }}>Revocar invitación de {invitation.email}</button>}</div>
+        </div>;
+      })}</div>}
+    </section>
+  </section>;
+}

@@ -1,1 +1,25 @@
-IyBFTlZBWCBQYXkg4oCUIEZpbmFuemFzCgpFc3RlIHZvY2FidWxhcmlvIGZpamEgbG9zIGNvbmNlcHRvcyBkZWwgbW90b3IgZmluYW5jaWVybyB1bml2ZXJzYWwgeSBldml0YSBjb25mdW5kaXIgdW5hIGRldWRhIGNvbiB1biBtb3ZpbWllbnRvIHJlYWwgZGUgZGluZXJvLgoKIyMgTsO6Y2xlbyBmaW5hbmNpZXJvCgoqKk9wZXJhY2nDs24qKjoKSGVjaG8gY29tZXJjaWFsIG8gcGVyc29uYWwgcXVlIGV4cGxpY2EgdW5hIGNvbXByYSwgdmVudGEsIGdhc3RvLCBzZXJ2aWNpbyB1IG90cmEgYWN0aXZpZGFkIGVjb27Ds21pY2EuCl9Fdml0YXJfOiBQYWdvLCBtb3ZpbWllbnRvCgoqKk9ibGlnYWNpw7NuKio6CkltcG9ydGUgcXVlIHVuYSBwYXJ0ZSBkZWJlIGNvYnJhciBvIHBhZ2FyLCBjb24gZGlyZWNjacOzbiwgbW9uZWRhIHkgdmVuY2ltaWVudG8gb3BjaW9uYWwuCl9Fdml0YXJfOiBQYWdvLCBhbnRpY2lwbwoKKipQYWdvKio6Ck1vdmltaWVudG8gcmVhbCBkZSBkaW5lcm8gcXVlIGVudHJhIG8gc2FsZSBkZSB1bmEgY3VlbnRhLgpfRXZpdGFyXzogQ3LDqWRpdG8sIG9ibGlnYWNpw7NuCgoqKkFwbGljYWNpw7NuKio6ClbDrW5jdWxvIHF1ZSBhc2lnbmEgdW5hIHBhcnRlIG8gbGEgdG90YWxpZGFkIGRlIHVuIHBhZ28gYSB1bmEgb2JsaWdhY2nDs24uCl9Fdml0YXJfOiBBYm9ubyBudWV2bywgY29tcHJhIG51ZXZhCgoqKkFudGljaXBvIGZvcm1hbGl6YWRvKio6ClBhZ28geWEgcmVnaXN0cmFkbyBjdXlhIHBhcnRlIHRvZGF2w61hIG5vIGFwbGljYWRhIHNlIGlkZW50aWZpY2EgcGFyYSB1bmEgY29udHJhcGFydGUgeSB1bmEgZGlyZWNjacOzbiBkZSBvYmxpZ2FjacOzbiBmdXR1cmE7IG5vIGNyZWEgb3RybyBtb3ZpbWllbnRvIG5pIGNvbnZpZXJ0ZSBwb3Igc8OtIG1pc21vIGVsIGRpbmVybyBlbiBpbmdyZXNvIG8gZ2FzdG8gcmVhbGl6YWRvLgpfRXZpdGFyXzogUGFnbyBkdXBsaWNhZG8sIGZhY3R1cmEsIHNhbGRvIGJhbmNhcmlvIGNvbmZpcm1hZG8K
+# ENVAX Pay — Finanzas
+
+Este vocabulario fija los conceptos del motor financiero universal y evita confundir una deuda con un movimiento real de dinero.
+
+## Núcleo financiero
+
+**Operación**:
+Hecho comercial o personal que explica una compra, venta, gasto, servicio u otra actividad económica.
+_Evitar_: Pago, movimiento
+
+**Obligación**:
+Importe que una parte debe cobrar o pagar, con dirección, moneda y vencimiento opcional.
+_Evitar_: Pago, anticipo
+
+**Pago**:
+Movimiento real de dinero que entra o sale de una cuenta.
+_Evitar_: Crédito, obligación
+
+**Aplicación**:
+Vínculo que asigna una parte o la totalidad de un pago a una obligación.
+_Evitar_: Abono nuevo, compra nueva
+
+**Anticipo formalizado**:
+Pago ya registrado cuya parte todavía no aplicada se identifica para una contraparte y una dirección de obligación futura; no crea otro movimiento ni convierte por sí mismo el dinero en ingreso o gasto realizado.
+_Evitar_: Pago duplicado, factura, saldo bancario confirmado

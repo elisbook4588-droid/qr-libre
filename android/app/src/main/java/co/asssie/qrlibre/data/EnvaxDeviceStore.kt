@@ -1,1 +1,84 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuc2VjdXJpdHkua2V5c3RvcmUuS2V5R2VuUGFyYW1ldGVyU3BlYwppbXBvcnQgYW5kcm9pZC5zZWN1cml0eS5rZXlzdG9yZS5LZXlQcm9wZXJ0aWVzCmltcG9ydCBhbmRyb2lkLnV0aWwuQmFzZTY0CmltcG9ydCBqYXZhLnNlY3VyaXR5LktleVN0b3JlCmltcG9ydCBqYXZheC5jcnlwdG8uQ2lwaGVyCmltcG9ydCBqYXZheC5jcnlwdG8uS2V5R2VuZXJhdG9yCmltcG9ydCBqYXZheC5jcnlwdG8uU2VjcmV0S2V5CmltcG9ydCBqYXZheC5jcnlwdG8uc3BlYy5HQ01QYXJhbWV0ZXJTcGVjCgovKiogRU5WQVggY3JlZGVudGlhbHMgYXJlIGlzb2xhdGVkIGZyb20gdGhlIGxlZ2FjeSBlbWFpbCBwYWlyaW5nIHRva2VuLiAqLwppbnRlcm5hbCBjbGFzcyBFbnZheERldmljZVN0b3JlKGNvbnRleHQ6IENvbnRleHQpIHsKICAgIHByaXZhdGUgdmFsIHByZWZzID0gY29udGV4dC5nZXRTaGFyZWRQcmVmZXJlbmNlcyhQUkVGUywgQ29udGV4dC5NT0RFX1BSSVZBVEUpCgogICAgZnVuIGxvYWQoKTogRW52YXhEZXZpY2VDcmVkZW50aWFscz8gewogICAgICAgIHZhbCBlbmNyeXB0ZWQgPSBwcmVmcy5nZXRTdHJpbmcoS0VZX1RPS0VOLCBudWxsKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCB3b3Jrc3BhY2UgPSBwcmVmcy5nZXRTdHJpbmcoS0VZX1dPUktTUEFDRSwgbnVsbCkgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgZGV2aWNlID0gcHJlZnMuZ2V0U3RyaW5nKEtFWV9ERVZJQ0UsIG51bGwpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHRva2VuID0gZGVjcnlwdChlbmNyeXB0ZWQpID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIEVudmF4RGV2aWNlQ3JlZGVudGlhbHMod29ya3NwYWNlLCBkZXZpY2UsIHRva2VuKQogICAgfQoKICAgIGZ1biBzYXZlKGNyZWRlbnRpYWxzOiBFbnZheERldmljZUNyZWRlbnRpYWxzKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGVuY3J5cHRlZCA9IGVuY3J5cHQoY3JlZGVudGlhbHMudG9rZW4pID86IHJldHVybiBmYWxzZQogICAgICAgIHByZWZzLmVkaXQoKQogICAgICAgICAgICAucHV0U3RyaW5nKEtFWV9XT1JLU1BBQ0UsIGNyZWRlbnRpYWxzLndvcmtzcGFjZUlkKQogICAgICAgICAgICAucHV0U3RyaW5nKEtFWV9ERVZJQ0UsIGNyZWRlbnRpYWxzLmRldmljZUlkKQogICAgICAgICAgICAucHV0U3RyaW5nKEtFWV9UT0tFTiwgZW5jcnlwdGVkKQogICAgICAgICAgICAuYXBwbHkoKQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIGNsZWFyKCkgewogICAgICAgIHByZWZzLmVkaXQoKS5jbGVhcigpLmFwcGx5KCkKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIEtleVN0b3JlLmdldEluc3RhbmNlKEFORFJPSURfS0VZU1RPUkUpLmFwcGx5IHsgbG9hZChudWxsKSB9CiAgICAgICAgICAgICAgICAudGFrZUlmIHsgaXQuY29udGFpbnNBbGlhcyhLRVlfQUxJQVMpIH0KICAgICAgICAgICAgICAgID8uZGVsZXRlRW50cnkoS0VZX0FMSUFTKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBlbmNyeXB0KHZhbHVlOiBTdHJpbmcpOiBTdHJpbmc/ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBjaXBoZXIgPSBDaXBoZXIuZ2V0SW5zdGFuY2UoVFJBTlNGT1JNQVRJT04pCiAgICAgICAgY2lwaGVyLmluaXQoQ2lwaGVyLkVOQ1JZUFRfTU9ERSwga2V5KCkpCiAgICAgICAgQmFzZTY0LmVuY29kZVRvU3RyaW5nKGNpcGhlci5pdiArIGNpcGhlci5kb0ZpbmFsKHZhbHVlLnRvQnl0ZUFycmF5KCkpLCBCYXNlNjQuTk9fV1JBUCkKICAgIH0uZ2V0T3JOdWxsKCkKCiAgICBwcml2YXRlIGZ1biBkZWNyeXB0KHZhbHVlOiBTdHJpbmcpOiBTdHJpbmc/ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBieXRlcyA9IEJhc2U2NC5kZWNvZGUodmFsdWUsIEJhc2U2NC5OT19XUkFQKQogICAgICAgIHJlcXVpcmUoYnl0ZXMuc2l6ZSA+IElWX0JZVEVTKQogICAgICAgIENpcGhlci5nZXRJbnN0YW5jZShUUkFOU0ZPUk1BVElPTikuYXBwbHkgewogICAgICAgICAgICBpbml0KENpcGhlci5ERUNSWVBUX01PREUsIGtleSgpLCBHQ01QYXJhbWV0ZXJTcGVjKDEyOCwgYnl0ZXMuY29weU9mUmFuZ2UoMCwgSVZfQllURVMpKSkKICAgICAgICB9LmRvRmluYWwoYnl0ZXMuY29weU9mUmFuZ2UoSVZfQllURVMsIGJ5dGVzLnNpemUpKS50b1N0cmluZyhDaGFyc2V0cy5VVEZfOCkKICAgIH0uZ2V0T3JOdWxsKCkKCiAgICBwcml2YXRlIGZ1biBrZXkoKTogU2VjcmV0S2V5IHsKICAgICAgICB2YWwgc3RvcmUgPSBLZXlTdG9yZS5nZXRJbnN0YW5jZShBTkRST0lEX0tFWVNUT1JFKS5hcHBseSB7IGxvYWQobnVsbCkgfQogICAgICAgIChzdG9yZS5nZXRFbnRyeShLRVlfQUxJQVMsIG51bGwpIGFzPyBLZXlTdG9yZS5TZWNyZXRLZXlFbnRyeSk/LmxldCB7IHJldHVybiBpdC5zZWNyZXRLZXkgfQogICAgICAgIHJldHVybiBLZXlHZW5lcmF0b3IuZ2V0SW5zdGFuY2UoS2V5UHJvcGVydGllcy5LRVlfQUxHT1JJVEhNX0FFUywgQU5EUk9JRF9LRVlTVE9SRSkuYXBwbHkgewogICAgICAgICAgICBpbml0KAogICAgICAgICAgICAgICAgS2V5R2VuUGFyYW1ldGVyU3BlYy5CdWlsZGVyKAogICAgICAgICAgICAgICAgICAgIEtFWV9BTElBUywKICAgICAgICAgICAgICAgICAgICBLZXlQcm9wZXJ0aWVzLlBVUlBPU0VfRU5DUllQVCBvciBLZXlQcm9wZXJ0aWVzLlBVUlBPU0VfREVDUllQVCwKICAgICAgICAgICAgICAgICkuc2V0QmxvY2tNb2RlcyhLZXlQcm9wZXJ0aWVzLkJMT0NLX01PREVfR0NNKQogICAgICAgICAgICAgICAgICAgIC5zZXRFbmNyeXB0aW9uUGFkZGluZ3MoS2V5UHJvcGVydGllcy5FTkNSWVBUSU9OX1BBRERJTkdfTk9ORSkKICAgICAgICAgICAgICAgICAgICAuc2V0S2V5U2l6ZSgyNTYpCiAgICAgICAgICAgICAgICAgICAgLmJ1aWxkKCksCiAgICAgICAgICAgICkKICAgICAgICB9LmdlbmVyYXRlS2V5KCkKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBQUkVGUyA9ICJlbnZheF9zeW5jIgogICAgICAgIGNvbnN0IHZhbCBBTkRST0lEX0tFWVNUT1JFID0gIkFuZHJvaWRLZXlTdG9yZSIKICAgICAgICBjb25zdCB2YWwgS0VZX0FMSUFTID0gImVudmF4LXBheS1kZXZpY2UtdG9rZW4iCiAgICAgICAgY29uc3QgdmFsIFRSQU5TRk9STUFUSU9OID0gIkFFUy9HQ00vTm9QYWRkaW5nIgogICAgICAgIGNvbnN0IHZhbCBJVl9CWVRFUyA9IDEyCiAgICAgICAgY29uc3QgdmFsIEtFWV9XT1JLU1BBQ0UgPSAid29ya3NwYWNlX2lkIgogICAgICAgIGNvbnN0IHZhbCBLRVlfREVWSUNFID0gImRldmljZV9pZCIKICAgICAgICBjb25zdCB2YWwgS0VZX1RPS0VOID0gInRva2VuIgogICAgfQp9Cg==
+package co.asssie.qrlibre.data
+
+import android.content.Context
+import android.security.keystore.KeyGenParameterSpec
+import android.security.keystore.KeyProperties
+import android.util.Base64
+import java.security.KeyStore
+import javax.crypto.Cipher
+import javax.crypto.KeyGenerator
+import javax.crypto.SecretKey
+import javax.crypto.spec.GCMParameterSpec
+
+/** ENVAX credentials are isolated from the legacy email pairing token. */
+internal class EnvaxDeviceStore(context: Context) {
+    private val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+
+    fun load(): EnvaxDeviceCredentials? {
+        val encrypted = prefs.getString(KEY_TOKEN, null) ?: return null
+        val workspace = prefs.getString(KEY_WORKSPACE, null) ?: return null
+        val device = prefs.getString(KEY_DEVICE, null) ?: return null
+        val token = decrypt(encrypted) ?: return null
+        return EnvaxDeviceCredentials(workspace, device, token)
+    }
+
+    fun save(credentials: EnvaxDeviceCredentials): Boolean {
+        val encrypted = encrypt(credentials.token) ?: return false
+        prefs.edit()
+            .putString(KEY_WORKSPACE, credentials.workspaceId)
+            .putString(KEY_DEVICE, credentials.deviceId)
+            .putString(KEY_TOKEN, encrypted)
+            .apply()
+        return true
+    }
+
+    fun clear() {
+        prefs.edit().clear().apply()
+        runCatching {
+            KeyStore.getInstance(ANDROID_KEYSTORE).apply { load(null) }
+                .takeIf { it.containsAlias(KEY_ALIAS) }
+                ?.deleteEntry(KEY_ALIAS)
+        }
+    }
+
+    private fun encrypt(value: String): String? = runCatching {
+        val cipher = Cipher.getInstance(TRANSFORMATION)
+        cipher.init(Cipher.ENCRYPT_MODE, key())
+        Base64.encodeToString(cipher.iv + cipher.doFinal(value.toByteArray()), Base64.NO_WRAP)
+    }.getOrNull()
+
+    private fun decrypt(value: String): String? = runCatching {
+        val bytes = Base64.decode(value, Base64.NO_WRAP)
+        require(bytes.size > IV_BYTES)
+        Cipher.getInstance(TRANSFORMATION).apply {
+            init(Cipher.DECRYPT_MODE, key(), GCMParameterSpec(128, bytes.copyOfRange(0, IV_BYTES)))
+        }.doFinal(bytes.copyOfRange(IV_BYTES, bytes.size)).toString(Charsets.UTF_8)
+    }.getOrNull()
+
+    private fun key(): SecretKey {
+        val store = KeyStore.getInstance(ANDROID_KEYSTORE).apply { load(null) }
+        (store.getEntry(KEY_ALIAS, null) as? KeyStore.SecretKeyEntry)?.let { return it.secretKey }
+        return KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, ANDROID_KEYSTORE).apply {
+            init(
+                KeyGenParameterSpec.Builder(
+                    KEY_ALIAS,
+                    KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT,
+                ).setBlockModes(KeyProperties.BLOCK_MODE_GCM)
+                    .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE)
+                    .setKeySize(256)
+                    .build(),
+            )
+        }.generateKey()
+    }
+
+    private companion object {
+        const val PREFS = "envax_sync"
+        const val ANDROID_KEYSTORE = "AndroidKeyStore"
+        const val KEY_ALIAS = "envax-pay-device-token"
+        const val TRANSFORMATION = "AES/GCM/NoPadding"
+        const val IV_BYTES = 12
+        const val KEY_WORKSPACE = "workspace_id"
+        const val KEY_DEVICE = "device_id"
+        const val KEY_TOKEN = "token"
+    }
+}

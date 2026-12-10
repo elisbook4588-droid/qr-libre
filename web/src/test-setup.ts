@@ -1,1 +1,1 @@
-aW1wb3J0ICdAdGVzdGluZy1saWJyYXJ5L2plc3QtZG9tL3ZpdGVzdCc7DQo=
+import '@testing-library/jest-dom/vitest';

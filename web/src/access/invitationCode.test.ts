@@ -1,1 +1,15 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICd2aXRlc3QnOwppbXBvcnQgeyBwYXJzZUludml0YXRpb25Db2RlIH0gZnJvbSAnLi9pbnZpdGF0aW9uQ29kZSc7CgpkZXNjcmliZSgncGFyc2VJbnZpdGF0aW9uQ29kZScsICgpID0+IHsKICBpdCgnYWNjZXB0cyB0aGUgaXNzdWVkIGludml0YXRpb24gaWQgYW5kIDk2LWNoYXJhY3RlciB0b2tlbicsICgpID0+IHsKICAgIGV4cGVjdChwYXJzZUludml0YXRpb25Db2RlKGAkeycxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEnfS4keydhJy5yZXBlYXQoOTYpfWApKS50b0VxdWFsKHsKICAgICAgaW52aXRhdGlvbklkOiAnMTExMTExMTEtMTExMS00MTExLTgxMTEtMTExMTExMTExMTExJywKICAgICAgdG9rZW46ICdhJy5yZXBlYXQoOTYpLAogICAgfSk7CiAgfSk7CgogIGl0LmVhY2goWycnLCAnaWQudG9rZW4nLCBgJHsnMTExMTExMTEtMTExMS00MTExLTgxMTEtMTExMTExMTExMTExJ30uc2hvcnRgLCBgJHsnMTExMTExMTEtMTExMS00MTExLTgxMTEtMTExMTExMTExMTExJ30uJHsnYScucmVwZWF0KDk2KX0uZXh0cmFgXSkoJ3JlamVjdHMgbWFsZm9ybWVkIGlucHV0ICVzJywgKHZhbHVlKSA9PiB7CiAgICBleHBlY3QocGFyc2VJbnZpdGF0aW9uQ29kZSh2YWx1ZSkpLnRvQmVOdWxsKCk7CiAgfSk7Cn0pOwo=
+import { describe, expect, it } from 'vitest';
+import { parseInvitationCode } from './invitationCode';
+
+describe('parseInvitationCode', () => {
+  it('accepts the issued invitation id and 96-character token', () => {
+    expect(parseInvitationCode(`${'11111111-1111-4111-8111-111111111111'}.${'a'.repeat(96)}`)).toEqual({
+      invitationId: '11111111-1111-4111-8111-111111111111',
+      token: 'a'.repeat(96),
+    });
+  });
+
+  it.each(['', 'id.token', `${'11111111-1111-4111-8111-111111111111'}.short`, `${'11111111-1111-4111-8111-111111111111'}.${'a'.repeat(96)}.extra`])('rejects malformed input %s', (value) => {
+    expect(parseInvitationCode(value)).toBeNull();
+  });
+});

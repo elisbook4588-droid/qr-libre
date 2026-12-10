@@ -1,1 +1,26 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRW52YXhTeW5jQ2xpZW50VGVzdCB7CiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNOb25IdHRwc0VuZHBvaW50QmVmb3JlTmV0d29yaygpIHsKICAgICAgICB2YWwgcmVzdWx0ID0gRW52YXhTeW5jQ2xpZW50KCJodHRwOi8vbG9jYWxob3N0IiwgImFub24iKS5pbmdlc3QoY3JlZGVudGlhbHMoKSwgb2JzZXJ2YXRpb24oKSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdCBpcyBFbnZheFN5bmNSZXN1bHQuVW5hdmFpbGFibGUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY3JlZGVudGlhbHMoKSA9IEVudmF4RGV2aWNlQ3JlZGVudGlhbHMoIndvcmtzcGFjZSIsICJkZXZpY2UiLCAidG9rZW4iKQoKICAgIHByaXZhdGUgZnVuIG9ic2VydmF0aW9uKCkgPSBOb3RpZmljYXRpb25PYnNlcnZhdGlvbigKICAgICAgICBwcm92aWRlciA9ICJOZXF1aSIsCiAgICAgICAgc291cmNlUGFja2FnZSA9ICJjb20ubmVxdWkuTW9iaWxlQXBwIiwKICAgICAgICBkaXJlY3Rpb24gPSAiaW4iLAogICAgICAgIGFtb3VudE1pbm9yID0gMjUwMDAwLAogICAgICAgIGN1cnJlbmN5ID0gIkNPUCIsCiAgICAgICAgcmVmZXJlbmNlID0gbnVsbCwKICAgICAgICBvYnNlcnZlZEF0RXBvY2hNcyA9IDFfNzAwXzAwMF8wMDBfMDAwLAogICAgICAgIGZpbmdlcnByaW50ID0gImEiLnJlcGVhdCg2NCksCiAgICAgICAgaWRlbXBvdGVuY3lLZXkgPSAiYiIucmVwZWF0KDY0KSwKICAgICkKfQo=
+package co.asssie.qrlibre.data
+
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EnvaxSyncClientTest {
+    @Test
+    fun rejectsNonHttpsEndpointBeforeNetwork() {
+        val result = EnvaxSyncClient("http://localhost", "anon").ingest(credentials(), observation())
+        assertTrue(result is EnvaxSyncResult.Unavailable)
+    }
+
+    private fun credentials() = EnvaxDeviceCredentials("workspace", "device", "token")
+
+    private fun observation() = NotificationObservation(
+        provider = "Nequi",
+        sourcePackage = "com.nequi.MobileApp",
+        direction = "in",
+        amountMinor = 250000,
+        currency = "COP",
+        reference = null,
+        observedAtEpochMs = 1_700_000_000_000,
+        fingerprint = "a".repeat(64),
+        idempotencyKey = "b".repeat(64),
+    )
+}

@@ -1,1 +1,10 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICd2aXRlc3QnOw0KaW1wb3J0IHsgZGlzcGxheU5hbWUgfSBmcm9tICcuL3Byb2ZpbGUnOw0KDQpkZXNjcmliZSgncHJvZmlsZSBkaXNwbGF5IG5hbWUnLCAoKSA9PiB7DQogIGl0KCdwcmVmZXJzIGEgbm9uLWVtcHR5IHByb2ZpbGUgbmFtZSBhbmQgc2FmZWx5IGZhbGxzIGJhY2sgdG8gdGhlIGVtYWlsIHByZWZpeCcsICgpID0+IHsNCiAgICBleHBlY3QoZGlzcGxheU5hbWUoeyBmdWxsX25hbWU6ICcgQW5hIFDDqXJleiAnIH0sICdhbmFAZXhhbXBsZS5jb20nKSkudG9CZSgnQW5hIFDDqXJleicpOw0KICAgIGV4cGVjdChkaXNwbGF5TmFtZSh7IGZ1bGxfbmFtZTogJyAgICcgfSwgJ2Nhc2hpZXJAZXhhbXBsZS5jb20nKSkudG9CZSgnY2FzaGllcicpOw0KICAgIGV4cGVjdChkaXNwbGF5TmFtZSh7fSwgbnVsbCkpLnRvQmUoJ2JpZW52ZW5pZG8nKTsNCiAgfSk7DQp9KTsNCg==
+import { describe, expect, it } from 'vitest';
+import { displayName } from './profile';
+
+describe('profile display name', () => {
+  it('prefers a non-empty profile name and safely falls back to the email prefix', () => {
+    expect(displayName({ full_name: ' Ana Pérez ' }, 'ana@example.com')).toBe('Ana Pérez');
+    expect(displayName({ full_name: '   ' }, 'cashier@example.com')).toBe('cashier');
+    expect(displayName({}, null)).toBe('bienvenido');
+  });
+});

@@ -1,1 +1,47 @@
-aW1wb3J0IHsgdXNlU3RhdGUsIHR5cGUgRm9ybUV2ZW50IH0gZnJvbSAncmVhY3QnOw0KDQp0eXBlIFByb3BzID0gew0KICBtb2RlOiAncmVxdWVzdCcgfCAndXBkYXRlJzsNCiAgb25SZXF1ZXN0OiAoZW1haWw6IHN0cmluZykgPT4gdm9pZDsNCiAgb25VcGRhdGU6IChwYXNzd29yZDogc3RyaW5nKSA9PiB2b2lkOw0KICBvbkJhY2s6ICgpID0+IHZvaWQ7DQogIGxvYWRpbmc/OiBib29sZWFuOw0KICBlcnJvcj86IHN0cmluZzsNCiAgbm90aWNlPzogc3RyaW5nOw0KfTsNCg0KZXhwb3J0IGZ1bmN0aW9uIFBhc3N3b3JkUmVjb3ZlcnkoeyBtb2RlLCBvblJlcXVlc3QsIG9uVXBkYXRlLCBvbkJhY2ssIGxvYWRpbmcgPSBmYWxzZSwgZXJyb3IsIG5vdGljZSB9OiBQcm9wcykgew0KICBjb25zdCBbbG9jYWxFcnJvciwgc2V0TG9jYWxFcnJvcl0gPSB1c2VTdGF0ZSgnJyk7DQoNCiAgZnVuY3Rpb24gc3VibWl0KGV2ZW50OiBGb3JtRXZlbnQ8SFRNTEZvcm1FbGVtZW50Pikgew0KICAgIGV2ZW50LnByZXZlbnREZWZhdWx0KCk7DQogICAgY29uc3QgZm9ybSA9IG5ldyBGb3JtRGF0YShldmVudC5jdXJyZW50VGFyZ2V0KTsNCiAgICBpZiAobW9kZSA9PT0gJ3JlcXVlc3QnKSB7DQogICAgICBvblJlcXVlc3QoU3RyaW5nKGZvcm0uZ2V0KCdlbWFpbCcpID8/ICcnKS50cmltKCkpOw0KICAgICAgcmV0dXJuOw0KICAgIH0NCiAgICBjb25zdCBwYXNzd29yZCA9IFN0cmluZyhmb3JtLmdldCgncGFzc3dvcmQnKSA/PyAnJyk7DQogICAgaWYgKHBhc3N3b3JkICE9PSBTdHJpbmcoZm9ybS5nZXQoJ2NvbmZpcm1QYXNzd29yZCcpID8/ICcnKSkgew0KICAgICAgc2V0TG9jYWxFcnJvcignTGFzIGNvbnRyYXNlw7FhcyBubyBjb2luY2lkZW4uJyk7DQogICAgICByZXR1cm47DQogICAgfQ0KICAgIHNldExvY2FsRXJyb3IoJycpOw0KICAgIG9uVXBkYXRlKHBhc3N3b3JkKTsNCiAgfQ0KDQogIHJldHVybiA8bWFpbiBjbGFzc05hbWU9ImNlbnRlciI+PHNlY3Rpb24gY2xhc3NOYW1lPSJjb25maWctY2FyZCByZWNvdmVyeS1jYXJkIj4NCiAgICA8ZGl2IGNsYXNzTmFtZT0iYnJhbmQgbGFyZ2UiPjxzcGFuIGNsYXNzTmFtZT0iYnJhbmQtbWFyayI+RTwvc3Bhbj48c3Bhbj5FTlZBWCA8Yj5QYXk8L2I+PC9zcGFuPjwvZGl2Pg0KICAgIDxoMT57bW9kZSA9PT0gJ3JlcXVlc3QnID8gJ1JlY3VwZXLDoSB0dSBhY2Nlc28nIDogJ0VsZWfDrSB1bmEgY29udHJhc2XDsWEgbnVldmEnfTwvaDE+DQogICAgPHAgY2xhc3NOYW1lPSJtdXRlZCI+e21vZGUgPT09ICdyZXF1ZXN0JyA/ICdUZSBlbnZpYXJlbW9zIHVuIGVubGFjZSBzaSBlbCBjb3JyZW8gY29ycmVzcG9uZGUgYSB1bmEgY3VlbnRhLicgOiAnVXPDoSBhbCBtZW5vcyA4IGNhcmFjdGVyZXMgeSBubyByZXV0aWxpY2VzIHVuYSBjb250cmFzZcOxYSBiYW5jYXJpYS4nfTwvcD4NCiAgICB7KGVycm9yIHx8IGxvY2FsRXJyb3IpICYmIDxkaXYgcm9sZT0iYWxlcnQiIGNsYXNzTmFtZT0iYWxlcnQgZXJyb3IiPntsb2NhbEVycm9yIHx8IGVycm9yfTwvZGl2Pn0NCiAgICB7bm90aWNlICYmIDxkaXYgcm9sZT0ic3RhdHVzIiBjbGFzc05hbWU9ImFsZXJ0IHN1Y2Nlc3MiPntub3RpY2V9PC9kaXY+fQ0KICAgIDxmb3JtIGNsYXNzTmFtZT0ic3RhY2stZm9ybSIgb25TdWJtaXQ9e3N1Ym1pdH0+DQogICAgICB7bW9kZSA9PT0gJ3JlcXVlc3QnID8gPGxhYmVsPkNvcnJlbyBlbGVjdHLDs25pY288aW5wdXQgbmFtZT0iZW1haWwiIHR5cGU9ImVtYWlsIiBhdXRvQ29tcGxldGU9ImVtYWlsIiByZXF1aXJlZCBtYXhMZW5ndGg9ezI1NH0gLz48L2xhYmVsPiA6IDw+DQogICAgICAgIDxsYWJlbD5OdWV2YSBjb250cmFzZcOxYTxpbnB1dCBuYW1lPSJwYXNzd29yZCIgdHlwZT0icGFzc3dvcmQiIGF1dG9Db21wbGV0ZT0ibmV3LXBhc3N3b3JkIiByZXF1aXJlZCBtaW5MZW5ndGg9ezh9IG1heExlbmd0aD17MTI4fSAvPjwvbGFiZWw+DQogICAgICAgIDxsYWJlbD5SZXBldMOtIGxhIGNvbnRyYXNlw7FhPGlucHV0IG5hbWU9ImNvbmZpcm1QYXNzd29yZCIgdHlwZT0icGFzc3dvcmQiIGF1dG9Db21wbGV0ZT0ibmV3LXBhc3N3b3JkIiByZXF1aXJlZCBtaW5MZW5ndGg9ezh9IG1heExlbmd0aD17MTI4fSAvPjwvbGFiZWw+DQogICAgICA8Lz59DQogICAgICA8YnV0dG9uIGNsYXNzTmFtZT0iYnV0dG9uIHByaW1hcnkgZnVsbCIgZGlzYWJsZWQ9e2xvYWRpbmd9Pnttb2RlID09PSAncmVxdWVzdCcgPyAnRW52aWFyIGVubGFjZScgOiAnR3VhcmRhciBjb250cmFzZcOxYSd9PC9idXR0b24+DQogICAgPC9mb3JtPg0KICAgIDxidXR0b24gY2xhc3NOYW1lPSJ0ZXh0LWJ1dHRvbiByZWNvdmVyeS1iYWNrIiB0eXBlPSJidXR0b24iIG9uQ2xpY2s9e29uQmFja30+Vm9sdmVyIGFsIGluZ3Jlc288L2J1dHRvbj4NCiAgPC9zZWN0aW9uPjwvbWFpbj47DQp9DQo=
+import { useState, type FormEvent } from 'react';
+
+type Props = {
+  mode: 'request' | 'update';
+  onRequest: (email: string) => void;
+  onUpdate: (password: string) => void;
+  onBack: () => void;
+  loading?: boolean;
+  error?: string;
+  notice?: string;
+};
+
+export function PasswordRecovery({ mode, onRequest, onUpdate, onBack, loading = false, error, notice }: Props) {
+  const [localError, setLocalError] = useState('');
+
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    if (mode === 'request') {
+      onRequest(String(form.get('email') ?? '').trim());
+      return;
+    }
+    const password = String(form.get('password') ?? '');
+    if (password !== String(form.get('confirmPassword') ?? '')) {
+      setLocalError('Las contraseñas no coinciden.');
+      return;
+    }
+    setLocalError('');
+    onUpdate(password);
+  }
+
+  return <main className="center"><section className="config-card recovery-card">
+    <div className="brand large"><span className="brand-mark">E</span><span>ENVAX <b>Pay</b></span></div>
+    <h1>{mode === 'request' ? 'Recuperá tu acceso' : 'Elegí una contraseña nueva'}</h1>
+    <p className="muted">{mode === 'request' ? 'Te enviaremos un enlace si el correo corresponde a una cuenta.' : 'Usá al menos 8 caracteres y no reutilices una contraseña bancaria.'}</p>
+    {(error || localError) && <div role="alert" className="alert error">{localError || error}</div>}
+    {notice && <div role="status" className="alert success">{notice}</div>}
+    <form className="stack-form" onSubmit={submit}>
+      {mode === 'request' ? <label>Correo electrónico<input name="email" type="email" autoComplete="email" required maxLength={254} /></label> : <>
+        <label>Nueva contraseña<input name="password" type="password" autoComplete="new-password" required minLength={8} maxLength={128} /></label>
+        <label>Repetí la contraseña<input name="confirmPassword" type="password" autoComplete="new-password" required minLength={8} maxLength={128} /></label>
+      </>}
+      <button className="button primary full" disabled={loading}>{mode === 'request' ? 'Enviar enlace' : 'Guardar contraseña'}</button>
+    </form>
+    <button className="text-button recovery-back" type="button" onClick={onBack}>Volver al ingreso</button>
+  </section></main>;
+}

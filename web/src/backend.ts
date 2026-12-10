@@ -1,1 +1,50 @@
-aW1wb3J0IHsgY3JlYXRlQ2xpZW50LCB0eXBlIFN1cGFiYXNlQ2xpZW50IH0gZnJvbSAnQHN1cGFiYXNlL3N1cGFiYXNlLWpzJzsNCg0KY29uc3QgdXJsID0gaW1wb3J0Lm1ldGEuZW52LlZJVEVfU1VQQUJBU0VfVVJMPy50cmltKCk7DQpjb25zdCBwdWJsaWNLZXkgPSBpbXBvcnQubWV0YS5lbnYuVklURV9TVVBBQkFTRV9BTk9OX0tFWT8udHJpbSgpOw0KDQpleHBvcnQgY29uc3QgY29uZmlnUmVhZHkgPSBCb29sZWFuKHVybCAmJiBwdWJsaWNLZXkpOw0KZXhwb3J0IGNvbnN0IHN1cGFiYXNlOiBTdXBhYmFzZUNsaWVudCB8IG51bGwgPSBjb25maWdSZWFkeQ0KICA/IGNyZWF0ZUNsaWVudCh1cmwhLCBwdWJsaWNLZXkhLCB7DQogICAgICBhdXRoOiB7IHBlcnNpc3RTZXNzaW9uOiB0cnVlLCBhdXRvUmVmcmVzaFRva2VuOiB0cnVlLCBkZXRlY3RTZXNzaW9uSW5Vcmw6IHRydWUgfSwNCiAgICB9KQ0KICA6IG51bGw7DQoNCmV4cG9ydCBmdW5jdGlvbiBkZXNjcmliZUVycm9yKGVycm9yOiB1bmtub3duKTogc3RyaW5nIHsNCiAgY29uc3QgcmF3ID0gZXJyb3IgJiYgdHlwZW9mIGVycm9yID09PSAnb2JqZWN0JyAmJiAnbWVzc2FnZScgaW4gZXJyb3INCiAgICA/IFN0cmluZygoZXJyb3IgYXMgeyBtZXNzYWdlOiB1bmtub3duIH0pLm1lc3NhZ2UpDQogICAgOiAnJzsNCiAgY29uc3QgY29kZSA9IHJhdy50b1VwcGVyQ2FzZSgpOw0KICBjb25zdCBrbm93bjogUmVjb3JkPHN0cmluZywgc3RyaW5nPiA9IHsNCiAgICBBVVRIX1JFUVVJUkVEOiAnSW5pY2nDoSBzZXNpw7NuIHBhcmEgY29udGludWFyLicsDQogICAgRk9SQklEREVOOiAnVHUgdXN1YXJpbyBubyB0aWVuZSBwZXJtaXNvIHBhcmEgZXN0YSBhY2Npw7NuLicsDQogICAgSU5WQUxJRF9QQVlNRU5UOiAnUmV2aXPDoSBsb3MgZGF0b3MgZGVsIHBhZ28gZSBpbnRlbnTDoSBkZSBudWV2by4nLA0KICAgIElOVkFMSURfQUxMT0NBVElPTlM6ICdMYSBkaXN0cmlidWNpw7NuIGRlbCBwYWdvIG5vIGVzIHbDoWxpZGEuJywNCiAgICBPQkxJR0FUSU9OX09WRVJQQVlNRU5UOiAnRWwgYWJvbm8gc3VwZXJhIGVsIHNhbGRvIHBlbmRpZW50ZS4nLA0KICAgIFBBWU1FTlRfT1ZFUkFMTE9DQVRJT046ICdMYSBzdW1hIGFwbGljYWRhIHN1cGVyYSBlbCBwYWdvLicsDQogICAgT0JMSUdBVElPTl9NSVNNQVRDSDogJ0xhIG9ibGlnYWNpw7NuIG5vIGNvaW5jaWRlIGNvbiBsYSBtb25lZGEgbyBkaXJlY2Npw7NuIGRlbCBwYWdvLicsDQogICAgQUNDT1VOVF9PUl9DVVJSRU5DWV9NSVNNQVRDSDogJ0xhIGN1ZW50YSBubyBlc3TDoSBhY3RpdmEgbyBsYSBtb25lZGEgbm8gY29pbmNpZGUuJywNCiAgICBJTlZBTElEX09QRU5JTkdfQkFMQU5DRTogJ1Jldmlzw6EgZWwgbW9udG8geSBsYSBmZWNoYSBkZWwgc2FsZG8gaW5pY2lhbC4nLA0KICAgIE9QRU5JTkdfQkFMQU5DRV9FWElTVFM6ICdFc3RhIGN1ZW50YSB5YSB0aWVuZSB1biBzYWxkbyBpbmljaWFsIHJlZ2lzdHJhZG8uJywNCiAgICBPUEVOSU5HX0FGVEVSX0FDVElWSVRZOiAnTGEgZmVjaGEgZGVsIHNhbGRvIGluaWNpYWwgZGViZSBzZXIgYW50ZXJpb3IgYSBsb3MgbW92aW1pZW50b3MgZXhpc3RlbnRlcy4nLA0KICAgIElOVkFMSURfQUNDT1VOVF9BREpVU1RNRU5UOiAnUmV2aXPDoSBlbCBtb250bywgbW90aXZvIHkgZmVjaGEgZGVsIGFqdXN0ZS4nLA0KICAgIE9QRU5JTkdfQkFMQU5DRV9SRVFVSVJFRDogJ1ByaW1lcm8gaW5pY2lhbGl6w6EgZWwgc2FsZG8gZGUgZXN0YSBjdWVudGEuJywNCiAgICBBREpVU1RNRU5UX0JFRk9SRV9PUEVOSU5HOiAnRWwgYWp1c3RlIG5vIHB1ZWRlIHRlbmVyIGZlY2hhIGFudGVyaW9yIGFsIHNhbGRvIGluaWNpYWwuJywNCiAgICBJREVNUE9URU5DWV9DT05GTElDVDogJ0xhIG9wZXJhY2nDs24geWEgZXhpc3RlIGNvbiBvdHJvcyBkYXRvcy4gQWN0dWFsaXrDoSBsYSBwYW50YWxsYS4nLA0KICAgIERJUkVDVElPTl9NSVNNQVRDSDogJ0VsIHRpcG8gZGUgb3BlcmFjacOzbiBubyBjb2luY2lkZSBjb24gbGEgb2JsaWdhY2nDs24uJywNCiAgICBQQVlNRU5UX0FEVkFOQ0VfTk9fVU5BUFBMSUVEX0JBTEFOQ0U6ICdFbCBtb3ZpbWllbnRvIHlhIG5vIHRpZW5lIHNhbGRvIHBvc2l0aXZvIHNpbiBhcGxpY2FyLiBBY3R1YWxpesOhIGxhIGxpc3RhIHkgZWxlZ8OtIG90cm8gbW92aW1pZW50by4nLA0KICAgIFBBWU1FTlRfQURWQU5DRV9IQVNfTkVUX0FMTE9DQVRJT05TOiAnRXN0ZSBtb3ZpbWllbnRvIHlhIHRpZW5lIGFzaWduYWNpb25lcyBhY3RpdmFzOyBlbCBiYWNrZW5kIG5vIHBlcm1pdGUgZm9ybWFsaXphcmxvIGNvbW8gYW50aWNpcG8uJywNCiAgICBQQVlNRU5UX0FEVkFOQ0VfRVhJU1RTOiAnRXN0ZSBtb3ZpbWllbnRvIHlhIGZ1ZSBmb3JtYWxpemFkbyBjb21vIGFudGljaXBvLicsDQogICAgUEFZTUVOVF9BRFZBTkNFX0NPVU5URVJQQVJUWV9NSVNNQVRDSDogJ0xhIG9ibGlnYWNpw7NuIGZ1dHVyYSBkZWJlIHVzYXIgZWwgbWlzbW8gdGVyY2VybyBhc29jaWFkbyBhbCBhbnRpY2lwby4nLA0KICAgIFBBWU1FTlRfQURWQU5DRV9ESVJFQ1RJT05fTUlTTUFUQ0g6ICdMYSBvYmxpZ2FjacOzbiBmdXR1cmEgbm8gY29pbmNpZGUgY29uIGxhIGRpcmVjY2nDs24gZGVyaXZhZGEgZGVsIHBhZ28gb3JpZ2luYWwuJywNCiAgICBQQVlNRU5UX0FEVkFOQ0VfQ09VTlRFUlBBUlRZX0lOQUNUSVZFOiAnRWwgdGVyY2VybyBkZWwgYW50aWNpcG8gZXN0w6EgaW5hY3Rpdm8geSBubyBzZSBwdWVkZSBhc29jaWFyIGEgdW5hIG9ibGlnYWNpw7NuLicsDQogIH07DQogIGZvciAoY29uc3QgbmVlZGxlIG9mIE9iamVjdC5rZXlzKGtub3duKS5zb3J0KChsZWZ0LCByaWdodCkgPT4gcmlnaHQubGVuZ3RoIC0gbGVmdC5sZW5ndGgpKSB7DQogICAgaWYgKGNvZGUuaW5jbHVkZXMobmVlZGxlKSkgcmV0dXJuIGtub3duW25lZWRsZV07DQogIH0NCiAgaWYgKC9pbnZhbGlkIGxvZ2luIGNyZWRlbnRpYWxzL2kudGVzdChyYXcpKSByZXR1cm4gJ0NvcnJlbyBvIGNvbnRyYXNlw7FhIGluY29ycmVjdG9zLic7DQogIGlmICgvZW1haWwgbm90IGNvbmZpcm1lZC9pLnRlc3QocmF3KSkgcmV0dXJuICdDb25maXJtw6EgdHUgY29ycmVvIGFudGVzIGRlIGluZ3Jlc2FyLic7DQogIGlmICgvZHVwbGljYXRlIGtleXxhbHJlYWR5IHJlZ2lzdGVyZWQvaS50ZXN0KHJhdykpIHJldHVybiAnRXNlIGNvcnJlbyB5YSB0aWVuZSB1bmEgY3VlbnRhLic7DQogIGlmICgvZmFpbGVkIHRvIGZldGNofG5ldHdvcmsvaS50ZXN0KHJhdykpIHJldHVybiAnTm8gc2UgcHVkbyBjb25lY3Rhci4gUmV2aXPDoSB0dSBjb25leGnDs24geSBjb25maWd1cmFjacOzbi4nOw0KICByZXR1cm4gJ05vIHNlIHB1ZG8gY29tcGxldGFyIGxhIGFjY2nDs24uIFJldmlzw6EgbG9zIGRhdG9zIG8gdm9sdsOpIGEgaW50ZW50YXIuJzsNCn0NCg==
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+
+const url = import.meta.env.VITE_SUPABASE_URL?.trim();
+const publicKey = import.meta.env.VITE_SUPABASE_ANON_KEY?.trim();
+
+export const configReady = Boolean(url && publicKey);
+export const supabase: SupabaseClient | null = configReady
+  ? createClient(url!, publicKey!, {
+      auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },
+    })
+  : null;
+
+export function describeError(error: unknown): string {
+  const raw = error && typeof error === 'object' && 'message' in error
+    ? String((error as { message: unknown }).message)
+    : '';
+  const code = raw.toUpperCase();
+  const known: Record<string, string> = {
+    AUTH_REQUIRED: 'Iniciá sesión para continuar.',
+    FORBIDDEN: 'Tu usuario no tiene permiso para esta acción.',
+    INVALID_PAYMENT: 'Revisá los datos del pago e intentá de nuevo.',
+    INVALID_ALLOCATIONS: 'La distribución del pago no es válida.',
+    OBLIGATION_OVERPAYMENT: 'El abono supera el saldo pendiente.',
+    PAYMENT_OVERALLOCATION: 'La suma aplicada supera el pago.',
+    OBLIGATION_MISMATCH: 'La obligación no coincide con la moneda o dirección del pago.',
+    ACCOUNT_OR_CURRENCY_MISMATCH: 'La cuenta no está activa o la moneda no coincide.',
+    INVALID_OPENING_BALANCE: 'Revisá el monto y la fecha del saldo inicial.',
+    OPENING_BALANCE_EXISTS: 'Esta cuenta ya tiene un saldo inicial registrado.',
+    OPENING_AFTER_ACTIVITY: 'La fecha del saldo inicial debe ser anterior a los movimientos existentes.',
+    INVALID_ACCOUNT_ADJUSTMENT: 'Revisá el monto, motivo y fecha del ajuste.',
+    OPENING_BALANCE_REQUIRED: 'Primero inicializá el saldo de esta cuenta.',
+    ADJUSTMENT_BEFORE_OPENING: 'El ajuste no puede tener fecha anterior al saldo inicial.',
+    IDEMPOTENCY_CONFLICT: 'La operación ya existe con otros datos. Actualizá la pantalla.',
+    DIRECTION_MISMATCH: 'El tipo de operación no coincide con la obligación.',
+    PAYMENT_ADVANCE_NO_UNAPPLIED_BALANCE: 'El movimiento ya no tiene saldo positivo sin aplicar. Actualizá la lista y elegí otro movimiento.',
+    PAYMENT_ADVANCE_HAS_NET_ALLOCATIONS: 'Este movimiento ya tiene asignaciones activas; el backend no permite formalizarlo como anticipo.',
+    PAYMENT_ADVANCE_EXISTS: 'Este movimiento ya fue formalizado como anticipo.',
+    PAYMENT_ADVANCE_COUNTERPARTY_MISMATCH: 'La obligación futura debe usar el mismo tercero asociado al anticipo.',
+    PAYMENT_ADVANCE_DIRECTION_MISMATCH: 'La obligación futura no coincide con la dirección derivada del pago original.',
+    PAYMENT_ADVANCE_COUNTERPARTY_INACTIVE: 'El tercero del anticipo está inactivo y no se puede asociar a una obligación.',
+  };
+  for (const needle of Object.keys(known).sort((left, right) => right.length - left.length)) {
+    if (code.includes(needle)) return known[needle];
+  }
+  if (/invalid login credentials/i.test(raw)) return 'Correo o contraseña incorrectos.';
+  if (/email not confirmed/i.test(raw)) return 'Confirmá tu correo antes de ingresar.';
+  if (/duplicate key|already registered/i.test(raw)) return 'Ese correo ya tiene una cuenta.';
+  if (/failed to fetch|network/i.test(raw)) return 'No se pudo conectar. Revisá tu conexión y configuración.';
+  return 'No se pudo completar la acción. Revisá los datos o volvé a intentar.';
+}

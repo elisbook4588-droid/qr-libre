@@ -1,1 +1,31 @@
-LS0gRU5WQVggUGF5IG1pZ3JhdGlvbiAxMjogcmVhZC1vbmx5IGF1ZGl0IGhpc3RvcnkgZm9yIHdvcmtzcGFjZSB2ZXJpZmllcnMuCmJlZ2luOwoKZHJvcCBwb2xpY3kgYXVkaXRfcmVhZCBvbiBlbnZheC5hdWRpdF9ldmVudDsKY3JlYXRlIHBvbGljeSBhdWRpdF9yZWFkIG9uIGVudmF4LmF1ZGl0X2V2ZW50IGZvciBzZWxlY3QgdG8gYXV0aGVudGljYXRlZAogdXNpbmcoZW52YXgucm9sZV9pbih3b3Jrc3BhY2VfaWQpIGluICgnb3duZXInLCdhZG1pbicsJ3ZlcmlmaWVyJykpOwoKY3JlYXRlIGZ1bmN0aW9uIHB1YmxpYy5lbnZheF9saXN0X2F1ZGl0X2V2ZW50cygKIHBfd29ya3NwYWNlIHV1aWQscF9saW1pdCBpbnRlZ2VyIGRlZmF1bHQgNTAscF9iZWZvcmUgdGltZXN0YW1wdHogZGVmYXVsdCBudWxsLHBfYmVmb3JlX2lkIHRleHQgZGVmYXVsdCBudWxsCikgcmV0dXJucyB0YWJsZShldmVudF9pZCB0ZXh0LGFjdG9yX2lkIHV1aWQsYWN0aW9uIHRleHQsZW50aXR5X2lkIHV1aWQsY3JlYXRlZF9hdCB0aW1lc3RhbXB0eikKbGFuZ3VhZ2UgcGxwZ3NxbCBzdGFibGUgc2VjdXJpdHkgaW52b2tlciBzZXQgc2VhcmNoX3BhdGg9JycgYXMgJCQKYmVnaW4KIGlmIGF1dGgudWlkKCkgaXMgbnVsbCBvciBub3QgY29hbGVzY2UoZW52YXgucm9sZV9pbihwX3dvcmtzcGFjZSkgaW4gKCdvd25lcicsJ2FkbWluJywndmVyaWZpZXInKSxmYWxzZSkgdGhlbgogIHJhaXNlIGV4Y2VwdGlvbiAnRk9SQklEREVOJzsKIGVuZCBpZjsKIGlmIChwX2JlZm9yZSBpcyBudWxsKSBpcyBkaXN0aW5jdCBmcm9tIChwX2JlZm9yZV9pZCBpcyBudWxsKQogIG9yIChwX2JlZm9yZV9pZCBpcyBub3QgbnVsbCBhbmQgKHBfYmVmb3JlX2lkICF+ICdeWzAtOV17MSwxOX0kJwogICBvciBwX2JlZm9yZV9pZDo6bnVtZXJpYz45MjIzMzcyMDM2ODU0Nzc1ODA3KSkgdGhlbiByYWlzZSBleGNlcHRpb24gJ0lOVkFMSURfQ1VSU09SJzsgZW5kIGlmOwogcmV0dXJuIHF1ZXJ5CiBzZWxlY3QgZS5pZDo6dGV4dCxlLmFjdG9yX2lkLGUuYWN0aW9uLGUuZW50aXR5X2lkLGUuY3JlYXRlZF9hdAogZnJvbSBlbnZheC5hdWRpdF9ldmVudCBlCiB3aGVyZSBlLndvcmtzcGFjZV9pZD1wX3dvcmtzcGFjZQogIGFuZCAoKHBfYmVmb3JlIGlzIG51bGwgYW5kIHBfYmVmb3JlX2lkIGlzIG51bGwpIG9yCiAgIChwX2JlZm9yZSBpcyBub3QgbnVsbCBhbmQgcF9iZWZvcmVfaWQgaXMgbm90IG51bGwgYW5kIChlLmNyZWF0ZWRfYXQsZS5pZCk8KHBfYmVmb3JlLHBfYmVmb3JlX2lkOjpiaWdpbnQpKSkKIG9yZGVyIGJ5IGUuY3JlYXRlZF9hdCBkZXNjLGUuaWQgZGVzYyBsaW1pdCBsZWFzdCgyMDAsZ3JlYXRlc3QoMSxjb2FsZXNjZShwX2xpbWl0LDUwKSkpOwplbmQgJCQ7CgpyZXZva2UgZXhlY3V0ZSBvbiBmdW5jdGlvbiBwdWJsaWMuZW52YXhfbGlzdF9hdWRpdF9ldmVudHModXVpZCxpbnRlZ2VyLHRpbWVzdGFtcHR6LHRleHQpIGZyb20gcHVibGljLGFub24sYXV0aGVudGljYXRlZDsKZ3JhbnQgZXhlY3V0ZSBvbiBmdW5jdGlvbiBwdWJsaWMuZW52YXhfbGlzdF9hdWRpdF9ldmVudHModXVpZCxpbnRlZ2VyLHRpbWVzdGFtcHR6LHRleHQpIHRvIGF1dGhlbnRpY2F0ZWQ7Cgpjb21taXQ7Cg==
+-- ENVAX Pay migration 12: read-only audit history for workspace verifiers.
+begin;
+
+drop policy audit_read on envax.audit_event;
+create policy audit_read on envax.audit_event for select to authenticated
+ using(envax.role_in(workspace_id) in ('owner','admin','verifier'));
+
+create function public.envax_list_audit_events(
+ p_workspace uuid,p_limit integer default 50,p_before timestamptz default null,p_before_id text default null
+) returns table(event_id text,actor_id uuid,action text,entity_id uuid,created_at timestamptz)
+language plpgsql stable security invoker set search_path='' as $$
+begin
+ if auth.uid() is null or not coalesce(envax.role_in(p_workspace) in ('owner','admin','verifier'),false) then
+  raise exception 'FORBIDDEN';
+ end if;
+ if (p_before is null) is distinct from (p_before_id is null)
+  or (p_before_id is not null and (p_before_id !~ '^[0-9]{1,19}$'
+   or p_before_id::numeric>9223372036854775807)) then raise exception 'INVALID_CURSOR'; end if;
+ return query
+ select e.id::text,e.actor_id,e.action,e.entity_id,e.created_at
+ from envax.audit_event e
+ where e.workspace_id=p_workspace
+  and ((p_before is null and p_before_id is null) or
+   (p_before is not null and p_before_id is not null and (e.created_at,e.id)<(p_before,p_before_id::bigint)))
+ order by e.created_at desc,e.id desc limit least(200,greatest(1,coalesce(p_limit,50)));
+end $$;
+
+revoke execute on function public.envax_list_audit_events(uuid,integer,timestamptz,text) from public,anon,authenticated;
+grant execute on function public.envax_list_audit_events(uuid,integer,timestamptz,text) to authenticated;
+
+commit;

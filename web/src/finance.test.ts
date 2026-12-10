@@ -1,1 +1,153 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICd2aXRlc3QnOw0KaW1wb3J0IHsgZGVzY3JpYmVFcnJvciB9IGZyb20gJy4vYmFja2VuZCc7DQppbXBvcnQgeyBhZHZhbmNlVGFyZ2V0RGlyZWN0aW9uLCBidWRnZXRVc2FnZVBlcmNlbnQsIGNhblJldmVyc2VVbmFwcGxpZWRBbW91bnQsIGNhblRyYW5zZmVyQmV0d2VlbiwgY2F0ZWdvcmllc0ZvckZsb3csIGNhdGVnb3J5RGlyZWN0aW9uTGFiZWwsIGNvdW50ZXJwYXJ0eUtpbmRMYWJlbCwgZWxpZ2libGVBZHZhbmNlUGF5bWVudHMsIGZvcm1hdENvcCwgZm9ybWF0Q3VycmVuY3ksIGZvcm1hdE1vbmV5VG90YWxzLCBpbnN0YWxsbWVudFNjaGVkdWxlRXJyb3IsIGluc3RhbGxtZW50U2NoZWR1bGVUb3RhbCwgb3BlcmF0aW9uS2luZExhYmVsLCBwYXJzZUluc3RhbGxtZW50QW1vdW50LCBwYXJzZU5vbk5lZ2F0aXZlV2hvbGVBbW91bnQsIHBhcnNlU2lnbmVkV2hvbGVBbW91bnQsIHBhcnNlV2hvbGVBbW91bnQsIHBheW1lbnRTdGF0dXMsIHN1bU1vbmV5LCB0b1NhZmVKc29uSW50ZWdlciwgdHlwZSBBY2NvdW50LCB0eXBlIEJ1ZGdldCwgdHlwZSBDYXRlZ29yeSwgdHlwZSBJbnN0YWxsbWVudERyYWZ0LCB0eXBlIFBheW1lbnQgfSBmcm9tICcuL2ZpbmFuY2UnOw0KDQpkZXNjcmliZSgnZmluYW5jaWFsIGlucHV0IGhlbHBlcnMnLCAoKSA9PiB7DQogIGl0KCdleHBsYWlucyBhZHZhbmNlIEFQSSByZWplY3Rpb25zIHdpdGggZGlzdGluY3QgYWN0aW9uYWJsZSBtZXNzYWdlcycsICgpID0+IHsNCiAgICBjb25zdCBhbGxvY2F0ZWQgPSBkZXNjcmliZUVycm9yKHsgbWVzc2FnZTogJ1BBWU1FTlRfQURWQU5DRV9IQVNfTkVUX0FMTE9DQVRJT05TJyB9KTsNCiAgICBjb25zdCBub0JhbGFuY2UgPSBkZXNjcmliZUVycm9yKHsgbWVzc2FnZTogJ1BBWU1FTlRfQURWQU5DRV9OT19VTkFQUExJRURfQkFMQU5DRScgfSk7DQogICAgY29uc3QgY291bnRlcnBhcnR5ID0gZGVzY3JpYmVFcnJvcih7IG1lc3NhZ2U6ICdQQVlNRU5UX0FEVkFOQ0VfQ09VTlRFUlBBUlRZX01JU01BVENIJyB9KTsNCiAgICBjb25zdCBkaXJlY3Rpb24gPSBkZXNjcmliZUVycm9yKHsgbWVzc2FnZTogJ1BBWU1FTlRfQURWQU5DRV9ESVJFQ1RJT05fTUlTTUFUQ0gnIH0pOw0KICAgIGV4cGVjdChhbGxvY2F0ZWQpLnRvQ29udGFpbignYXNpZ25hY2lvbmVzIGFjdGl2YXMnKTsNCiAgICBleHBlY3Qobm9CYWxhbmNlKS50b0NvbnRhaW4oJ3NhbGRvIHBvc2l0aXZvIHNpbiBhcGxpY2FyJyk7DQogICAgZXhwZWN0KGNvdW50ZXJwYXJ0eSkudG9Db250YWluKCdtaXNtbyB0ZXJjZXJvJyk7DQogICAgZXhwZWN0KGRpcmVjdGlvbikudG9Db250YWluKCdkaXJlY2Npw7NuIGRlcml2YWRhJyk7DQogICAgZXhwZWN0KG5ldyBTZXQoW2FsbG9jYXRlZCwgbm9CYWxhbmNlLCBjb3VudGVycGFydHksIGRpcmVjdGlvbl0pLnNpemUpLnRvQmUoNCk7DQogIH0pOw0KDQogIGl0KCdvZmZlcnMgb25seSBwb3NpdGl2ZSB1bmFwcGxpZWQgbW92ZW1lbnRzIGZvciBhZHZhbmNlIGNsYXNzaWZpY2F0aW9uIGFuZCBkZXJpdmVzIHRhcmdldCBkaXJlY3Rpb24nLCAoKSA9PiB7DQogICAgY29uc3QgcGF5bWVudHM6IFBheW1lbnRbXSA9IFsNCiAgICAgIHsgaWQ6ICdyZWNlaXZlZCcsIGFjY291bnRfaWQ6ICdhJywgZGlyZWN0aW9uOiAnaW4nLCBtZXRob2Q6ICd0cmFuc2ZlcicsIGFtb3VudF9taW5vcjogJzUwMDAnLCBjdXJyZW5jeTogJ0NPUCcsIG9jY3VycmVkX2F0OiAnJywgdW5hcHBsaWVkX21pbm9yOiAnNTAwMCcsIGNhdGVnb3J5X2lkOiBudWxsIH0sDQogICAgICB7IGlkOiAnZGVsaXZlcmVkJywgYWNjb3VudF9pZDogJ2EnLCBkaXJlY3Rpb246ICdvdXQnLCBtZXRob2Q6ICdjYXNoJywgYW1vdW50X21pbm9yOiAnNzAwMCcsIGN1cnJlbmN5OiAnQ09QJywgb2NjdXJyZWRfYXQ6ICcnLCB1bmFwcGxpZWRfbWlub3I6ICcyMDAwJywgY2F0ZWdvcnlfaWQ6IG51bGwgfSwNCiAgICAgIHsgaWQ6ICdhbGxvY2F0ZWQnLCBhY2NvdW50X2lkOiAnYScsIGRpcmVjdGlvbjogJ2luJywgbWV0aG9kOiAnY2FzaCcsIGFtb3VudF9taW5vcjogJzEwMDAnLCBjdXJyZW5jeTogJ0NPUCcsIG9jY3VycmVkX2F0OiAnJywgdW5hcHBsaWVkX21pbm9yOiAnMCcsIGNhdGVnb3J5X2lkOiBudWxsIH0sDQogICAgICB7IGlkOiAndW5rbm93bicsIGFjY291bnRfaWQ6ICdhJywgZGlyZWN0aW9uOiAnaW4nLCBtZXRob2Q6ICdjYXNoJywgYW1vdW50X21pbm9yOiAnMTAwMCcsIGN1cnJlbmN5OiAnQ09QJywgb2NjdXJyZWRfYXQ6ICcnLCB1bmFwcGxpZWRfbWlub3I6IG51bGwsIGNhdGVnb3J5X2lkOiBudWxsIH0sDQogICAgXTsNCiAgICBleHBlY3QoZWxpZ2libGVBZHZhbmNlUGF5bWVudHMocGF5bWVudHMpLm1hcCgocGF5bWVudCkgPT4gcGF5bWVudC5pZCkpLnRvRXF1YWwoWydyZWNlaXZlZCcsICdkZWxpdmVyZWQnXSk7DQogICAgZXhwZWN0KGFkdmFuY2VUYXJnZXREaXJlY3Rpb24oJ2luJykpLnRvQmUoJ3JlY2VpdmFibGUnKTsNCiAgICBleHBlY3QoYWR2YW5jZVRhcmdldERpcmVjdGlvbignb3V0JykpLnRvQmUoJ3BheWFibGUnKTsNCiAgfSk7DQoNCiAgaXQoJ3JlcXVpcmVzIHZhbGlkIG5vbi1wYXN0IGluc3RhbGxtZW50IGRhdGVzIGFuZCBwb3NpdGl2ZSBzYWZlIGFtb3VudHMgdG90YWxpbmcgdGhlIG9ibGlnYXRpb24gZmFjZSB2YWx1ZScsICgpID0+IHsNCiAgICBjb25zdCBpbnN0YWxsbWVudHM6IEluc3RhbGxtZW50RHJhZnRbXSA9IFsNCiAgICAgIHsgZHVlX2RhdGU6ICcyMDI2LTEyLTA5JywgYW1vdW50OiAnNjAuMDAwJyB9LA0KICAgICAgeyBkdWVfZGF0ZTogJzIwMjctMDEtMDknLCBhbW91bnQ6ICc0MC4wMDAnIH0sDQogICAgXTsNCiAgICBleHBlY3QocGFyc2VJbnN0YWxsbWVudEFtb3VudCgnNjAuMDAwJykpLnRvQmUoNjAwMDBuKTsNCiAgICBleHBlY3QoaW5zdGFsbG1lbnRTY2hlZHVsZVRvdGFsKGluc3RhbGxtZW50cykpLnRvQmUoMTAwMDAwbik7DQogICAgZXhwZWN0KGluc3RhbGxtZW50U2NoZWR1bGVFcnJvcignMTAwMDAwJywgaW5zdGFsbG1lbnRzLCAnMjAyNi0xMi0wOCcpKS50b0JlTnVsbCgpOw0KICAgIGV4cGVjdChpbnN0YWxsbWVudFNjaGVkdWxlRXJyb3IoJzEwMDAwMScsIGluc3RhbGxtZW50cywgJzIwMjYtMTItMDgnKSkudG9CZSgnVE9UQUxfTUlTTUFUQ0gnKTsNCiAgICBleHBlY3QoaW5zdGFsbG1lbnRTY2hlZHVsZUVycm9yKCcxMDAwMDAnLCBbeyAuLi5pbnN0YWxsbWVudHNbMF0sIGR1ZV9kYXRlOiAnMjAyNi0xMi0wNycgfSwgaW5zdGFsbG1lbnRzWzFdXSwgJzIwMjYtMTItMDgnKSkudG9CZSgnSU5WQUxJRF9EQVRFJyk7DQogICAgZXhwZWN0KGluc3RhbGxtZW50U2NoZWR1bGVFcnJvcignMTAwMDAwJywgW3sgLi4uaW5zdGFsbG1lbnRzWzBdLCBkdWVfZGF0ZTogJzIwMjYtMDItMzAnIH0sIGluc3RhbGxtZW50c1sxXV0sICcyMDI2LTEyLTA4JykpLnRvQmUoJ0lOVkFMSURfREFURScpOw0KICAgIGV4cGVjdChpbnN0YWxsbWVudFNjaGVkdWxlRXJyb3IoJzEwMDAwMCcsIFt7IC4uLmluc3RhbGxtZW50c1swXSwgYW1vdW50OiAnMCcgfSwgaW5zdGFsbG1lbnRzWzFdXSwgJzIwMjYtMTItMDgnKSkudG9CZSgnSU5WQUxJRF9BTU9VTlQnKTsNCiAgICBleHBlY3QoaW5zdGFsbG1lbnRTY2hlZHVsZUVycm9yKCcxMDAwMDAnLCBbeyAuLi5pbnN0YWxsbWVudHNbMF0sIGFtb3VudDogJzkwMDcxOTkyNTQ3NDA5OTInIH0sIGluc3RhbGxtZW50c1sxXV0sICcyMDI2LTEyLTA4JykpLnRvQmUoJ0lOVkFMSURfQU1PVU5UJyk7DQogICAgZXhwZWN0KGluc3RhbGxtZW50U2NoZWR1bGVUb3RhbChbeyBkdWVfZGF0ZTogJzIwMjYtMTItMDknLCBhbW91bnQ6ICc5MDA3MTk5MjU0NzQwOTkxJyB9LCB7IGR1ZV9kYXRlOiAnMjAyNy0wMS0wOScsIGFtb3VudDogJzEnIH1dKSkudG9CZSg5MDA3MTk5MjU0NzQwOTkybik7DQogICAgZXhwZWN0KGluc3RhbGxtZW50U2NoZWR1bGVFcnJvcignMTAwMDAwJywgW10sICcyMDI2LTEyLTA4JykpLnRvQmUoJ05PX0lOU1RBTExNRU5UUycpOw0KICB9KTsNCg0KICBpdCgnYWNjZXB0cyBwb3NpdGl2ZSB3aG9sZSBDT1AgYW1vdW50cyBhbmQgcmVqZWN0cyB1bnNhZmUgb3IgbWFsZm9ybWVkIHZhbHVlcycsICgpID0+IHsNCiAgICBleHBlY3QocGFyc2VXaG9sZUFtb3VudCgnMjUwMDAwJykpLnRvQmUoMjUwMDAwbik7DQogICAgZXhwZWN0KHBhcnNlV2hvbGVBbW91bnQoJzI1MC4wMDAnKSkudG9CZSgyNTAwMDBuKTsNCiAgICBleHBlY3QocGFyc2VXaG9sZUFtb3VudCgnMi41LjAnKSkudG9CZU51bGwoKTsNCiAgICBleHBlY3QocGFyc2VXaG9sZUFtb3VudCgnMCcpKS50b0JlTnVsbCgpOw0KICAgIGV4cGVjdChwYXJzZVNpZ25lZFdob2xlQW1vdW50KCctMi41MDAnKSkudG9CZSgtMjUwMG4pOw0KICAgIGV4cGVjdChwYXJzZVNpZ25lZFdob2xlQW1vdW50KCcwJykpLnRvQmVOdWxsKCk7DQogICAgZXhwZWN0KHBhcnNlV2hvbGVBbW91bnQoJy01JykpLnRvQmVOdWxsKCk7DQogICAgZXhwZWN0KHBhcnNlV2hvbGVBbW91bnQoJzEyLDUwJykpLnRvQmVOdWxsKCk7DQogICAgZXhwZWN0KHBhcnNlV2hvbGVBbW91bnQoJzkwMDcxOTkyNTQ3NDA5OTInKSkudG9CZSg5MDA3MTk5MjU0NzQwOTkybik7DQogIH0pOw0KDQogIGl0KCdhY2NlcHRzIHplcm8gb25seSBmb3IgZXhwbGljaXQgbm9ubmVnYXRpdmUgZmluYW5jaWFsIGZpZWxkcyBhbmQgZm9ybWF0cyBjdXJyZW5jaWVzIGJ5IElTTyBjb2RlJywgKCkgPT4gew0KICAgIGV4cGVjdChwYXJzZU5vbk5lZ2F0aXZlV2hvbGVBbW91bnQoJzAnKSkudG9CZSgwbik7DQogICAgZXhwZWN0KHBhcnNlTm9uTmVnYXRpdmVXaG9sZUFtb3VudCgnMS4wMDAnKSkudG9CZSgxMDAwbik7DQogICAgZXhwZWN0KHBhcnNlV2hvbGVBbW91bnQoJzAnKSkudG9CZU51bGwoKTsNCiAgICBleHBlY3QoZm9ybWF0Q3VycmVuY3koJzEyNTAwJywgJ1VTRCcpKS50b0NvbnRhaW4oJzEyLjUwMCcpOw0KICAgIGV4cGVjdChmb3JtYXRDb3AoJzEyNTAwJykpLnRvQ29udGFpbignMTIuNTAwJyk7DQogIH0pOw0KDQogIGl0KCdmb3JtYXRzIENPUCB3aXRob3V0IGZyYWN0aW9uYWwgZGlnaXRzJywgKCkgPT4gew0KICAgIGV4cGVjdChmb3JtYXRDb3AoJzI1MDAwMCcpKS50b0NvbnRhaW4oJzI1MC4wMDAnKTsNCiAgICBleHBlY3QoZm9ybWF0Q29wKCcwJykpLnRvQ29udGFpbignMCcpOw0KICB9KTsNCg0KICBpdCgncHJlc2VydmVzIFBvc3RnUkVTVCBkZWNpbWFsIHN0cmluZ3MgZXhhY3RseSBiZXlvbmQgSmF2YVNjcmlwdCBzYWZlIGludGVnZXIgcHJlY2lzaW9uJywgKCkgPT4gew0KICAgIGNvbnN0IGFtb3VudCA9ICc5MDA3MTk5MjU0NzQwOTkzJzsNCiAgICBleHBlY3QocGFyc2VXaG9sZUFtb3VudChhbW91bnQpKS50b0JlKDkwMDcxOTkyNTQ3NDA5OTNuKTsNCiAgICBleHBlY3QoZm9ybWF0Q29wKGFtb3VudCkpLnRvQ29udGFpbignOS4wMDcuMTk5LjI1NC43NDAuOTkzJyk7DQogICAgZXhwZWN0KHN1bU1vbmV5KFsnOTAwNzE5OTI1NDc0MDk5MScsICcyJ10pKS50b0JlKDkwMDcxOTkyNTQ3NDA5OTNuKTsNCiAgICBleHBlY3Qoc3VtTW9uZXkoWyc5MjIzMzcyMDM2ODU0Nzc1ODA3JywgJzEnXSkpLnRvQmUoOTIyMzM3MjAzNjg1NDc3NTgwOG4pOw0KICAgIGV4cGVjdCh0b1NhZmVKc29uSW50ZWdlcig5MDA3MTk5MjU0NzQwOTkxbikpLnRvQmUoOTAwNzE5OTI1NDc0MDk5MSk7DQogICAgZXhwZWN0KHRvU2FmZUpzb25JbnRlZ2VyKDkwMDcxOTkyNTQ3NDA5OTNuKSkudG9CZU51bGwoKTsNCiAgfSk7DQoNCiAgaXQoJ2Zvcm1hdHMgbmVnYXRpdmUgYWNjb3VudCBiYWxhbmNlcyBleGFjdGx5IGFuZCBrZWVwcyBjdXJyZW5jaWVzIHNlcGFyYXRlJywgKCkgPT4gew0KICAgIGV4cGVjdChmb3JtYXRDdXJyZW5jeSgnLTkwMDcxOTkyNTQ3NDA5OTMnLCAnQ09QJykpLnRvQ29udGFpbignLScpOw0KICAgIGV4cGVjdChmb3JtYXRDdXJyZW5jeSgnLTkwMDcxOTkyNTQ3NDA5OTMnLCAnQ09QJykpLnRvQ29udGFpbignOS4wMDcuMTk5LjI1NC43NDAuOTkzJyk7DQogICAgZXhwZWN0KHN1bU1vbmV5KFsnMTAwJywgJy00MCddKSkudG9CZSg2MG4pOw0KICAgIGV4cGVjdChmb3JtYXRDdXJyZW5jeSgnMTI1MDAnLCAnVVNEJykpLm5vdC50b0JlKGZvcm1hdEN1cnJlbmN5KCcxMjUwMCcsICdDT1AnKSk7DQogICAgZXhwZWN0KGZvcm1hdE1vbmV5VG90YWxzKFt7IGN1cnJlbmN5OiAnQ09QJywgYW1vdW50X21pbm9yOiAnMTI1MDAnIH0sIHsgY3VycmVuY3k6ICdVU0QnLCBhbW91bnRfbWlub3I6ICcyNTAwJyB9XSkpLnRvQ29udGFpbignQ09QJyk7DQogICAgZXhwZWN0KGZvcm1hdE1vbmV5VG90YWxzKFt7IGN1cnJlbmN5OiAnQ09QJywgYW1vdW50X21pbm9yOiAnMTI1MDAnIH0sIHsgY3VycmVuY3k6ICdVU0QnLCBhbW91bnRfbWlub3I6ICcyNTAwJyB9XSkpLnRvQ29udGFpbignVVNEJyk7DQogIH0pOw0KDQogIGl0KCdtYXBzIGJhY2tlbmQgb2JsaWdhdGlvbiBzdGF0ZXMgdG8gU3BhbmlzaCBsYWJlbHMnLCAoKSA9PiB7DQogICAgZXhwZWN0KHBheW1lbnRTdGF0dXMoJ3BlbmRpbmcnKSkudG9CZSgnUGVuZGllbnRlJyk7DQogICAgZXhwZWN0KHBheW1lbnRTdGF0dXMoJ3BhcnRpYWwnKSkudG9CZSgnUGFnbyBwYXJjaWFsJyk7DQogICAgZXhwZWN0KHBheW1lbnRTdGF0dXMoJ3BhaWQnKSkudG9CZSgnUGFnYWRhJyk7DQogICAgZXhwZWN0KHBheW1lbnRTdGF0dXMoJ3VucmVjb2duaXplZCcpKS50b0JlKCdFc3RhZG8gZGVzY29ub2NpZG8nKTsNCiAgfSk7DQoNCiAgaXQoJ2FsbG93cyBpbnRlcm5hbCB0cmFuc2ZlcnMgb25seSBiZXR3ZWVuIGRpc3RpbmN0IHdyaXRhYmxlIGFjdGl2ZSBhY2NvdW50cyBpbiB0aGUgc2FtZSBjdXJyZW5jeScsICgpID0+IHsNCiAgICBjb25zdCBzb3VyY2U6IEFjY291bnQgPSB7IGlkOiAnYScsIGxhYmVsOiAnQ2FqYScsIGtpbmQ6ICdjYXNoJywgY3VycmVuY3k6ICdDT1AnLCBhY3RpdmU6IHRydWUsIGNhbl9yZWNvcmQ6IHRydWUgfTsNCiAgICBleHBlY3QoY2FuVHJhbnNmZXJCZXR3ZWVuKHNvdXJjZSwgeyAuLi5zb3VyY2UsIGlkOiAnYicsIGxhYmVsOiAnQmFuY28nLCBraW5kOiAnYmFuaycgfSkpLnRvQmUodHJ1ZSk7DQogICAgZXhwZWN0KGNhblRyYW5zZmVyQmV0d2Vlbihzb3VyY2UsIHsgLi4uc291cmNlLCBpZDogJ2EnIH0pKS50b0JlKGZhbHNlKTsNCiAgICBleHBlY3QoY2FuVHJhbnNmZXJCZXR3ZWVuKHNvdXJjZSwgeyAuLi5zb3VyY2UsIGlkOiAnYicsIGN1cnJlbmN5OiAnVVNEJyB9KSkudG9CZShmYWxzZSk7DQogICAgZXhwZWN0KGNhblRyYW5zZmVyQmV0d2Vlbihzb3VyY2UsIHsgLi4uc291cmNlLCBpZDogJ2InLCBraW5kOiAnY2FyZF9jbGVhcmluZycgfSkpLnRvQmUoZmFsc2UpOw0KICAgIGV4cGVjdChjYW5UcmFuc2ZlckJldHdlZW4oc291cmNlLCB7IC4uLnNvdXJjZSwgaWQ6ICdiJywgY2FuX3JlY29yZDogZmFsc2UgfSkpLnRvQmUoZmFsc2UpOw0KICB9KTsNCg0KICBpdCgnbGltaXRzIGFuIHVuYXBwbGllZCBwYXltZW50IHJldmVyc2FsIHRvIGF2YWlsYWJsZSB1bmFwcGxpZWQgZnVuZHMnLCAoKSA9PiB7DQogICAgZXhwZWN0KGNhblJldmVyc2VVbmFwcGxpZWRBbW91bnQoNTAwbiwgJzEwMDAnKSkudG9CZSh0cnVlKTsNCiAgICBleHBlY3QoY2FuUmV2ZXJzZVVuYXBwbGllZEFtb3VudCgxMDAwbiwgJzEwMDAnKSkudG9CZSh0cnVlKTsNCiAgICBleHBlY3QoY2FuUmV2ZXJzZVVuYXBwbGllZEFtb3VudCgxMDAxbiwgJzEwMDAnKSkudG9CZShmYWxzZSk7DQogICAgZXhwZWN0KGNhblJldmVyc2VVbmFwcGxpZWRBbW91bnQoMG4sICcxMDAwJykpLnRvQmUoZmFsc2UpOw0KICAgIGV4cGVjdChjYW5SZXZlcnNlVW5hcHBsaWVkQW1vdW50KG51bGwsICcxMDAwJykpLnRvQmUoZmFsc2UpOw0KICAgIGV4cGVjdChjYW5SZXZlcnNlVW5hcHBsaWVkQW1vdW50KDFuLCBudWxsKSkudG9CZShmYWxzZSk7DQogIH0pOw0KDQogIGl0KCdsYWJlbHMgb3BlcmF0aW9uIGtpbmRzIHdpdGhvdXQgdHJhbnNsYXRpbmcgdW5rbm93biB2YWx1ZXMgYXMgdmFsaWQgYnVzaW5lc3Mgc3RhdGVzJywgKCkgPT4gew0KICAgIGV4cGVjdChvcGVyYXRpb25LaW5kTGFiZWwoJ29yZGVyJykpLnRvQmUoJ1BlZGlkbycpOw0KICAgIGV4cGVjdChvcGVyYXRpb25LaW5kTGFiZWwoJ3B1cmNoYXNlJykpLnRvQmUoJ0NvbXByYScpOw0KICAgIGV4cGVjdChvcGVyYXRpb25LaW5kTGFiZWwoJ2Z1dHVyZV9raW5kJykpLnRvQmUoJ09wZXJhY2nDs24nKTsNCiAgfSk7DQoNCiAgaXQoJ2xhYmVscyB0aGlyZC1wYXJ0eSBraW5kcyBpbiBTcGFuaXNoIHdpdGggYSBzYWZlIGZhbGxiYWNrJywgKCkgPT4gew0KICAgIGV4cGVjdChjb3VudGVycGFydHlLaW5kTGFiZWwoJ3N1cHBsaWVyJykpLnRvQmUoJ1Byb3ZlZWRvcicpOw0KICAgIGV4cGVjdChjb3VudGVycGFydHlLaW5kTGFiZWwoJ2VtcGxveWVlJykpLnRvQmUoJ0VtcGxlYWRvJyk7DQogICAgZXhwZWN0KGNvdW50ZXJwYXJ0eUtpbmRMYWJlbCgnZnV0dXJlX2tpbmQnKSkudG9CZSgnT3RybycpOw0KICB9KTsNCg0KICBpdCgnbGFiZWxzIGNhdGVnb3J5IGRpcmVjdGlvbiBzY29wZXMnLCAoKSA9PiB7DQogICAgZXhwZWN0KGNhdGVnb3J5RGlyZWN0aW9uTGFiZWwoJ2luY29tZScpKS50b0JlKCdJbmdyZXNvcycpOw0KICAgIGV4cGVjdChjYXRlZ29yeURpcmVjdGlvbkxhYmVsKCdleHBlbnNlJykpLnRvQmUoJ0VncmVzb3MnKTsNCiAgICBleHBlY3QoY2F0ZWdvcnlEaXJlY3Rpb25MYWJlbCgnYm90aCcpKS50b0JlKCdBbWJvcycpOw0KICAgIGV4cGVjdChjYXRlZ29yeURpcmVjdGlvbkxhYmVsKCd1bmtub3duJykpLnRvQmUoJ1NpbiBjbGFzaWZpY2FyJyk7DQogIH0pOw0KDQogIGl0KCdmaWx0ZXJzIGluYWN0aXZlIGNhdGVnb3JpZXMgYW5kIGVuZm9yY2VzIHRoZSBzZWxlY3RlZCBtb25leSBkaXJlY3Rpb24nLCAoKSA9PiB7DQogICAgY29uc3QgY2F0ZWdvcmllczogQ2F0ZWdvcnlbXSA9IFsNCiAgICAgIHsgY2F0ZWdvcnlfaWQ6ICdpbmNvbWUnLCBuYW1lOiAnVmVudGFzJywgZGlyZWN0aW9uOiAnaW5jb21lJywgYWN0aXZlOiB0cnVlLCBjcmVhdGVkX2F0OiBudWxsIH0sDQogICAgICB7IGNhdGVnb3J5X2lkOiAnZXhwZW5zZScsIG5hbWU6ICdQcm92ZWVkb3JlcycsIGRpcmVjdGlvbjogJ2V4cGVuc2UnLCBhY3RpdmU6IHRydWUsIGNyZWF0ZWRfYXQ6IG51bGwgfSwNCiAgICAgIHsgY2F0ZWdvcnlfaWQ6ICdib3RoJywgbmFtZTogJ090cm9zJywgZGlyZWN0aW9uOiAnYm90aCcsIGFjdGl2ZTogdHJ1ZSwgY3JlYXRlZF9hdDogbnVsbCB9LA0KICAgICAgeyBjYXRlZ29yeV9pZDogJ2luYWN0aXZlJywgbmFtZTogJ0FyY2hpdmFkYScsIGRpcmVjdGlvbjogJ2JvdGgnLCBhY3RpdmU6IGZhbHNlLCBjcmVhdGVkX2F0OiBudWxsIH0sDQogICAgXTsNCiAgICBleHBlY3QoY2F0ZWdvcmllc0ZvckZsb3coY2F0ZWdvcmllcywgJ2luY29tZScpLm1hcCgoaXRlbSkgPT4gaXRlbS5jYXRlZ29yeV9pZCkpLnRvRXF1YWwoWydpbmNvbWUnLCAnYm90aCddKTsNCiAgICBleHBlY3QoY2F0ZWdvcmllc0ZvckZsb3coY2F0ZWdvcmllcywgJ2V4cGVuc2UnKS5tYXAoKGl0ZW0pID0+IGl0ZW0uY2F0ZWdvcnlfaWQpKS50b0VxdWFsKFsnZXhwZW5zZScsICdib3RoJ10pOw0KICB9KTsNCg0KICBpdCgnYm91bmRzIGJ1ZGdldCB1c2FnZSBhbmQgc2FmZWx5IGhhbmRsZXMgaW52YWxpZCBsaW1pdHMnLCAoKSA9PiB7DQogICAgY29uc3QgYnVkZ2V0OiBCdWRnZXQgPSB7IGJ1ZGdldF9pZDogJ2IxJywgY2F0ZWdvcnlfaWQ6ICdjMScsIGNhdGVnb3J5X25hbWU6ICdNZXJjYW5jw61hJywgbW9udGhfc3RhcnQ6ICcyMDI2LTEyLTAxJywgY3VycmVuY3k6ICdDT1AnLCBsaW1pdF9taW5vcjogJzEwMDAwMCcsIGFjdHVhbF9taW5vcjogJzI1MDAwJywgcmVtYWluaW5nX21pbm9yOiAnNzUwMDAnLCBjcmVhdGVkX2F0OiAnJywgdXBkYXRlZF9hdDogJycgfTsNCiAgICBleHBlY3QoYnVkZ2V0VXNhZ2VQZXJjZW50KGJ1ZGdldCkpLnRvQmUoMjUpOw0KICAgIGV4cGVjdChidWRnZXRVc2FnZVBlcmNlbnQoeyAuLi5idWRnZXQsIGFjdHVhbF9taW5vcjogJzE1MDAwMCcgfSkpLnRvQmUoMTAwKTsNCiAgICBleHBlY3QoYnVkZ2V0VXNhZ2VQZXJjZW50KHsgLi4uYnVkZ2V0LCBsaW1pdF9taW5vcjogJzAnIH0pKS50b0JlKDApOw0KICAgIGV4cGVjdChidWRnZXRVc2FnZVBlcmNlbnQoeyAuLi5idWRnZXQsIGxpbWl0X21pbm9yOiAnOTAwNzE5OTI1NDc0MDk5MycsIGFjdHVhbF9taW5vcjogJzQ1MDM1OTk2MjczNzA0OTYnIH0pKS50b0JlKDUwKTsNCiAgfSk7DQp9KTsNCg==
+import { describe, expect, it } from 'vitest';
+import { describeError } from './backend';
+import { advanceTargetDirection, budgetUsagePercent, canReverseUnappliedAmount, canTransferBetween, categoriesForFlow, categoryDirectionLabel, counterpartyKindLabel, eligibleAdvancePayments, formatCop, formatCurrency, formatMoneyTotals, installmentScheduleError, installmentScheduleTotal, operationKindLabel, parseInstallmentAmount, parseNonNegativeWholeAmount, parseSignedWholeAmount, parseWholeAmount, paymentStatus, sumMoney, toSafeJsonInteger, type Account, type Budget, type Category, type InstallmentDraft, type Payment } from './finance';
+
+describe('financial input helpers', () => {
+  it('explains advance API rejections with distinct actionable messages', () => {
+    const allocated = describeError({ message: 'PAYMENT_ADVANCE_HAS_NET_ALLOCATIONS' });
+    const noBalance = describeError({ message: 'PAYMENT_ADVANCE_NO_UNAPPLIED_BALANCE' });
+    const counterparty = describeError({ message: 'PAYMENT_ADVANCE_COUNTERPARTY_MISMATCH' });
+    const direction = describeError({ message: 'PAYMENT_ADVANCE_DIRECTION_MISMATCH' });
+    expect(allocated).toContain('asignaciones activas');
+    expect(noBalance).toContain('saldo positivo sin aplicar');
+    expect(counterparty).toContain('mismo tercero');
+    expect(direction).toContain('dirección derivada');
+    expect(new Set([allocated, noBalance, counterparty, direction]).size).toBe(4);
+  });
+
+  it('offers only positive unapplied movements for advance classification and derives target direction', () => {
+    const payments: Payment[] = [
+      { id: 'received', account_id: 'a', direction: 'in', method: 'transfer', amount_minor: '5000', currency: 'COP', occurred_at: '', unapplied_minor: '5000', category_id: null },
+      { id: 'delivered', account_id: 'a', direction: 'out', method: 'cash', amount_minor: '7000', currency: 'COP', occurred_at: '', unapplied_minor: '2000', category_id: null },
+      { id: 'allocated', account_id: 'a', direction: 'in', method: 'cash', amount_minor: '1000', currency: 'COP', occurred_at: '', unapplied_minor: '0', category_id: null },
+      { id: 'unknown', account_id: 'a', direction: 'in', method: 'cash', amount_minor: '1000', currency: 'COP', occurred_at: '', unapplied_minor: null, category_id: null },
+    ];
+    expect(eligibleAdvancePayments(payments).map((payment) => payment.id)).toEqual(['received', 'delivered']);
+    expect(advanceTargetDirection('in')).toBe('receivable');
+    expect(advanceTargetDirection('out')).toBe('payable');
+  });
+
+  it('requires valid non-past installment dates and positive safe amounts totaling the obligation face value', () => {
+    const installments: InstallmentDraft[] = [
+      { due_date: '2026-12-09', amount: '60.000' },
+      { due_date: '2027-01-09', amount: '40.000' },
+    ];
+    expect(parseInstallmentAmount('60.000')).toBe(60000n);
+    expect(installmentScheduleTotal(installments)).toBe(100000n);
+    expect(installmentScheduleError('100000', installments, '2026-12-08')).toBeNull();
+    expect(installmentScheduleError('100001', installments, '2026-12-08')).toBe('TOTAL_MISMATCH');
+    expect(installmentScheduleError('100000', [{ ...installments[0], due_date: '2026-12-07' }, installments[1]], '2026-12-08')).toBe('INVALID_DATE');
+    expect(installmentScheduleError('100000', [{ ...installments[0], due_date: '2026-02-30' }, installments[1]], '2026-12-08')).toBe('INVALID_DATE');
+    expect(installmentScheduleError('100000', [{ ...installments[0], amount: '0' }, installments[1]], '2026-12-08')).toBe('INVALID_AMOUNT');
+    expect(installmentScheduleError('100000', [{ ...installments[0], amount: '9007199254740992' }, installments[1]], '2026-12-08')).toBe('INVALID_AMOUNT');
+    expect(installmentScheduleTotal([{ due_date: '2026-12-09', amount: '9007199254740991' }, { due_date: '2027-01-09', amount: '1' }])).toBe(9007199254740992n);
+    expect(installmentScheduleError('100000', [], '2026-12-08')).toBe('NO_INSTALLMENTS');
+  });
+
+  it('accepts positive whole COP amounts and rejects unsafe or malformed values', () => {
+    expect(parseWholeAmount('250000')).toBe(250000n);
+    expect(parseWholeAmount('250.000')).toBe(250000n);
+    expect(parseWholeAmount('2.5.0')).toBeNull();
+    expect(parseWholeAmount('0')).toBeNull();
+    expect(parseSignedWholeAmount('-2.500')).toBe(-2500n);
+    expect(parseSignedWholeAmount('0')).toBeNull();
+    expect(parseWholeAmount('-5')).toBeNull();
+    expect(parseWholeAmount('12,50')).toBeNull();
+    expect(parseWholeAmount('9007199254740992')).toBe(9007199254740992n);
+  });
+
+  it('accepts zero only for explicit nonnegative financial fields and formats currencies by ISO code', () => {
+    expect(parseNonNegativeWholeAmount('0')).toBe(0n);
+    expect(parseNonNegativeWholeAmount('1.000')).toBe(1000n);
+    expect(parseWholeAmount('0')).toBeNull();
+    expect(formatCurrency('12500', 'USD')).toContain('12.500');
+    expect(formatCop('12500')).toContain('12.500');
+  });
+
+  it('formats COP without fractional digits', () => {
+    expect(formatCop('250000')).toContain('250.000');
+    expect(formatCop('0')).toContain('0');
+  });
+
+  it('preserves PostgREST decimal strings exactly beyond JavaScript safe integer precision', () => {
+    const amount = '9007199254740993';
+    expect(parseWholeAmount(amount)).toBe(9007199254740993n);
+    expect(formatCop(amount)).toContain('9.007.199.254.740.993');
+    expect(sumMoney(['9007199254740991', '2'])).toBe(9007199254740993n);
+    expect(sumMoney(['9223372036854775807', '1'])).toBe(9223372036854775808n);
+    expect(toSafeJsonInteger(9007199254740991n)).toBe(9007199254740991);
+    expect(toSafeJsonInteger(9007199254740993n)).toBeNull();
+  });
+
+  it('formats negative account balances exactly and keeps currencies separate', () => {
+    expect(formatCurrency('-9007199254740993', 'COP')).toContain('-');
+    expect(formatCurrency('-9007199254740993', 'COP')).toContain('9.007.199.254.740.993');
+    expect(sumMoney(['100', '-40'])).toBe(60n);
+    expect(formatCurrency('12500', 'USD')).not.toBe(formatCurrency('12500', 'COP'));
+    expect(formatMoneyTotals([{ currency: 'COP', amount_minor: '12500' }, { currency: 'USD', amount_minor: '2500' }])).toContain('COP');
+    expect(formatMoneyTotals([{ currency: 'COP', amount_minor: '12500' }, { currency: 'USD', amount_minor: '2500' }])).toContain('USD');
+  });
+
+  it('maps backend obligation states to Spanish labels', () => {
+    expect(paymentStatus('pending')).toBe('Pendiente');
+    expect(paymentStatus('partial')).toBe('Pago parcial');
+    expect(paymentStatus('paid')).toBe('Pagada');
+    expect(paymentStatus('unrecognized')).toBe('Estado desconocido');
+  });
+
+  it('allows internal transfers only between distinct writable active accounts in the same currency', () => {
+    const source: Account = { id: 'a', label: 'Caja', kind: 'cash', currency: 'COP', active: true, can_record: true };
+    expect(canTransferBetween(source, { ...source, id: 'b', label: 'Banco', kind: 'bank' })).toBe(true);
+    expect(canTransferBetween(source, { ...source, id: 'a' })).toBe(false);
+    expect(canTransferBetween(source, { ...source, id: 'b', currency: 'USD' })).toBe(false);
+    expect(canTransferBetween(source, { ...source, id: 'b', kind: 'card_clearing' })).toBe(false);
+    expect(canTransferBetween(source, { ...source, id: 'b', can_record: false })).toBe(false);
+  });
+
+  it('limits an unapplied payment reversal to available unapplied funds', () => {
+    expect(canReverseUnappliedAmount(500n, '1000')).toBe(true);
+    expect(canReverseUnappliedAmount(1000n, '1000')).toBe(true);
+    expect(canReverseUnappliedAmount(1001n, '1000')).toBe(false);
+    expect(canReverseUnappliedAmount(0n, '1000')).toBe(false);
+    expect(canReverseUnappliedAmount(null, '1000')).toBe(false);
+    expect(canReverseUnappliedAmount(1n, null)).toBe(false);
+  });
+
+  it('labels operation kinds without translating unknown values as valid business states', () => {
+    expect(operationKindLabel('order')).toBe('Pedido');
+    expect(operationKindLabel('purchase')).toBe('Compra');
+    expect(operationKindLabel('future_kind')).toBe('Operación');
+  });
+
+  it('labels third-party kinds in Spanish with a safe fallback', () => {
+    expect(counterpartyKindLabel('supplier')).toBe('Proveedor');
+    expect(counterpartyKindLabel('employee')).toBe('Empleado');
+    expect(counterpartyKindLabel('future_kind')).toBe('Otro');
+  });
+
+  it('labels category direction scopes', () => {
+    expect(categoryDirectionLabel('income')).toBe('Ingresos');
+    expect(categoryDirectionLabel('expense')).toBe('Egresos');
+    expect(categoryDirectionLabel('both')).toBe('Ambos');
+    expect(categoryDirectionLabel('unknown')).toBe('Sin clasificar');
+  });
+
+  it('filters inactive categories and enforces the selected money direction', () => {
+    const categories: Category[] = [
+      { category_id: 'income', name: 'Ventas', direction: 'income', active: true, created_at: null },
+      { category_id: 'expense', name: 'Proveedores', direction: 'expense', active: true, created_at: null },
+      { category_id: 'both', name: 'Otros', direction: 'both', active: true, created_at: null },
+      { category_id: 'inactive', name: 'Archivada', direction: 'both', active: false, created_at: null },
+    ];
+    expect(categoriesForFlow(categories, 'income').map((item) => item.category_id)).toEqual(['income', 'both']);
+    expect(categoriesForFlow(categories, 'expense').map((item) => item.category_id)).toEqual(['expense', 'both']);
+  });
+
+  it('bounds budget usage and safely handles invalid limits', () => {
+    const budget: Budget = { budget_id: 'b1', category_id: 'c1', category_name: 'Mercancía', month_start: '2026-12-01', currency: 'COP', limit_minor: '100000', actual_minor: '25000', remaining_minor: '75000', created_at: '', updated_at: '' };
+    expect(budgetUsagePercent(budget)).toBe(25);
+    expect(budgetUsagePercent({ ...budget, actual_minor: '150000' })).toBe(100);
+    expect(budgetUsagePercent({ ...budget, limit_minor: '0' })).toBe(0);
+    expect(budgetUsagePercent({ ...budget, limit_minor: '9007199254740993', actual_minor: '4503599627370496' })).toBe(50);
+  });
+});

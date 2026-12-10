@@ -1,1 +1,57 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhCgppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKCi8qKiBQYXJzZWQgZmFjdHMgc2FmZSB0byBzZW5kIHRvIEVOVkFYIFBheTsgbm90aWZpY2F0aW9uIHRleHQgaXMgZGVsaWJlcmF0ZWx5IGFic2VudC4gKi8KZGF0YSBjbGFzcyBOb3RpZmljYXRpb25PYnNlcnZhdGlvbigKICAgIHZhbCBwcm92aWRlcjogU3RyaW5nLAogICAgdmFsIHNvdXJjZVBhY2thZ2U6IFN0cmluZywKICAgIHZhbCBkaXJlY3Rpb246IFN0cmluZywKICAgIHZhbCBhbW91bnRNaW5vcjogTG9uZz8sCiAgICB2YWwgY3VycmVuY3k6IFN0cmluZz8sCiAgICB2YWwgcmVmZXJlbmNlOiBTdHJpbmc/LAogICAgdmFsIG9ic2VydmVkQXRFcG9jaE1zOiBMb25nLAogICAgdmFsIGZpbmdlcnByaW50OiBTdHJpbmcsCiAgICB2YWwgaWRlbXBvdGVuY3lLZXk6IFN0cmluZywKKQoKZnVuIGJ1aWxkTm90aWZpY2F0aW9uT2JzZXJ2YXRpb24oCiAgICBzb3VyY2VQYWNrYWdlOiBTdHJpbmcsCiAgICB0aXRsZTogU3RyaW5nLAogICAgYm9keTogU3RyaW5nLAogICAgb2JzZXJ2ZWRBdEVwb2NoTXM6IExvbmcsCiAgICBwYXltZW50Tm90aWNlOiBQYXltZW50Tm90aWNlPywKKTogTm90aWZpY2F0aW9uT2JzZXJ2YXRpb24gewogICAgdmFsIHByb3ZpZGVyID0gcGF5bWVudE5vdGljZT8ucHJvdmlkZXIgPzogc291cmNlUGFja2FnZQogICAgdmFsIGFtb3VudCA9IHBheW1lbnROb3RpY2U/LmFtb3VudE1pbm9yCiAgICB2YWwgY3VycmVuY3kgPSBhbW91bnQ/LmxldCB7ICJDT1AiIH0KICAgIHZhbCBjYW5vbmljYWwgPSBsaXN0T2YoCiAgICAgICAgcHJvdmlkZXIudHJpbSgpLAogICAgICAgIHNvdXJjZVBhY2thZ2UudHJpbSgpLAogICAgICAgICJpbiIsCiAgICAgICAgYW1vdW50Py50b1N0cmluZygpLm9yRW1wdHkoKSwKICAgICAgICBjdXJyZW5jeS5vckVtcHR5KCksCiAgICAgICAgIiIsCiAgICAgICAgb2JzZXJ2ZWRBdEVwb2NoTXMudG9TdHJpbmcoKSwKICAgICAgICB0aXRsZS50cmltKCksCiAgICAgICAgYm9keS50cmltKCksCiAgICApLmpvaW5Ub1N0cmluZygiXHUwMDFmIikKICAgIHZhbCBmaW5nZXJwcmludCA9IHNoYTI1NkhleChjYW5vbmljYWwpCiAgICByZXR1cm4gTm90aWZpY2F0aW9uT2JzZXJ2YXRpb24oCiAgICAgICAgcHJvdmlkZXIgPSBwcm92aWRlci50cmltKCksCiAgICAgICAgc291cmNlUGFja2FnZSA9IHNvdXJjZVBhY2thZ2UudHJpbSgpLAogICAgICAgIGRpcmVjdGlvbiA9ICJpbiIsCiAgICAgICAgYW1vdW50TWlub3IgPSBhbW91bnQsCiAgICAgICAgY3VycmVuY3kgPSBjdXJyZW5jeSwKICAgICAgICByZWZlcmVuY2UgPSBudWxsLAogICAgICAgIG9ic2VydmVkQXRFcG9jaE1zID0gb2JzZXJ2ZWRBdEVwb2NoTXMsCiAgICAgICAgZmluZ2VycHJpbnQgPSBmaW5nZXJwcmludCwKICAgICAgICBpZGVtcG90ZW5jeUtleSA9IHNoYTI1NkhleCgiZW52YXgtb2JzZXJ2YXRpb25cdTAwMWYkZmluZ2VycHJpbnQiKSwKICAgICkKfQoKcHJpdmF0ZSBmdW4gc2hhMjU2SGV4KHZhbHVlOiBTdHJpbmcpOiBTdHJpbmcgPSBNZXNzYWdlRGlnZXN0CiAgICAuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKQogICAgLmRpZ2VzdCh2YWx1ZS50b0J5dGVBcnJheShTdGFuZGFyZENoYXJzZXRzLlVURl84KSkKICAgIC5qb2luVG9TdHJpbmcoIiIpIHsgYnl0ZSAtPiAiJTAyeCIuZm9ybWF0KGJ5dGUpIH0K
+package co.asssie.qrlibre.data
+
+import java.nio.charset.StandardCharsets
+import java.security.MessageDigest
+
+/** Parsed facts safe to send to ENVAX Pay; notification text is deliberately absent. */
+data class NotificationObservation(
+    val provider: String,
+    val sourcePackage: String,
+    val direction: String,
+    val amountMinor: Long?,
+    val currency: String?,
+    val reference: String?,
+    val observedAtEpochMs: Long,
+    val fingerprint: String,
+    val idempotencyKey: String,
+)
+
+fun buildNotificationObservation(
+    sourcePackage: String,
+    title: String,
+    body: String,
+    observedAtEpochMs: Long,
+    paymentNotice: PaymentNotice?,
+): NotificationObservation {
+    val provider = paymentNotice?.provider ?: sourcePackage
+    val amount = paymentNotice?.amountMinor
+    val currency = amount?.let { "COP" }
+    val canonical = listOf(
+        provider.trim(),
+        sourcePackage.trim(),
+        "in",
+        amount?.toString().orEmpty(),
+        currency.orEmpty(),
+        "",
+        observedAtEpochMs.toString(),
+        title.trim(),
+        body.trim(),
+    ).joinToString("\u001f")
+    val fingerprint = sha256Hex(canonical)
+    return NotificationObservation(
+        provider = provider.trim(),
+        sourcePackage = sourcePackage.trim(),
+        direction = "in",
+        amountMinor = amount,
+        currency = currency,
+        reference = null,
+        observedAtEpochMs = observedAtEpochMs,
+        fingerprint = fingerprint,
+        idempotencyKey = sha256Hex("envax-observation\u001f$fingerprint"),
+    )
+}
+
+private fun sha256Hex(value: String): String = MessageDigest
+    .getInstance("SHA-256")
+    .digest(value.toByteArray(StandardCharsets.UTF_8))
+    .joinToString("") { byte -> "%02x".format(byte) }

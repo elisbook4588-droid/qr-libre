@@ -1,1 +1,8 @@
-ZXhwb3J0IGZ1bmN0aW9uIGRpc3BsYXlOYW1lKG1ldGFkYXRhOiB1bmtub3duLCBlbWFpbDogc3RyaW5nIHwgbnVsbCB8IHVuZGVmaW5lZCk6IHN0cmluZyB7DQogIGlmIChtZXRhZGF0YSAmJiB0eXBlb2YgbWV0YWRhdGEgPT09ICdvYmplY3QnICYmICdmdWxsX25hbWUnIGluIG1ldGFkYXRhKSB7DQogICAgY29uc3QgbmFtZSA9IFN0cmluZygobWV0YWRhdGEgYXMgeyBmdWxsX25hbWU6IHVua25vd24gfSkuZnVsbF9uYW1lID8/ICcnKS50cmltKCk7DQogICAgaWYgKG5hbWUpIHJldHVybiBuYW1lOw0KICB9DQogIGNvbnN0IHByZWZpeCA9IGVtYWlsPy5zcGxpdCgnQCcpWzBdPy50cmltKCk7DQogIHJldHVybiBwcmVmaXggfHwgJ2JpZW52ZW5pZG8nOw0KfQ0K
+export function displayName(metadata: unknown, email: string | null | undefined): string {
+  if (metadata && typeof metadata === 'object' && 'full_name' in metadata) {
+    const name = String((metadata as { full_name: unknown }).full_name ?? '').trim();
+    if (name) return name;
+  }
+  const prefix = email?.split('@')[0]?.trim();
+  return prefix || 'bienvenido';
+}

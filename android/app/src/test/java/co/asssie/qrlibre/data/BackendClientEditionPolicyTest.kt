@@ -1,1 +1,67 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhCgppbXBvcnQgb2todHRwMy5tb2Nrd2Vic2VydmVyLk1vY2tXZWJTZXJ2ZXIKaW1wb3J0IG9yZy5qdW5pdC5BZnRlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuQmVmb3JlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQmFja2VuZENsaWVudEVkaXRpb25Qb2xpY3lUZXN0IHsKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIHNlcnZlcjogTW9ja1dlYlNlcnZlcgoKICAgIEBCZWZvcmUKICAgIGZ1biBzZXRVcCgpIHsKICAgICAgICBzZXJ2ZXIgPSBNb2NrV2ViU2VydmVyKCkKICAgICAgICBzZXJ2ZXIuc3RhcnQoKQogICAgfQoKICAgIEBBZnRlcgogICAgZnVuIHRlYXJEb3duKCkgewogICAgICAgIHNlcnZlci5zaHV0ZG93bigpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBmdWxsRWRpdGlvblJlamVjdHNFdmVyeUluaGVyaXRlZFJlbW90ZU9wZXJhdGlvbldpdGhvdXRDb25uZWN0aW5nKCkgewogICAgICAgIHZhbCBjbGllbnQgPSBCYWNrZW5kQ2xpZW50KAogICAgICAgICAgICBiYXNlVXJsID0gc2VydmVyLnVybCgiLyIpLnRvU3RyaW5nKCkudHJpbUVuZCgnLycpLAogICAgICAgICAgICBhbGxvd1JlbW90ZU9wZXJhdGlvbnMgPSBmYWxzZSwKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscyhQYWlyUmVzdWx0LlVuYXZhaWxhYmxlLCBjbGllbnQucGFpcigiQUJDREUtRkdISksiLCAicGhvbmUiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoUmVxdWVzdENvZGVSZXN1bHQuVW5hdmFpbGFibGUsIGNsaWVudC5yZXF1ZXN0UGFpcmluZ0NvZGUoIm93bmVyQGV4YW1wbGUuY29tIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBQYWlyUmVzdWx0LlVuYXZhaWxhYmxlLAogICAgICAgICAgICBjbGllbnQudmVyaWZ5UGFpcmluZ0NvZGUoIm93bmVyQGV4YW1wbGUuY29tIiwgIjEyMzQ1NiIsICJwaG9uZSIpLAogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMoT2JzZXJ2YXRpb25zUmVzdWx0LlVuYXZhaWxhYmxlLCBjbGllbnQub2JzZXJ2YXRpb25zKCJ0b2tlbiIsIDApKQogICAgICAgIGFzc2VydE51bGwoY2xpZW50LmFwcFZlcnNpb24oKSkKICAgICAgICBhc3NlcnROdWxsKGNsaWVudC5pbmdlc3RBZGRyZXNzKCJ0b2tlbiIpKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgUmV2b2tlUmVzdWx0LlVuYXZhaWxhYmxlLAogICAgICAgICAgICBjbGllbnQucmV2b2tlKCJ0b2tlbiIsICIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDEiKSwKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscygiRnVsbCBlZGl0aW9uIG11c3Qgbm90IGNvbnRhY3QgYW55IGluaGVyaXRlZCBlbmRwb2ludCIsIDAsIHNlcnZlci5yZXF1ZXN0Q291bnQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBsaXRlRWRpdGlvbkNhblN0aWxsVXNlVGhlQ29uZmlndXJlZFJlbW90ZVNlcnZpY2UoKSB7CiAgICAgICAgc2VydmVyLmVucXVldWUoCiAgICAgICAgICAgIG9raHR0cDMubW9ja3dlYnNlcnZlci5Nb2NrUmVzcG9uc2UoKQogICAgICAgICAgICAgICAgLnNldFJlc3BvbnNlQ29kZSgyMDEpCiAgICAgICAgICAgICAgICAuc2V0Qm9keSgKICAgICAgICAgICAgICAgICAgICAiIiJ7ImRldmljZV9pZCI6IjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMSIsIm1lcmNoYW50X2lkIjoibWVyY2hhbnQtMSIsInRva2VuIjoidG9rZW4ifSIiIiwKICAgICAgICAgICAgICAgICksCiAgICAgICAgKQogICAgICAgIHZhbCBjbGllbnQgPSBCYWNrZW5kQ2xpZW50KAogICAgICAgICAgICBiYXNlVXJsID0gc2VydmVyLnVybCgiLyIpLnRvU3RyaW5nKCkudHJpbUVuZCgnLycpLAogICAgICAgICAgICBhbGxvd1JlbW90ZU9wZXJhdGlvbnMgPSB0cnVlLAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0VHJ1ZShjbGllbnQucGFpcigiQUJDREUtRkdISksiLCAicGhvbmUiKSBpcyBQYWlyUmVzdWx0LlN1Y2Nlc3MpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHNlcnZlci5yZXF1ZXN0Q291bnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIvdjEvcGFpciIsIHNlcnZlci50YWtlUmVxdWVzdCgpLnBhdGgpCiAgICB9Cn0K
+package co.asssie.qrlibre.data
+
+import okhttp3.mockwebserver.MockWebServer
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+
+class BackendClientEditionPolicyTest {
+    private lateinit var server: MockWebServer
+
+    @Before
+    fun setUp() {
+        server = MockWebServer()
+        server.start()
+    }
+
+    @After
+    fun tearDown() {
+        server.shutdown()
+    }
+
+    @Test
+    fun fullEditionRejectsEveryInheritedRemoteOperationWithoutConnecting() {
+        val client = BackendClient(
+            baseUrl = server.url("/").toString().trimEnd('/'),
+            allowRemoteOperations = false,
+        )
+
+        assertEquals(PairResult.Unavailable, client.pair("ABCDE-FGHJK", "phone"))
+        assertEquals(RequestCodeResult.Unavailable, client.requestPairingCode("owner@example.com"))
+        assertEquals(
+            PairResult.Unavailable,
+            client.verifyPairingCode("owner@example.com", "123456", "phone"),
+        )
+        assertEquals(ObservationsResult.Unavailable, client.observations("token", 0))
+        assertNull(client.appVersion())
+        assertNull(client.ingestAddress("token"))
+        assertEquals(
+            RevokeResult.Unavailable,
+            client.revoke("token", "00000000-0000-0000-0000-000000000001"),
+        )
+
+        assertEquals("Full edition must not contact any inherited endpoint", 0, server.requestCount)
+    }
+
+    @Test
+    fun liteEditionCanStillUseTheConfiguredRemoteService() {
+        server.enqueue(
+            okhttp3.mockwebserver.MockResponse()
+                .setResponseCode(201)
+                .setBody(
+                    """{"device_id":"00000000-0000-0000-0000-000000000001","merchant_id":"merchant-1","token":"token"}""",
+                ),
+        )
+        val client = BackendClient(
+            baseUrl = server.url("/").toString().trimEnd('/'),
+            allowRemoteOperations = true,
+        )
+
+        assertTrue(client.pair("ABCDE-FGHJK", "phone") is PairResult.Success)
+        assertEquals(1, server.requestCount)
+        assertEquals("/v1/pair", server.takeRequest().path)
+    }
+}

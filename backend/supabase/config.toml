@@ -1,1 +1,388 @@
-IyBGb3IgZGV0YWlsZWQgY29uZmlndXJhdGlvbiByZWZlcmVuY2UgZG9jdW1lbnRhdGlvbiwgdmlzaXQ6CiMgaHR0cHM6Ly9zdXBhYmFzZS5jb20vZG9jcy9ndWlkZXMvbG9jYWwtZGV2ZWxvcG1lbnQvY2xpL2NvbmZpZwojIEEgc3RyaW5nIHVzZWQgdG8gZGlzdGluZ3Vpc2ggZGlmZmVyZW50IFN1cGFiYXNlIHByb2plY3RzIG9uIHRoZSBzYW1lIGhvc3QuIERlZmF1bHRzIHRvIHRoZQojIHdvcmtpbmcgZGlyZWN0b3J5IG5hbWUgd2hlbiBydW5uaW5nIGBzdXBhYmFzZSBpbml0YC4KcHJvamVjdF9pZCA9ICJlbnZheC1wYXktbG9jYWwiCgpbYXBpXQplbmFibGVkID0gdHJ1ZQojIFBvcnQgdG8gdXNlIGZvciB0aGUgQVBJIFVSTC4KcG9ydCA9IDU1NDIxCiMgU2NoZW1hcyB0byBleHBvc2UgaW4geW91ciBBUEkuIFRhYmxlcywgdmlld3MgYW5kIHN0b3JlZCBwcm9jZWR1cmVzIGluIHRoaXMgc2NoZW1hIHdpbGwgZ2V0IEFQSQojIGVuZHBvaW50cy4gYHB1YmxpY2AgYW5kIGBncmFwaHFsX3B1YmxpY2Agc2NoZW1hcyBhcmUgaW5jbHVkZWQgYnkgZGVmYXVsdC4Kc2NoZW1hcyA9IFsicHVibGljIiwgImdyYXBocWxfcHVibGljIl0KIyBFeHRyYSBzY2hlbWFzIHRvIGFkZCB0byB0aGUgc2VhcmNoX3BhdGggb2YgZXZlcnkgcmVxdWVzdC4KZXh0cmFfc2VhcmNoX3BhdGggPSBbInB1YmxpYyIsICJleHRlbnNpb25zIl0KIyBUaGUgbWF4aW11bSBudW1iZXIgb2Ygcm93cyByZXR1cm5zIGZyb20gYSB2aWV3LCB0YWJsZSwgb3Igc3RvcmVkIHByb2NlZHVyZS4gTGltaXRzIHBheWxvYWQgc2l6ZQojIGZvciBhY2NpZGVudGFsIG9yIG1hbGljaW91cyByZXF1ZXN0cy4KbWF4X3Jvd3MgPSAxMDAwCgpbYXBpLnRsc10KIyBFbmFibGUgSFRUUFMgZW5kcG9pbnRzIGxvY2FsbHkgdXNpbmcgYSBzZWxmLXNpZ25lZCBjZXJ0aWZpY2F0ZS4KZW5hYmxlZCA9IGZhbHNlCiMgUGF0aHMgdG8gc2VsZi1zaWduZWQgY2VydGlmaWNhdGUgcGFpci4KIyBjZXJ0X3BhdGggPSAiLi4vY2VydHMvbXktY2VydC5wZW0iCiMga2V5X3BhdGggPSAiLi4vY2VydHMvbXkta2V5LnBlbSIKCltkYl0KIyBQb3J0IHRvIHVzZSBmb3IgdGhlIGxvY2FsIGRhdGFiYXNlIFVSTC4KcG9ydCA9IDU1NDIyCiMgUG9ydCB1c2VkIGJ5IGRiIGRpZmYgY29tbWFuZCB0byBpbml0aWFsaXplIHRoZSBzaGFkb3cgZGF0YWJhc2UuCnNoYWRvd19wb3J0ID0gNTU0MjAKIyBNYXhpbXVtIGFtb3VudCBvZiB0aW1lIHRvIHdhaXQgZm9yIGhlYWx0aCBjaGVjayB3aGVuIHN0YXJ0aW5nIHRoZSBsb2NhbCBkYXRhYmFzZS4KaGVhbHRoX3RpbWVvdXQgPSAiMm0iCiMgVGhlIGRhdGFiYXNlIG1ham9yIHZlcnNpb24gdG8gdXNlLiBUaGlzIGhhcyB0byBiZSB0aGUgc2FtZSBhcyB5b3VyIHJlbW90ZSBkYXRhYmFzZSdzLiBSdW4gYFNIT1cKIyBzZXJ2ZXJfdmVyc2lvbjtgIG9uIHRoZSByZW1vdGUgZGF0YWJhc2UgdG8gY2hlY2suCm1ham9yX3ZlcnNpb24gPSAxNwoKW2RiLnBvb2xlcl0KZW5hYmxlZCA9IGZhbHNlCiMgUG9ydCB0byB1c2UgZm9yIHRoZSBsb2NhbCBjb25uZWN0aW9uIHBvb2xlci4KcG9ydCA9IDU1NDI5CiMgU3BlY2lmaWVzIHdoZW4gYSBzZXJ2ZXIgY29ubmVjdGlvbiBjYW4gYmUgcmV1c2VkIGJ5IG90aGVyIGNsaWVudHMuCiMgQ29uZmlndXJlIG9uZSBvZiB0aGUgc3VwcG9ydGVkIHBvb2xlciBtb2RlczogYHRyYW5zYWN0aW9uYCwgYHNlc3Npb25gLgpwb29sX21vZGUgPSAidHJhbnNhY3Rpb24iCiMgSG93IG1hbnkgc2VydmVyIGNvbm5lY3Rpb25zIHRvIGFsbG93IHBlciB1c2VyL2RhdGFiYXNlIHBhaXIuCmRlZmF1bHRfcG9vbF9zaXplID0gMjAKIyBNYXhpbXVtIG51bWJlciBvZiBjbGllbnQgY29ubmVjdGlvbnMgYWxsb3dlZC4KbWF4X2NsaWVudF9jb25uID0gMTAwCgojIFtkYi52YXVsdF0KIyBzZWNyZXRfa2V5ID0gImVudihTRUNSRVRfVkFMVUUpIgoKW2RiLm1pZ3JhdGlvbnNdCiMgSWYgZGlzYWJsZWQsIG1pZ3JhdGlvbnMgd2lsbCBiZSBza2lwcGVkIGR1cmluZyBhIGRiIHB1c2ggb3IgcmVzZXQuCmVuYWJsZWQgPSB0cnVlCiMgU3BlY2lmaWVzIGFuIG9yZGVyZWQgbGlzdCBvZiBzY2hlbWEgZmlsZXMgdGhhdCBkZXNjcmliZSB5b3VyIGRhdGFiYXNlLgojIFN1cHBvcnRzIGdsb2IgcGF0dGVybnMgcmVsYXRpdmUgdG8gc3VwYWJhc2UgZGlyZWN0b3J5OiAiLi9zY2hlbWFzLyouc3FsIgpzY2hlbWFfcGF0aHMgPSBbXQoKW2RiLnNlZWRdCiMgSWYgZW5hYmxlZCwgc2VlZHMgdGhlIGRhdGFiYXNlIGFmdGVyIG1pZ3JhdGlvbnMgZHVyaW5nIGEgZGIgcmVzZXQuCmVuYWJsZWQgPSBmYWxzZQojIFNwZWNpZmllcyBhbiBvcmRlcmVkIGxpc3Qgb2Ygc2VlZCBmaWxlcyB0byBsb2FkIGR1cmluZyBkYiByZXNldC4KIyBTdXBwb3J0cyBnbG9iIHBhdHRlcm5zIHJlbGF0aXZlIHRvIHN1cGFiYXNlIGRpcmVjdG9yeTogIi4vc2VlZHMvKi5zcWwiCnNxbF9wYXRocyA9IFsiLi9zZWVkLnNxbCJdCgpbZGIubmV0d29ya19yZXN0cmljdGlvbnNdCiMgRW5hYmxlIG1hbmFnZW1lbnQgb2YgbmV0d29yayByZXN0cmljdGlvbnMuCmVuYWJsZWQgPSBmYWxzZQojIExpc3Qgb2YgSVB2NCBDSURSIGJsb2NrcyBhbGxvd2VkIHRvIGNvbm5lY3QgdG8gdGhlIGRhdGFiYXNlLgojIERlZmF1bHRzIHRvIGFsbG93IGFsbCBJUHY0IGNvbm5lY3Rpb25zLiBTZXQgZW1wdHkgYXJyYXkgdG8gYmxvY2sgYWxsIElQcy4KYWxsb3dlZF9jaWRycyA9IFsiMC4wLjAuMC8wIl0KIyBMaXN0IG9mIElQdjYgQ0lEUiBibG9ja3MgYWxsb3dlZCB0byBjb25uZWN0IHRvIHRoZSBkYXRhYmFzZS4KIyBEZWZhdWx0cyB0byBhbGxvdyBhbGwgSVB2NiBjb25uZWN0aW9ucy4gU2V0IGVtcHR5IGFycmF5IHRvIGJsb2NrIGFsbCBJUHMuCmFsbG93ZWRfY2lkcnNfdjYgPSBbIjo6LzAiXQoKIyBVbmNvbW1lbnQgdG8gcmVqZWN0IG5vbi1zZWN1cmUgY29ubmVjdGlvbnMgdG8gdGhlIGRhdGFiYXNlLgojIFtkYi5zc2xfZW5mb3JjZW1lbnRdCiMgZW5hYmxlZCA9IHRydWUKCltyZWFsdGltZV0KZW5hYmxlZCA9IHRydWUKIyBCaW5kIHJlYWx0aW1lIHZpYSBlaXRoZXIgSVB2NCBvciBJUHY2LiAoZGVmYXVsdDogSVB2NCkKIyBpcF92ZXJzaW9uID0gIklQdjYiCiMgVGhlIG1heGltdW0gbGVuZ3RoIGluIGJ5dGVzIG9mIEhUVFAgcmVxdWVzdCBoZWFkZXJzLiAoZGVmYXVsdDogNDA5NikKIyBtYXhfaGVhZGVyX2xlbmd0aCA9IDQwOTYKCltzdHVkaW9dCmVuYWJsZWQgPSB0cnVlCiMgUG9ydCB0byB1c2UgZm9yIFN1cGFiYXNlIFN0dWRpby4KcG9ydCA9IDU1NDIzCiMgRXh0ZXJuYWwgVVJMIG9mIHRoZSBBUEkgc2VydmVyIHRoYXQgZnJvbnRlbmQgY29ubmVjdHMgdG8uCmFwaV91cmwgPSAiaHR0cDovLzEyNy4wLjAuMSIKIyBPcGVuQUkgQVBJIEtleSB0byB1c2UgZm9yIFN1cGFiYXNlIEFJIGluIHRoZSBTdXBhYmFzZSBTdHVkaW8uCm9wZW5haV9hcGlfa2V5ID0gImVudihPUEVOQUlfQVBJX0tFWSkiCgojIEVtYWlsIHRlc3Rpbmcgc2VydmVyLiBFbWFpbHMgc2VudCB3aXRoIHRoZSBsb2NhbCBkZXYgc2V0dXAgYXJlIG5vdCBhY3R1YWxseSBzZW50IC0gcmF0aGVyLCB0aGV5CiMgYXJlIG1vbml0b3JlZCwgYW5kIHlvdSBjYW4gdmlldyB0aGUgZW1haWxzIHRoYXQgd291bGQgaGF2ZSBiZWVuIHNlbnQgZnJvbSB0aGUgd2ViIGludGVyZmFjZS4KW2luYnVja2V0XQplbmFibGVkID0gdHJ1ZQojIFBvcnQgdG8gdXNlIGZvciB0aGUgZW1haWwgdGVzdGluZyBzZXJ2ZXIgd2ViIGludGVyZmFjZS4KcG9ydCA9IDU1NDI0CiMgVW5jb21tZW50IHRvIGV4cG9zZSBhZGRpdGlvbmFsIHBvcnRzIGZvciB0ZXN0aW5nIHVzZXIgYXBwbGljYXRpb25zIHRoYXQgc2VuZCBlbWFpbHMuCiMgc210cF9wb3J0ID0gNTQzMjUKIyBwb3AzX3BvcnQgPSA1NDMyNgojIGFkbWluX2VtYWlsID0gImFkbWluQGVtYWlsLmNvbSIKIyBzZW5kZXJfbmFtZSA9ICJBZG1pbiIKCltzdG9yYWdlXQplbmFibGVkID0gdHJ1ZQojIFRoZSBtYXhpbXVtIGZpbGUgc2l6ZSBhbGxvd2VkIChlLmcuICI1TUIiLCAiNTAwS0IiKS4KZmlsZV9zaXplX2xpbWl0ID0gIjUwTWlCIgoKIyBVbmNvbW1lbnQgdG8gY29uZmlndXJlIGxvY2FsIHN0b3JhZ2UgYnVja2V0cwojIFtzdG9yYWdlLmJ1Y2tldHMuaW1hZ2VzXQojIHB1YmxpYyA9IGZhbHNlCiMgZmlsZV9zaXplX2xpbWl0ID0gIjUwTWlCIgojIGFsbG93ZWRfbWltZV90eXBlcyA9IFsiaW1hZ2UvcG5nIiwgImltYWdlL2pwZWciXQojIG9iamVjdHNfcGF0aCA9ICIuL2ltYWdlcyIKCiMgQWxsb3cgY29ubmVjdGlvbnMgdmlhIFMzIGNvbXBhdGlibGUgY2xpZW50cwpbc3RvcmFnZS5zM19wcm90b2NvbF0KZW5hYmxlZCA9IHRydWUKCiMgSW1hZ2UgdHJhbnNmb3JtYXRpb24gQVBJIGlzIGF2YWlsYWJsZSB0byBTdXBhYmFzZSBQcm8gcGxhbi4KIyBbc3RvcmFnZS5pbWFnZV90cmFuc2Zvcm1hdGlvbl0KIyBlbmFibGVkID0gdHJ1ZQoKIyBTdG9yZSBhbmFseXRpY2FsIGRhdGEgaW4gUzMgZm9yIHJ1bm5pbmcgRVRMIGpvYnMgb3ZlciBJY2ViZXJnIENhdGFsb2cKIyBUaGlzIGZlYXR1cmUgaXMgb25seSBhdmFpbGFibGUgb24gdGhlIGhvc3RlZCBwbGF0Zm9ybS4KW3N0b3JhZ2UuYW5hbHl0aWNzXQplbmFibGVkID0gZmFsc2UKbWF4X25hbWVzcGFjZXMgPSA1Cm1heF90YWJsZXMgPSAxMAptYXhfY2F0YWxvZ3MgPSAyCgojIEFuYWx5dGljcyBCdWNrZXRzIGlzIGF2YWlsYWJsZSB0byBTdXBhYmFzZSBQcm8gcGxhbi4KIyBbc3RvcmFnZS5hbmFseXRpY3MuYnVja2V0cy5teS13YXJlaG91c2VdCgojIFN0b3JlIHZlY3RvciBlbWJlZGRpbmdzIGluIFMzIGZvciBsYXJnZSBhbmQgZHVyYWJsZSBkYXRhc2V0cwojIFRoaXMgZmVhdHVyZSBpcyBvbmx5IGF2YWlsYWJsZSBvbiB0aGUgaG9zdGVkIHBsYXRmb3JtLgpbc3RvcmFnZS52ZWN0b3JdCmVuYWJsZWQgPSBmYWxzZQptYXhfYnVja2V0cyA9IDEwCm1heF9pbmRleGVzID0gNQoKIyBWZWN0b3IgQnVja2V0cyBpcyBhdmFpbGFibGUgdG8gU3VwYWJhc2UgUHJvIHBsYW4uCiMgW3N0b3JhZ2UudmVjdG9yLmJ1Y2tldHMuZG9jdW1lbnRzLW9wZW5haV0KClthdXRoXQplbmFibGVkID0gdHJ1ZQojIFRoZSBiYXNlIFVSTCBvZiB5b3VyIHdlYnNpdGUuIFVzZWQgYXMgYW4gYWxsb3ctbGlzdCBmb3IgcmVkaXJlY3RzIGFuZCBmb3IgY29uc3RydWN0aW5nIFVSTHMgdXNlZAojIGluIGVtYWlscy4Kc2l0ZV91cmwgPSAiaHR0cDovLzEyNy4wLjAuMTozMDAwIgojIEEgbGlzdCBvZiAqZXhhY3QqIFVSTHMgdGhhdCBhdXRoIHByb3ZpZGVycyBhcmUgcGVybWl0dGVkIHRvIHJlZGlyZWN0IHRvIHBvc3QgYXV0aGVudGljYXRpb24uCmFkZGl0aW9uYWxfcmVkaXJlY3RfdXJscyA9IFsiaHR0cHM6Ly8xMjcuMC4wLjE6MzAwMCJdCiMgSG93IGxvbmcgdG9rZW5zIGFyZSB2YWxpZCBmb3IsIGluIHNlY29uZHMuIERlZmF1bHRzIHRvIDM2MDAgKDEgaG91ciksIG1heGltdW0gNjA0LDgwMCAoMSB3ZWVrKS4Kand0X2V4cGlyeSA9IDM2MDAKIyBKV1QgaXNzdWVyIFVSTC4gSWYgbm90IHNldCwgZGVmYXVsdHMgdG8gdGhlIGxvY2FsIEFQSSBVUkwgKGh0dHA6Ly8xMjcuMC4wLjE6PHBvcnQ+L2F1dGgvdjEpLgojIGp3dF9pc3N1ZXIgPSAiIgojIFBhdGggdG8gSldUIHNpZ25pbmcga2V5LiBETyBOT1QgY29tbWl0IHlvdXIgc2lnbmluZyBrZXlzIGZpbGUgdG8gZ2l0LgojIHNpZ25pbmdfa2V5c19wYXRoID0gIi4vc2lnbmluZ19rZXlzLmpzb24iCiMgSWYgZGlzYWJsZWQsIHRoZSByZWZyZXNoIHRva2VuIHdpbGwgbmV2ZXIgZXhwaXJlLgplbmFibGVfcmVmcmVzaF90b2tlbl9yb3RhdGlvbiA9IHRydWUKIyBBbGxvd3MgcmVmcmVzaCB0b2tlbnMgdG8gYmUgcmV1c2VkIGFmdGVyIGV4cGlyeSwgdXAgdG8gdGhlIHNwZWNpZmllZCBpbnRlcnZhbCBpbiBzZWNvbmRzLgojIFJlcXVpcmVzIGVuYWJsZV9yZWZyZXNoX3Rva2VuX3JvdGF0aW9uID0gdHJ1ZS4KcmVmcmVzaF90b2tlbl9yZXVzZV9pbnRlcnZhbCA9IDEwCiMgQWxsb3cvZGlzYWxsb3cgbmV3IHVzZXIgc2lnbnVwcyB0byB5b3VyIHByb2plY3QuCmVuYWJsZV9zaWdudXAgPSB0cnVlCiMgQWxsb3cvZGlzYWxsb3cgYW5vbnltb3VzIHNpZ24taW5zIHRvIHlvdXIgcHJvamVjdC4KZW5hYmxlX2Fub255bW91c19zaWduX2lucyA9IGZhbHNlCiMgQWxsb3cvZGlzYWxsb3cgdGVzdGluZyBtYW51YWwgbGlua2luZyBvZiBhY2NvdW50cwplbmFibGVfbWFudWFsX2xpbmtpbmcgPSBmYWxzZQojIFBhc3N3b3JkcyBzaG9ydGVyIHRoYW4gdGhpcyB2YWx1ZSB3aWxsIGJlIHJlamVjdGVkIGFzIHdlYWsuIE1pbmltdW0gNiwgcmVjb21tZW5kZWQgOCBvciBtb3JlLgptaW5pbXVtX3Bhc3N3b3JkX2xlbmd0aCA9IDYKIyBQYXNzd29yZHMgdGhhdCBkbyBub3QgbWVldCB0aGUgZm9sbG93aW5nIHJlcXVpcmVtZW50cyB3aWxsIGJlIHJlamVjdGVkIGFzIHdlYWsuIFN1cHBvcnRlZCB2YWx1ZXMKIyBhcmU6IGBsZXR0ZXJzX2RpZ2l0c2AsIGBsb3dlcl91cHBlcl9sZXR0ZXJzX2RpZ2l0c2AsIGBsb3dlcl91cHBlcl9sZXR0ZXJzX2RpZ2l0c19zeW1ib2xzYApwYXNzd29yZF9yZXF1aXJlbWVudHMgPSAiIgoKW2F1dGgucmF0ZV9saW1pdF0KIyBOdW1iZXIgb2YgZW1haWxzIHRoYXQgY2FuIGJlIHNlbnQgcGVyIGhvdXIuIFJlcXVpcmVzIGF1dGguZW1haWwuc210cCB0byBiZSBlbmFibGVkLgplbWFpbF9zZW50ID0gMgojIE51bWJlciBvZiBTTVMgbWVzc2FnZXMgdGhhdCBjYW4gYmUgc2VudCBwZXIgaG91ci4gUmVxdWlyZXMgYXV0aC5zbXMgdG8gYmUgZW5hYmxlZC4Kc21zX3NlbnQgPSAzMAojIE51bWJlciBvZiBhbm9ueW1vdXMgc2lnbi1pbnMgdGhhdCBjYW4gYmUgbWFkZSBwZXIgaG91ciBwZXIgSVAgYWRkcmVzcy4gUmVxdWlyZXMgZW5hYmxlX2Fub255bW91c19zaWduX2lucyA9IHRydWUuCmFub255bW91c191c2VycyA9IDMwCiMgTnVtYmVyIG9mIHNlc3Npb25zIHRoYXQgY2FuIGJlIHJlZnJlc2hlZCBpbiBhIDUgbWludXRlIGludGVydmFsIHBlciBJUCBhZGRyZXNzLgp0b2tlbl9yZWZyZXNoID0gMTUwCiMgTnVtYmVyIG9mIHNpZ24gdXAgYW5kIHNpZ24taW4gcmVxdWVzdHMgdGhhdCBjYW4gYmUgbWFkZSBpbiBhIDUgbWludXRlIGludGVydmFsIHBlciBJUCBhZGRyZXNzIChleGNsdWRlcyBhbm9ueW1vdXMgdXNlcnMpLgpzaWduX2luX3NpZ25fdXBzID0gMzAKIyBOdW1iZXIgb2YgT1RQIC8gTWFnaWMgbGluayB2ZXJpZmljYXRpb25zIHRoYXQgY2FuIGJlIG1hZGUgaW4gYSA1IG1pbnV0ZSBpbnRlcnZhbCBwZXIgSVAgYWRkcmVzcy4KdG9rZW5fdmVyaWZpY2F0aW9ucyA9IDMwCiMgTnVtYmVyIG9mIFdlYjMgbG9naW5zIHRoYXQgY2FuIGJlIG1hZGUgaW4gYSA1IG1pbnV0ZSBpbnRlcnZhbCBwZXIgSVAgYWRkcmVzcy4Kd2ViMyA9IDMwCgojIENvbmZpZ3VyZSBvbmUgb2YgdGhlIHN1cHBvcnRlZCBjYXB0Y2hhIHByb3ZpZGVyczogYGhjYXB0Y2hhYCwgYHR1cm5zdGlsZWAuCiMgW2F1dGguY2FwdGNoYV0KIyBlbmFibGVkID0gdHJ1ZQojIHByb3ZpZGVyID0gImhjYXB0Y2hhIgojIHNlY3JldCA9ICIiCgpbYXV0aC5lbWFpbF0KIyBBbGxvdy9kaXNhbGxvdyBuZXcgdXNlciBzaWdudXBzIHZpYSBlbWFpbCB0byB5b3VyIHByb2plY3QuCmVuYWJsZV9zaWdudXAgPSB0cnVlCiMgSWYgZW5hYmxlZCwgYSB1c2VyIHdpbGwgYmUgcmVxdWlyZWQgdG8gY29uZmlybSBhbnkgZW1haWwgY2hhbmdlIG9uIGJvdGggdGhlIG9sZCwgYW5kIG5ldyBlbWFpbAojIGFkZHJlc3Nlcy4gSWYgZGlzYWJsZWQsIG9ubHkgdGhlIG5ldyBlbWFpbCBpcyByZXF1aXJlZCB0byBjb25maXJtLgpkb3VibGVfY29uZmlybV9jaGFuZ2VzID0gdHJ1ZQojIElmIGVuYWJsZWQsIHVzZXJzIG5lZWQgdG8gY29uZmlybSB0aGVpciBlbWFpbCBhZGRyZXNzIGJlZm9yZSBzaWduaW5nIGluLgplbmFibGVfY29uZmlybWF0aW9ucyA9IGZhbHNlCiMgSWYgZW5hYmxlZCwgdXNlcnMgd2lsbCBuZWVkIHRvIHJlYXV0aGVudGljYXRlIG9yIGhhdmUgbG9nZ2VkIGluIHJlY2VudGx5IHRvIGNoYW5nZSB0aGVpciBwYXNzd29yZC4Kc2VjdXJlX3Bhc3N3b3JkX2NoYW5nZSA9IGZhbHNlCiMgQ29udHJvbHMgdGhlIG1pbmltdW0gYW1vdW50IG9mIHRpbWUgdGhhdCBtdXN0IHBhc3MgYmVmb3JlIHNlbmRpbmcgYW5vdGhlciBzaWdudXAgY29uZmlybWF0aW9uIG9yIHBhc3N3b3JkIHJlc2V0IGVtYWlsLgptYXhfZnJlcXVlbmN5ID0gIjFzIgojIE51bWJlciBvZiBjaGFyYWN0ZXJzIHVzZWQgaW4gdGhlIGVtYWlsIE9UUC4Kb3RwX2xlbmd0aCA9IDYKIyBOdW1iZXIgb2Ygc2Vjb25kcyBiZWZvcmUgdGhlIGVtYWlsIE9UUCBleHBpcmVzIChkZWZhdWx0cyB0byAxIGhvdXIpLgpvdHBfZXhwaXJ5ID0gMzYwMAoKIyBVc2UgYSBwcm9kdWN0aW9uLXJlYWR5IFNNVFAgc2VydmVyCiMgW2F1dGguZW1haWwuc210cF0KIyBlbmFibGVkID0gdHJ1ZQojIGhvc3QgPSAic210cC5zZW5kZ3JpZC5uZXQiCiMgcG9ydCA9IDU4NwojIHVzZXIgPSAiYXBpa2V5IgojIHBhc3MgPSAiZW52KFNFTkRHUklEX0FQSV9LRVkpIgojIGFkbWluX2VtYWlsID0gImFkbWluQGVtYWlsLmNvbSIKIyBzZW5kZXJfbmFtZSA9ICJBZG1pbiIKCiMgVW5jb21tZW50IHRvIGN1c3RvbWl6ZSBlbWFpbCB0ZW1wbGF0ZQojIFthdXRoLmVtYWlsLnRlbXBsYXRlLmludml0ZV0KIyBzdWJqZWN0ID0gIllvdSBoYXZlIGJlZW4gaW52aXRlZCIKIyBjb250ZW50X3BhdGggPSAiLi9zdXBhYmFzZS90ZW1wbGF0ZXMvaW52aXRlLmh0bWwiCgojIFVuY29tbWVudCB0byBjdXN0b21pemUgbm90aWZpY2F0aW9uIGVtYWlsIHRlbXBsYXRlCiMgW2F1dGguZW1haWwubm90aWZpY2F0aW9uLnBhc3N3b3JkX2NoYW5nZWRdCiMgZW5hYmxlZCA9IHRydWUKIyBzdWJqZWN0ID0gIllvdXIgcGFzc3dvcmQgaGFzIGJlZW4gY2hhbmdlZCIKIyBjb250ZW50X3BhdGggPSAiLi90ZW1wbGF0ZXMvcGFzc3dvcmRfY2hhbmdlZF9ub3RpZmljYXRpb24uaHRtbCIKClthdXRoLnNtc10KIyBBbGxvdy9kaXNhbGxvdyBuZXcgdXNlciBzaWdudXBzIHZpYSBTTVMgdG8geW91ciBwcm9qZWN0LgplbmFibGVfc2lnbnVwID0gZmFsc2UKIyBJZiBlbmFibGVkLCB1c2VycyBuZWVkIHRvIGNvbmZpcm0gdGhlaXIgcGhvbmUgbnVtYmVyIGJlZm9yZSBzaWduaW5nIGluLgplbmFibGVfY29uZmlybWF0aW9ucyA9IGZhbHNlCiMgVGVtcGxhdGUgZm9yIHNlbmRpbmcgT1RQIHRvIHVzZXJzCnRlbXBsYXRlID0gIllvdXIgY29kZSBpcyB7eyAuQ29kZSB9fSIKIyBDb250cm9scyB0aGUgbWluaW11bSBhbW91bnQgb2YgdGltZSB0aGF0IG11c3QgcGFzcyBiZWZvcmUgc2VuZGluZyBhbm90aGVyIHNtcyBvdHAuCm1heF9mcmVxdWVuY3kgPSAiNXMiCgojIFVzZSBwcmUtZGVmaW5lZCBtYXAgb2YgcGhvbmUgbnVtYmVyIHRvIE9UUCBmb3IgdGVzdGluZy4KIyBbYXV0aC5zbXMudGVzdF9vdHBdCiMgNDE1MjEyNzc3NyA9ICIxMjM0NTYiCgojIENvbmZpZ3VyZSBsb2dnZWQgaW4gc2Vzc2lvbiB0aW1lb3V0cy4KIyBbYXV0aC5zZXNzaW9uc10KIyBGb3JjZSBsb2cgb3V0IGFmdGVyIHRoZSBzcGVjaWZpZWQgZHVyYXRpb24uCiMgdGltZWJveCA9ICIyNGgiCiMgRm9yY2UgbG9nIG91dCBpZiB0aGUgdXNlciBoYXMgYmVlbiBpbmFjdGl2ZSBsb25nZXIgdGhhbiB0aGUgc3BlY2lmaWVkIGR1cmF0aW9uLgojIGluYWN0aXZpdHlfdGltZW91dCA9ICI4aCIKCiMgVGhpcyBob29rIHJ1bnMgYmVmb3JlIGEgbmV3IHVzZXIgaXMgY3JlYXRlZCBhbmQgYWxsb3dzIGRldmVsb3BlcnMgdG8gcmVqZWN0IHRoZSByZXF1ZXN0IGJhc2VkIG9uIHRoZSBpbmNvbWluZyB1c2VyIG9iamVjdC4KIyBbYXV0aC5ob29rLmJlZm9yZV91c2VyX2NyZWF0ZWRdCiMgZW5hYmxlZCA9IHRydWUKIyB1cmkgPSAicGctZnVuY3Rpb25zOi8vcG9zdGdyZXMvYXV0aC9iZWZvcmUtdXNlci1jcmVhdGVkLWhvb2siCgojIFRoaXMgaG9vayBydW5zIGJlZm9yZSBhIHRva2VuIGlzIGlzc3VlZCBhbmQgYWxsb3dzIHlvdSB0byBhZGQgYWRkaXRpb25hbCBjbGFpbXMgYmFzZWQgb24gdGhlIGF1dGhlbnRpY2F0aW9uIG1ldGhvZCB1c2VkLgojIFthdXRoLmhvb2suY3VzdG9tX2FjY2Vzc190b2tlbl0KIyBlbmFibGVkID0gdHJ1ZQojIHVyaSA9ICJwZy1mdW5jdGlvbnM6Ly88ZGF0YWJhc2U+LzxzY2hlbWE+Lzxob29rX25hbWU+IgoKIyBDb25maWd1cmUgb25lIG9mIHRoZSBzdXBwb3J0ZWQgU01TIHByb3ZpZGVyczogYHR3aWxpb2AsIGB0d2lsaW9fdmVyaWZ5YCwgYG1lc3NhZ2ViaXJkYCwgYHRleHRsb2NhbGAsIGB2b25hZ2VgLgpbYXV0aC5zbXMudHdpbGlvXQplbmFibGVkID0gZmFsc2UKYWNjb3VudF9zaWQgPSAiIgptZXNzYWdlX3NlcnZpY2Vfc2lkID0gIiIKIyBETyBOT1QgY29tbWl0IHlvdXIgVHdpbGlvIGF1dGggdG9rZW4gdG8gZ2l0LiBVc2UgZW52aXJvbm1lbnQgdmFyaWFibGUgc3Vic3RpdHV0aW9uIGluc3RlYWQ6CmF1dGhfdG9rZW4gPSAiZW52KFNVUEFCQVNFX0FVVEhfU01TX1RXSUxJT19BVVRIX1RPS0VOKSIKCiMgTXVsdGktZmFjdG9yLWF1dGhlbnRpY2F0aW9uIGlzIGF2YWlsYWJsZSB0byBTdXBhYmFzZSBQcm8gcGxhbi4KW2F1dGgubWZhXQojIENvbnRyb2wgaG93IG1hbnkgTUZBIGZhY3RvcnMgY2FuIGJlIGVucm9sbGVkIGF0IG9uY2UgcGVyIHVzZXIuCm1heF9lbnJvbGxlZF9mYWN0b3JzID0gMTAKCiMgQ29udHJvbCBNRkEgdmlhIEFwcCBBdXRoZW50aWNhdG9yIChUT1RQKQpbYXV0aC5tZmEudG90cF0KZW5yb2xsX2VuYWJsZWQgPSBmYWxzZQp2ZXJpZnlfZW5hYmxlZCA9IGZhbHNlCgojIENvbmZpZ3VyZSBNRkEgdmlhIFBob25lIE1lc3NhZ2luZwpbYXV0aC5tZmEucGhvbmVdCmVucm9sbF9lbmFibGVkID0gZmFsc2UKdmVyaWZ5X2VuYWJsZWQgPSBmYWxzZQpvdHBfbGVuZ3RoID0gNgp0ZW1wbGF0ZSA9ICJZb3VyIGNvZGUgaXMge3sgLkNvZGUgfX0iCm1heF9mcmVxdWVuY3kgPSAiNXMiCgojIENvbmZpZ3VyZSBNRkEgdmlhIFdlYkF1dGhuCiMgW2F1dGgubWZhLndlYl9hdXRobl0KIyBlbnJvbGxfZW5hYmxlZCA9IHRydWUKIyB2ZXJpZnlfZW5hYmxlZCA9IHRydWUKCiMgVXNlIGFuIGV4dGVybmFsIE9BdXRoIHByb3ZpZGVyLiBUaGUgZnVsbCBsaXN0IG9mIHByb3ZpZGVycyBhcmU6IGBhcHBsZWAsIGBhenVyZWAsIGBiaXRidWNrZXRgLAojIGBkaXNjb3JkYCwgYGZhY2Vib29rYCwgYGdpdGh1YmAsIGBnaXRsYWJgLCBgZ29vZ2xlYCwgYGtleWNsb2FrYCwgYGxpbmtlZGluX29pZGNgLCBgbm90aW9uYCwgYHR3aXRjaGAsCiMgYHR3aXR0ZXJgLCBgeGAsIGBzbGFja2AsIGBzcG90aWZ5YCwgYHdvcmtvc2AsIGB6b29tYC4KW2F1dGguZXh0ZXJuYWwuYXBwbGVdCmVuYWJsZWQgPSBmYWxzZQpjbGllbnRfaWQgPSAiIgojIERPIE5PVCBjb21taXQgeW91ciBPQXV0aCBwcm92aWRlciBzZWNyZXQgdG8gZ2l0LiBVc2UgZW52aXJvbm1lbnQgdmFyaWFibGUgc3Vic3RpdHV0aW9uIGluc3RlYWQ6CnNlY3JldCA9ICJlbnYoU1VQQUJBU0VfQVVUSF9FWFRFUk5BTF9BUFBMRV9TRUNSRVQpIgojIE92ZXJyaWRlcyB0aGUgZGVmYXVsdCBhdXRoIHJlZGlyZWN0VXJsLgpyZWRpcmVjdF91cmkgPSAiIgojIE92ZXJyaWRlcyB0aGUgZGVmYXVsdCBhdXRoIHByb3ZpZGVyIFVSTC4gVXNlZCB0byBzdXBwb3J0IHNlbGYtaG9zdGVkIGdpdGxhYiwgc2luZ2xlLXRlbmFudCBBenVyZSwKIyBvciBhbnkgb3RoZXIgdGhpcmQtcGFydHkgT0lEQyBwcm92aWRlcnMuCnVybCA9ICIiCiMgSWYgZW5hYmxlZCwgdGhlIG5vbmNlIGNoZWNrIHdpbGwgYmUgc2tpcHBlZC4gUmVxdWlyZWQgZm9yIGxvY2FsIHNpZ24gaW4gd2l0aCBHb29nbGUgYXV0aC4Kc2tpcF9ub25jZV9jaGVjayA9IGZhbHNlCiMgSWYgZW5hYmxlZCwgaXQgd2lsbCBhbGxvdyB0aGUgdXNlciB0byBzdWNjZXNzZnVsbHkgYXV0aGVudGljYXRlIHdoZW4gdGhlIHByb3ZpZGVyIGRvZXMgbm90IHJldHVybiBhbiBlbWFpbCBhZGRyZXNzLgplbWFpbF9vcHRpb25hbCA9IGZhbHNlCgojIEFsbG93IFNvbGFuYSB3YWxsZXQgaG9sZGVycyB0byBzaWduIGluIHRvIHlvdXIgcHJvamVjdCB2aWEgdGhlIFNpZ24gaW4gd2l0aCBTb2xhbmEgKFNJV1MsIEVJUC00MzYxKSBzdGFuZGFyZC4KIyBZb3UgY2FuIGNvbmZpZ3VyZSAid2ViMyIgcmF0ZSBsaW1pdCBpbiB0aGUgW2F1dGgucmF0ZV9saW1pdF0gc2VjdGlvbiBhbmQgc2V0IHVwIFthdXRoLmNhcHRjaGFdIGlmIHNlbGYtaG9zdGluZy4KW2F1dGgud2ViMy5zb2xhbmFdCmVuYWJsZWQgPSBmYWxzZQoKIyBVc2UgRmlyZWJhc2UgQXV0aCBhcyBhIHRoaXJkLXBhcnR5IHByb3ZpZGVyIGFsb25nc2lkZSBTdXBhYmFzZSBBdXRoLgpbYXV0aC50aGlyZF9wYXJ0eS5maXJlYmFzZV0KZW5hYmxlZCA9IGZhbHNlCiMgcHJvamVjdF9pZCA9ICJteS1maXJlYmFzZS1wcm9qZWN0IgoKIyBVc2UgQXV0aDAgYXMgYSB0aGlyZC1wYXJ0eSBwcm92aWRlciBhbG9uZ3NpZGUgU3VwYWJhc2UgQXV0aC4KW2F1dGgudGhpcmRfcGFydHkuYXV0aDBdCmVuYWJsZWQgPSBmYWxzZQojIHRlbmFudCA9ICJteS1hdXRoMC10ZW5hbnQiCiMgdGVuYW50X3JlZ2lvbiA9ICJ1cyIKCiMgVXNlIEFXUyBDb2duaXRvIChBbXBsaWZ5KSBhcyBhIHRoaXJkLXBhcnR5IHByb3ZpZGVyIGFsb25nc2lkZSBTdXBhYmFzZSBBdXRoLgpbYXV0aC50aGlyZF9wYXJ0eS5hd3NfY29nbml0b10KZW5hYmxlZCA9IGZhbHNlCiMgdXNlcl9wb29sX2lkID0gIm15LXVzZXItcG9vbC1pZCIKIyB1c2VyX3Bvb2xfcmVnaW9uID0gInVzLWVhc3QtMSIKCiMgVXNlIENsZXJrIGFzIGEgdGhpcmQtcGFydHkgcHJvdmlkZXIgYWxvbmdzaWRlIFN1cGFiYXNlIEF1dGguClthdXRoLnRoaXJkX3BhcnR5LmNsZXJrXQplbmFibGVkID0gZmFsc2UKIyBPYnRhaW4gZnJvbSBodHRwczovL2NsZXJrLmNvbS9zZXR1cC9zdXBhYmFzZQojIGRvbWFpbiA9ICJleGFtcGxlLmNsZXJrLmFjY291bnRzLmRldiIKCiMgT0F1dGggc2VydmVyIGNvbmZpZ3VyYXRpb24KW2F1dGgub2F1dGhfc2VydmVyXQojIEVuYWJsZSBPQXV0aCBzZXJ2ZXIgZnVuY3Rpb25hbGl0eQplbmFibGVkID0gZmFsc2UKIyBQYXRoIGZvciBPQXV0aCBjb25zZW50IGZsb3cgVUkKYXV0aG9yaXphdGlvbl91cmxfcGF0aCA9ICIvb2F1dGgvY29uc2VudCIKIyBBbGxvdyBkeW5hbWljIGNsaWVudCByZWdpc3RyYXRpb24KYWxsb3dfZHluYW1pY19yZWdpc3RyYXRpb24gPSBmYWxzZQoKW2VkZ2VfcnVudGltZV0KZW5hYmxlZCA9IHRydWUKIyBTdXBwb3J0ZWQgcmVxdWVzdCBwb2xpY2llczogYG9uZXNob3RgLCBgcGVyX3dvcmtlcmAuCiMgYHBlcl93b3JrZXJgIChkZWZhdWx0KSDigJQgZW5hYmxlcyBob3QgcmVsb2FkIGR1cmluZyBsb2NhbCBkZXZlbG9wbWVudC4KIyBgb25lc2hvdGAg4oCUIGZhbGxiYWNrIG1vZGUgaWYgaG90IHJlbG9hZCBjYXVzZXMgaXNzdWVzIChlLmcuIGluIGxhcmdlIHJlcG9zIG9yIHdpdGggc3ltbGlua3MpLgpwb2xpY3kgPSAicGVyX3dvcmtlciIKIyBQb3J0IHRvIGF0dGFjaCB0aGUgQ2hyb21lIGluc3BlY3RvciBmb3IgZGVidWdnaW5nIGVkZ2UgZnVuY3Rpb25zLgppbnNwZWN0b3JfcG9ydCA9IDgwODMKIyBUaGUgRGVubyBtYWpvciB2ZXJzaW9uIHRvIHVzZS4KZGVub192ZXJzaW9uID0gMgoKIyBbZWRnZV9ydW50aW1lLnNlY3JldHNdCiMgc2VjcmV0X2tleSA9ICJlbnYoU0VDUkVUX1ZBTFVFKSIKClthbmFseXRpY3NdCmVuYWJsZWQgPSB0cnVlCnBvcnQgPSA1NTQyNwojIENvbmZpZ3VyZSBvbmUgb2YgdGhlIHN1cHBvcnRlZCBiYWNrZW5kczogYHBvc3RncmVzYCwgYGJpZ3F1ZXJ5YC4KYmFja2VuZCA9ICJwb3N0Z3JlcyIKCiMgRXhwZXJpbWVudGFsIGZlYXR1cmVzIG1heSBiZSBkZXByZWNhdGVkIGFueSB0aW1lCltleHBlcmltZW50YWxdCiMgQ29uZmlndXJlcyBQb3N0Z3JlcyBzdG9yYWdlIGVuZ2luZSB0byB1c2UgT3Jpb2xlREIgKFMzKQpvcmlvbGVkYl92ZXJzaW9uID0gIiIKIyBDb25maWd1cmVzIFMzIGJ1Y2tldCBVUkwsIGVnLiA8YnVja2V0X25hbWU+LnMzLTxyZWdpb24+LmFtYXpvbmF3cy5jb20KczNfaG9zdCA9ICJlbnYoUzNfSE9TVCkiCiMgQ29uZmlndXJlcyBTMyBidWNrZXQgcmVnaW9uLCBlZy4gdXMtZWFzdC0xCnMzX3JlZ2lvbiA9ICJlbnYoUzNfUkVHSU9OKSIKIyBDb25maWd1cmVzIEFXU19BQ0NFU1NfS0VZX0lEIGZvciBTMyBidWNrZXQKczNfYWNjZXNzX2tleSA9ICJlbnYoUzNfQUNDRVNTX0tFWSkiCiMgQ29uZmlndXJlcyBBV1NfU0VDUkVUX0FDQ0VTU19LRVkgZm9yIFMzIGJ1Y2tldApzM19zZWNyZXRfa2V5ID0gImVudihTM19TRUNSRVRfS0VZKSIK
+# For detailed configuration reference documentation, visit:
+# https://supabase.com/docs/guides/local-development/cli/config
+# A string used to distinguish different Supabase projects on the same host. Defaults to the
+# working directory name when running `supabase init`.
+project_id = "envax-pay-local"
+
+[api]
+enabled = true
+# Port to use for the API URL.
+port = 55421
+# Schemas to expose in your API. Tables, views and stored procedures in this schema will get API
+# endpoints. `public` and `graphql_public` schemas are included by default.
+schemas = ["public", "graphql_public"]
+# Extra schemas to add to the search_path of every request.
+extra_search_path = ["public", "extensions"]
+# The maximum number of rows returns from a view, table, or stored procedure. Limits payload size
+# for accidental or malicious requests.
+max_rows = 1000
+
+[api.tls]
+# Enable HTTPS endpoints locally using a self-signed certificate.
+enabled = false
+# Paths to self-signed certificate pair.
+# cert_path = "../certs/my-cert.pem"
+# key_path = "../certs/my-key.pem"
+
+[db]
+# Port to use for the local database URL.
+port = 55422
+# Port used by db diff command to initialize the shadow database.
+shadow_port = 55420
+# Maximum amount of time to wait for health check when starting the local database.
+health_timeout = "2m"
+# The database major version to use. This has to be the same as your remote database's. Run `SHOW
+# server_version;` on the remote database to check.
+major_version = 17
+
+[db.pooler]
+enabled = false
+# Port to use for the local connection pooler.
+port = 55429
+# Specifies when a server connection can be reused by other clients.
+# Configure one of the supported pooler modes: `transaction`, `session`.
+pool_mode = "transaction"
+# How many server connections to allow per user/database pair.
+default_pool_size = 20
+# Maximum number of client connections allowed.
+max_client_conn = 100
+
+# [db.vault]
+# secret_key = "env(SECRET_VALUE)"
+
+[db.migrations]
+# If disabled, migrations will be skipped during a db push or reset.
+enabled = true
+# Specifies an ordered list of schema files that describe your database.
+# Supports glob patterns relative to supabase directory: "./schemas/*.sql"
+schema_paths = []
+
+[db.seed]
+# If enabled, seeds the database after migrations during a db reset.
+enabled = false
+# Specifies an ordered list of seed files to load during db reset.
+# Supports glob patterns relative to supabase directory: "./seeds/*.sql"
+sql_paths = ["./seed.sql"]
+
+[db.network_restrictions]
+# Enable management of network restrictions.
+enabled = false
+# List of IPv4 CIDR blocks allowed to connect to the database.
+# Defaults to allow all IPv4 connections. Set empty array to block all IPs.
+allowed_cidrs = ["0.0.0.0/0"]
+# List of IPv6 CIDR blocks allowed to connect to the database.
+# Defaults to allow all IPv6 connections. Set empty array to block all IPs.
+allowed_cidrs_v6 = ["::/0"]
+
+# Uncomment to reject non-secure connections to the database.
+# [db.ssl_enforcement]
+# enabled = true
+
+[realtime]
+enabled = true
+# Bind realtime via either IPv4 or IPv6. (default: IPv4)
+# ip_version = "IPv6"
+# The maximum length in bytes of HTTP request headers. (default: 4096)
+# max_header_length = 4096
+
+[studio]
+enabled = true
+# Port to use for Supabase Studio.
+port = 55423
+# External URL of the API server that frontend connects to.
+api_url = "http://127.0.0.1"
+# OpenAI API Key to use for Supabase AI in the Supabase Studio.
+openai_api_key = "env(OPENAI_API_KEY)"
+
+# Email testing server. Emails sent with the local dev setup are not actually sent - rather, they
+# are monitored, and you can view the emails that would have been sent from the web interface.
+[inbucket]
+enabled = true
+# Port to use for the email testing server web interface.
+port = 55424
+# Uncomment to expose additional ports for testing user applications that send emails.
+# smtp_port = 54325
+# pop3_port = 54326
+# admin_email = "admin@email.com"
+# sender_name = "Admin"
+
+[storage]
+enabled = true
+# The maximum file size allowed (e.g. "5MB", "500KB").
+file_size_limit = "50MiB"
+
+# Uncomment to configure local storage buckets
+# [storage.buckets.images]
+# public = false
+# file_size_limit = "50MiB"
+# allowed_mime_types = ["image/png", "image/jpeg"]
+# objects_path = "./images"
+
+# Allow connections via S3 compatible clients
+[storage.s3_protocol]
+enabled = true
+
+# Image transformation API is available to Supabase Pro plan.
+# [storage.image_transformation]
+# enabled = true
+
+# Store analytical data in S3 for running ETL jobs over Iceberg Catalog
+# This feature is only available on the hosted platform.
+[storage.analytics]
+enabled = false
+max_namespaces = 5
+max_tables = 10
+max_catalogs = 2
+
+# Analytics Buckets is available to Supabase Pro plan.
+# [storage.analytics.buckets.my-warehouse]
+
+# Store vector embeddings in S3 for large and durable datasets
+# This feature is only available on the hosted platform.
+[storage.vector]
+enabled = false
+max_buckets = 10
+max_indexes = 5
+
+# Vector Buckets is available to Supabase Pro plan.
+# [storage.vector.buckets.documents-openai]
+
+[auth]
+enabled = true
+# The base URL of your website. Used as an allow-list for redirects and for constructing URLs used
+# in emails.
+site_url = "http://127.0.0.1:3000"
+# A list of *exact* URLs that auth providers are permitted to redirect to post authentication.
+additional_redirect_urls = ["https://127.0.0.1:3000"]
+# How long tokens are valid for, in seconds. Defaults to 3600 (1 hour), maximum 604,800 (1 week).
+jwt_expiry = 3600
+# JWT issuer URL. If not set, defaults to the local API URL (http://127.0.0.1:<port>/auth/v1).
+# jwt_issuer = ""
+# Path to JWT signing key. DO NOT commit your signing keys file to git.
+# signing_keys_path = "./signing_keys.json"
+# If disabled, the refresh token will never expire.
+enable_refresh_token_rotation = true
+# Allows refresh tokens to be reused after expiry, up to the specified interval in seconds.
+# Requires enable_refresh_token_rotation = true.
+refresh_token_reuse_interval = 10
+# Allow/disallow new user signups to your project.
+enable_signup = true
+# Allow/disallow anonymous sign-ins to your project.
+enable_anonymous_sign_ins = false
+# Allow/disallow testing manual linking of accounts
+enable_manual_linking = false
+# Passwords shorter than this value will be rejected as weak. Minimum 6, recommended 8 or more.
+minimum_password_length = 6
+# Passwords that do not meet the following requirements will be rejected as weak. Supported values
+# are: `letters_digits`, `lower_upper_letters_digits`, `lower_upper_letters_digits_symbols`
+password_requirements = ""
+
+[auth.rate_limit]
+# Number of emails that can be sent per hour. Requires auth.email.smtp to be enabled.
+email_sent = 2
+# Number of SMS messages that can be sent per hour. Requires auth.sms to be enabled.
+sms_sent = 30
+# Number of anonymous sign-ins that can be made per hour per IP address. Requires enable_anonymous_sign_ins = true.
+anonymous_users = 30
+# Number of sessions that can be refreshed in a 5 minute interval per IP address.
+token_refresh = 150
+# Number of sign up and sign-in requests that can be made in a 5 minute interval per IP address (excludes anonymous users).
+sign_in_sign_ups = 30
+# Number of OTP / Magic link verifications that can be made in a 5 minute interval per IP address.
+token_verifications = 30
+# Number of Web3 logins that can be made in a 5 minute interval per IP address.
+web3 = 30
+
+# Configure one of the supported captcha providers: `hcaptcha`, `turnstile`.
+# [auth.captcha]
+# enabled = true
+# provider = "hcaptcha"
+# secret = ""
+
+[auth.email]
+# Allow/disallow new user signups via email to your project.
+enable_signup = true
+# If enabled, a user will be required to confirm any email change on both the old, and new email
+# addresses. If disabled, only the new email is required to confirm.
+double_confirm_changes = true
+# If enabled, users need to confirm their email address before signing in.
+enable_confirmations = false
+# If enabled, users will need to reauthenticate or have logged in recently to change their password.
+secure_password_change = false
+# Controls the minimum amount of time that must pass before sending another signup confirmation or password reset email.
+max_frequency = "1s"
+# Number of characters used in the email OTP.
+otp_length = 6
+# Number of seconds before the email OTP expires (defaults to 1 hour).
+otp_expiry = 3600
+
+# Use a production-ready SMTP server
+# [auth.email.smtp]
+# enabled = true
+# host = "smtp.sendgrid.net"
+# port = 587
+# user = "apikey"
+# pass = "env(SENDGRID_API_KEY)"
+# admin_email = "admin@email.com"
+# sender_name = "Admin"
+
+# Uncomment to customize email template
+# [auth.email.template.invite]
+# subject = "You have been invited"
+# content_path = "./supabase/templates/invite.html"
+
+# Uncomment to customize notification email template
+# [auth.email.notification.password_changed]
+# enabled = true
+# subject = "Your password has been changed"
+# content_path = "./templates/password_changed_notification.html"
+
+[auth.sms]
+# Allow/disallow new user signups via SMS to your project.
+enable_signup = false
+# If enabled, users need to confirm their phone number before signing in.
+enable_confirmations = false
+# Template for sending OTP to users
+template = "Your code is {{ .Code }}"
+# Controls the minimum amount of time that must pass before sending another sms otp.
+max_frequency = "5s"
+
+# Use pre-defined map of phone number to OTP for testing.
+# [auth.sms.test_otp]
+# 4152127777 = "123456"
+
+# Configure logged in session timeouts.
+# [auth.sessions]
+# Force log out after the specified duration.
+# timebox = "24h"
+# Force log out if the user has been inactive longer than the specified duration.
+# inactivity_timeout = "8h"
+
+# This hook runs before a new user is created and allows developers to reject the request based on the incoming user object.
+# [auth.hook.before_user_created]
+# enabled = true
+# uri = "pg-functions://postgres/auth/before-user-created-hook"
+
+# This hook runs before a token is issued and allows you to add additional claims based on the authentication method used.
+# [auth.hook.custom_access_token]
+# enabled = true
+# uri = "pg-functions://<database>/<schema>/<hook_name>"
+
+# Configure one of the supported SMS providers: `twilio`, `twilio_verify`, `messagebird`, `textlocal`, `vonage`.
+[auth.sms.twilio]
+enabled = false
+account_sid = ""
+message_service_sid = ""
+# DO NOT commit your Twilio auth token to git. Use environment variable substitution instead:
+auth_token = "env(SUPABASE_AUTH_SMS_TWILIO_AUTH_TOKEN)"
+
+# Multi-factor-authentication is available to Supabase Pro plan.
+[auth.mfa]
+# Control how many MFA factors can be enrolled at once per user.
+max_enrolled_factors = 10
+
+# Control MFA via App Authenticator (TOTP)
+[auth.mfa.totp]
+enroll_enabled = false
+verify_enabled = false
+
+# Configure MFA via Phone Messaging
+[auth.mfa.phone]
+enroll_enabled = false
+verify_enabled = false
+otp_length = 6
+template = "Your code is {{ .Code }}"
+max_frequency = "5s"
+
+# Configure MFA via WebAuthn
+# [auth.mfa.web_authn]
+# enroll_enabled = true
+# verify_enabled = true
+
+# Use an external OAuth provider. The full list of providers are: `apple`, `azure`, `bitbucket`,
+# `discord`, `facebook`, `github`, `gitlab`, `google`, `keycloak`, `linkedin_oidc`, `notion`, `twitch`,
+# `twitter`, `x`, `slack`, `spotify`, `workos`, `zoom`.
+[auth.external.apple]
+enabled = false
+client_id = ""
+# DO NOT commit your OAuth provider secret to git. Use environment variable substitution instead:
+secret = "env(SUPABASE_AUTH_EXTERNAL_APPLE_SECRET)"
+# Overrides the default auth redirectUrl.
+redirect_uri = ""
+# Overrides the default auth provider URL. Used to support self-hosted gitlab, single-tenant Azure,
+# or any other third-party OIDC providers.
+url = ""
+# If enabled, the nonce check will be skipped. Required for local sign in with Google auth.
+skip_nonce_check = false
+# If enabled, it will allow the user to successfully authenticate when the provider does not return an email address.
+email_optional = false
+
+# Allow Solana wallet holders to sign in to your project via the Sign in with Solana (SIWS, EIP-4361) standard.
+# You can configure "web3" rate limit in the [auth.rate_limit] section and set up [auth.captcha] if self-hosting.
+[auth.web3.solana]
+enabled = false
+
+# Use Firebase Auth as a third-party provider alongside Supabase Auth.
+[auth.third_party.firebase]
+enabled = false
+# project_id = "my-firebase-project"
+
+# Use Auth0 as a third-party provider alongside Supabase Auth.
+[auth.third_party.auth0]
+enabled = false
+# tenant = "my-auth0-tenant"
+# tenant_region = "us"
+
+# Use AWS Cognito (Amplify) as a third-party provider alongside Supabase Auth.
+[auth.third_party.aws_cognito]
+enabled = false
+# user_pool_id = "my-user-pool-id"
+# user_pool_region = "us-east-1"
+
+# Use Clerk as a third-party provider alongside Supabase Auth.
+[auth.third_party.clerk]
+enabled = false
+# Obtain from https://clerk.com/setup/supabase
+# domain = "example.clerk.accounts.dev"
+
+# OAuth server configuration
+[auth.oauth_server]
+# Enable OAuth server functionality
+enabled = false
+# Path for OAuth consent flow UI
+authorization_url_path = "/oauth/consent"
+# Allow dynamic client registration
+allow_dynamic_registration = false
+
+[edge_runtime]
+enabled = true
+# Supported request policies: `oneshot`, `per_worker`.
+# `per_worker` (default) — enables hot reload during local development.
+# `oneshot` — fallback mode if hot reload causes issues (e.g. in large repos or with symlinks).
+policy = "per_worker"
+# Port to attach the Chrome inspector for debugging edge functions.
+inspector_port = 8083
+# The Deno major version to use.
+deno_version = 2
+
+# [edge_runtime.secrets]
+# secret_key = "env(SECRET_VALUE)"
+
+[analytics]
+enabled = true
+port = 55427
+# Configure one of the supported backends: `postgres`, `bigquery`.
+backend = "postgres"
+
+# Experimental features may be deprecated any time
+[experimental]
+# Configures Postgres storage engine to use OrioleDB (S3)
+orioledb_version = ""
+# Configures S3 bucket URL, eg. <bucket_name>.s3-<region>.amazonaws.com
+s3_host = "env(S3_HOST)"
+# Configures S3 bucket region, eg. us-east-1
+s3_region = "env(S3_REGION)"
+# Configures AWS_ACCESS_KEY_ID for S3 bucket
+s3_access_key = "env(S3_ACCESS_KEY)"
+# Configures AWS_SECRET_ACCESS_KEY for S3 bucket
+s3_secret_key = "env(S3_SECRET_KEY)"

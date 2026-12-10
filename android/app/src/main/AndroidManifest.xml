@@ -1,1 +1,144 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxtYW5pZmVzdCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiDQogICAgeG1sbnM6dG9vbHM9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL3Rvb2xzIj4NCg0KICAgIDwhLS0NCiAgICAgIElOVEVSTkVUIGlzIHVzZWQgb25seSBieSB0aGUgYXV0aGVudGljYXRlZCBFTlZBWCBvYnNlcnZhdGlvbiBzeW5jIGFuZA0KICAgICAgbGVnYWN5IG9wdGlvbmFsIGVtYWlsIHZhbGlkYXRpb24uIE5vdGlmaWNhdGlvbiB0ZXh0IG5ldmVyIGxlYXZlcyB0aGUNCiAgICAgIGRldmljZTsgYWxsIHJlbW90ZSB0cmFmZmljIGlzIEhUVFBTIGFuZCBjbGVhcnRleHQgaXMgZGlzYWJsZWQuDQogICAgLS0+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5JTlRFUk5FVCIgLz4NCg0KICAgIDwhLS0NCiAgICAgIEJvdGggcm9sZXMgc3BlYWsgYW5kIGxpc3RlbiBvdmVyIEJsdWV0b290aC4gQW5kcm9pZCAxMisgc3BsaXRzIEJsdWV0b290aA0KICAgICAgaW50byBydW50aW1lIHBlcm1pc3Npb25zOyBvbGRlciByZWxlYXNlcyBrZWVwIHRoZSBpbnN0YWxsLXRpbWUgcGFpci4NCiAgICAgIEJMVUVUT09USF9TQ0FOIGlzIGZvciB0aGUgc3BlYWtlciBsb29raW5nIGZvciB0aGUgY2FwdHVyZSBzZXJ2aWNlIGFuZCBmb3INCiAgICAgIHRoZSBleHRlcm5hbCBkaXNwbGF5IHNjcmVlbiBsb29raW5nIGZvciB0aGUgcHJvdmlzaW9uaW5nIHNlcnZpY2UsIGFuZA0KICAgICAgbmV2ZXJGb3JMb2NhdGlvbiBrZWVwcyBpdCBmcm9tIGltcGx5aW5nIGxvY2F0aW9uIGFjY2Vzcy4gTm9uZSBncmFudHMNCiAgICAgIG5ldHdvcmsgYWNjZXNzLg0KDQogICAgICBDQU1FUkEgYmVsb25ncyB0byB0aGUgZW1iZWRkZWQgUVIgc2Nhbm5lciAoenhpbmctYW5kcm9pZC1lbWJlZGRlZCk6IHRoZQ0KICAgICAgbWVyY2hhbnQgY2FuIHNjYW4gdGhlIEJyZS1CIGNvZGUgd2l0aCB0aGUgY2FtZXJhLCBhbmQgdHdvIHBob25lcyBwYWlyIGJ5DQogICAgICBzY2FubmluZyB0aGUgY2FwdHVyZSBwaG9uZSdzIFFSLiBUaGUgbGlicmFyeSBpbmplY3RzIHRoaXMgcGVybWlzc2lvbiBpbnRvDQogICAgICB0aGUgbWVyZ2VkIG1hbmlmZXN0IG9uIGl0cyBvd24sIHNvIGl0IGlzIGRlY2xhcmVkIGhlcmUgb24gcHVycG9zZTogYQ0KICAgICAgcGVybWlzc2lvbiB0aGF0IGlzIHdyaXR0ZW4gZG93biBhbmQgZXhwbGFpbmVkIGdldHMgcmV2aWV3ZWQsIG9uZSB0aGF0DQogICAgICBhcHBlYXJzIGZyb20gYSBkZXBlbmRlbmN5IGRvZXMgbm90LiBJdCBncmFudHMgbm8gbmV0d29yayBhY2Nlc3MuDQogICAgLS0+DQogICAgPHVzZXMtcGVybWlzc2lvbg0KICAgICAgICBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5CTFVFVE9PVEgiDQogICAgICAgIGFuZHJvaWQ6bWF4U2RrVmVyc2lvbj0iMzAiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbg0KICAgICAgICBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5CTFVFVE9PVEhfQURNSU4iDQogICAgICAgIGFuZHJvaWQ6bWF4U2RrVmVyc2lvbj0iMzAiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5CTFVFVE9PVEhfQURWRVJUSVNFIiAvPg0KICAgIDx1c2VzLXBlcm1pc3Npb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnBlcm1pc3Npb24uQkxVRVRPT1RIX0NPTk5FQ1QiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbg0KICAgICAgICBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5CTFVFVE9PVEhfU0NBTiINCiAgICAgICAgYW5kcm9pZDp1c2VzUGVybWlzc2lvbkZsYWdzPSJuZXZlckZvckxvY2F0aW9uIg0KICAgICAgICB0b29sczp0YXJnZXRBcGk9InMiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5DQU1FUkEiIC8+DQoNCiAgICA8IS0tDQogICAgICBUaGUgc2hvcnQgY3VlIHRoYXQgb3BlbnMgYSByZWNvZ25pc2VkIHBheW1lbnQgYnV6emVzIG9uY2UgYmVmb3JlIHRoZQ0KICAgICAgdm9pY2UuIFZJQlJBVEUgaXMgYSBub3JtYWwgcGVybWlzc2lvbjogaXQgaXMgZ3JhbnRlZCBhdCBpbnN0YWxsIHRpbWUgYW5kDQogICAgICBuZXZlciBhc2tzIHRoZSBvd25lciwgYW5kIGl0IGdyYW50cyBubyBuZXR3b3JrIGFjY2Vzcy4NCiAgICAtLT4NCiAgICA8dXNlcy1wZXJtaXNzaW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5wZXJtaXNzaW9uLlZJQlJBVEUiIC8+DQoNCiAgICA8IS0tDQogICAgICBUaGUgZm9yZWdyb3VuZCBzZXJ2aWNlIGtlZXBzIHRoZSB2b2ljZSBhbGl2ZSB3aGlsZSB0aGUgYXBwIGlzIGNsb3NlZCwgc28NCiAgICAgIGEgbG9ja2VkIHBob25lIHN0aWxsIGhlYXJzIHRoZSBjYXB0dXJlIHBob25lIG9yIHJlYWRzIGl0cyBvd24gc3RvcmVkDQogICAgICBub3RpY2VzLiBBIHBhaXJlZCBzcGVha2VyIHJ1bnMgYXMgY29ubmVjdGVkRGV2aWNlIGJlY2F1c2UgdGhlIEJsdWV0b290aA0KICAgICAgbGluayBpcyB0aGUgcmVhc29uIHRvIHJ1bjsgbG9jYWwgYW5ub3VuY2luZyBoYXMgbm8gQmx1ZXRvb3RoIGxpbmsgYW5kDQogICAgICBydW5zIGFzIG1lZGlhUGxheWJhY2sgYmVjYXVzZSBpdCBpcyBvbmx5IHRleHQtdG8tc3BlZWNoLiBCb3RoIHR5cGVzIGFyZQ0KICAgICAgZGVjbGFyZWQsIGFuZCBlYWNoIHN0YXJ0IHBhc3NlcyBvbmx5IHRoZSB0eXBlIGl0IG5lZWRzLiBUaGUgZml4ZWQNCiAgICAgIG5vdGlmaWNhdGlvbiBpcyByZXF1aXJlZCBieSB0aGUgcGxhdGZvcm0gYW5kIGdhaW5zIG5vIG5ldHdvcmsgYWNjZXNzLg0KICAgIC0tPg0KICAgIDx1c2VzLXBlcm1pc3Npb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnBlcm1pc3Npb24uRk9SRUdST1VORF9TRVJWSUNFIiAvPg0KICAgIDx1c2VzLXBlcm1pc3Npb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnBlcm1pc3Npb24uRk9SRUdST1VORF9TRVJWSUNFX0NPTk5FQ1RFRF9ERVZJQ0UiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5GT1JFR1JPVU5EX1NFUlZJQ0VfTUVESUFfUExBWUJBQ0siIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5QT1NUX05PVElGSUNBVElPTlMiIC8+DQoNCiAgICA8IS0tIFJlc3RvcmVzIHRoZSBlbWFpbCB3YXRjaCBhZnRlciBhIHJlYm9vdCB3aGVuIHRoZSBvd25lciBoYWQgaXQgb24uIC0tPg0KICAgIDx1c2VzLXBlcm1pc3Npb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnBlcm1pc3Npb24uUkVDRUlWRV9CT09UX0NPTVBMRVRFRCIgLz4NCg0KICAgIDwhLS0gTmVlZGVkIG9uIEFuZHJvaWQgMTErIHRvIGxpc3QgYXBwcyB0aGF0IGhhdmUgYSBsYXVuY2hlciBzY3JlZW4uIC0tPg0KICAgIDxxdWVyaWVzPg0KICAgICAgICA8aW50ZW50Pg0KICAgICAgICAgICAgPGFjdGlvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmFjdGlvbi5NQUlOIiAvPg0KICAgICAgICAgICAgPGNhdGVnb3J5IGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5pbnRlbnQuY2F0ZWdvcnkuTEFVTkNIRVIiIC8+DQogICAgICAgIDwvaW50ZW50Pg0KICAgIDwvcXVlcmllcz4NCg0KICAgIDxhcHBsaWNhdGlvbg0KICAgICAgICBhbmRyb2lkOm5hbWU9Ii5RckxpYnJlQXBwbGljYXRpb24iDQogICAgICAgIGFuZHJvaWQ6YWxsb3dCYWNrdXA9ImZhbHNlIg0KICAgICAgICBhbmRyb2lkOmRhdGFFeHRyYWN0aW9uUnVsZXM9IkB4bWwvZGF0YV9leHRyYWN0aW9uX3J1bGVzIg0KICAgICAgICBhbmRyb2lkOmZ1bGxCYWNrdXBDb250ZW50PSJAeG1sL2JhY2t1cF9ydWxlcyINCiAgICAgICAgYW5kcm9pZDppY29uPSJAbWlwbWFwL2ljX2xhdW5jaGVyIg0KICAgICAgICBhbmRyb2lkOmxhYmVsPSJAc3RyaW5nL2FwcF9uYW1lIg0KICAgICAgICBhbmRyb2lkOmxvY2FsZUNvbmZpZz0iQHhtbC9sb2NhbGVzX2NvbmZpZyINCiAgICAgICAgYW5kcm9pZDpuZXR3b3JrU2VjdXJpdHlDb25maWc9IkB4bWwvbmV0d29ya19zZWN1cml0eV9jb25maWciDQogICAgICAgIGFuZHJvaWQ6cm91bmRJY29uPSJAbWlwbWFwL2ljX2xhdW5jaGVyIg0KICAgICAgICBhbmRyb2lkOnN1cHBvcnRzUnRsPSJ0cnVlIg0KICAgICAgICBhbmRyb2lkOnRoZW1lPSJAc3R5bGUvVGhlbWUuUXJMaWJyZSI+DQoNCiAgICAgICAgPGFjdGl2aXR5DQogICAgICAgICAgICBhbmRyb2lkOm5hbWU9Ii5NYWluQWN0aXZpdHkiDQogICAgICAgICAgICBhbmRyb2lkOmV4cG9ydGVkPSJ0cnVlIg0KICAgICAgICAgICAgYW5kcm9pZDpsYXVuY2hNb2RlPSJzaW5nbGVUb3AiDQogICAgICAgICAgICBhbmRyb2lkOnRoZW1lPSJAc3R5bGUvVGhlbWUuUXJMaWJyZS5TcGxhc2giPg0KICAgICAgICAgICAgPGludGVudC1maWx0ZXI+DQogICAgICAgICAgICAgICAgPGFjdGlvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmFjdGlvbi5NQUlOIiAvPg0KICAgICAgICAgICAgICAgIDxjYXRlZ29yeSBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmNhdGVnb3J5LkxBVU5DSEVSIiAvPg0KICAgICAgICAgICAgPC9pbnRlbnQtZmlsdGVyPg0KDQogICAgICAgICAgICA8IS0tDQogICAgICAgICAgICAgIFNoYXJpbmcgYW4gaW1hZ2Ugb3IgYSB0ZXh0IGNvZGUgd2l0aCBRUiBMaWJyZSBpbXBvcnRzIGl0IGludG8gdGhlDQogICAgICAgICAgICAgIFFSIHRhYi4gVGhlIGZpbHRlciBncmFudHMgbm8gc3RvcmFnZSBvciBuZXR3b3JrIGFjY2VzczogdGhlIHNoYXJlZA0KICAgICAgICAgICAgICBjb250ZW50IFVSSSBpcyByZWFkIG9uY2UgdGhyb3VnaCB0aGUgY29udGVudCByZXNvbHZlciwgYW5kIHRoZQ0KICAgICAgICAgICAgICBzeXN0ZW0gYWxyZWFkeSBnaXZlcyB0aGlzIGFwcCByZWFkIGFjY2VzcyB0byBpdC4NCiAgICAgICAgICAgIC0tPg0KICAgICAgICAgICAgPGludGVudC1maWx0ZXI+DQogICAgICAgICAgICAgICAgPGFjdGlvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmFjdGlvbi5TRU5EIiAvPg0KICAgICAgICAgICAgICAgIDxjYXRlZ29yeSBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmNhdGVnb3J5LkRFRkFVTFQiIC8+DQogICAgICAgICAgICAgICAgPGRhdGEgYW5kcm9pZDptaW1lVHlwZT0iaW1hZ2UvKiIgLz4NCiAgICAgICAgICAgIDwvaW50ZW50LWZpbHRlcj4NCiAgICAgICAgICAgIDxpbnRlbnQtZmlsdGVyPg0KICAgICAgICAgICAgICAgIDxhY3Rpb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLmludGVudC5hY3Rpb24uU0VORCIgLz4NCiAgICAgICAgICAgICAgICA8Y2F0ZWdvcnkgYW5kcm9pZDpuYW1lPSJhbmRyb2lkLmludGVudC5jYXRlZ29yeS5ERUZBVUxUIiAvPg0KICAgICAgICAgICAgICAgIDxkYXRhIGFuZHJvaWQ6bWltZVR5cGU9InRleHQvcGxhaW4iIC8+DQogICAgICAgICAgICA8L2ludGVudC1maWx0ZXI+DQogICAgICAgIDwvYWN0aXZpdHk+DQoNCiAgICAgICAgPHNlcnZpY2UNCiAgICAgICAgICAgIGFuZHJvaWQ6bmFtZT0iLnNwZWFrZXIuU3BlYWtlclNlcnZpY2UiDQogICAgICAgICAgICBhbmRyb2lkOmV4cG9ydGVkPSJmYWxzZSINCiAgICAgICAgICAgIGFuZHJvaWQ6Zm9yZWdyb3VuZFNlcnZpY2VUeXBlPSJjb25uZWN0ZWREZXZpY2V8bWVkaWFQbGF5YmFjayIgLz4NCg0KICAgICAgICA8c2VydmljZQ0KICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIuZW1haWwuRW1haWxXYXRjaFNlcnZpY2UiDQogICAgICAgICAgICBhbmRyb2lkOmV4cG9ydGVkPSJmYWxzZSINCiAgICAgICAgICAgIGFuZHJvaWQ6Zm9yZWdyb3VuZFNlcnZpY2VUeXBlPSJtZWRpYVBsYXliYWNrIiAvPg0KDQogICAgICAgIDxyZWNlaXZlcg0KICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIuZW1haWwuRW1haWxXYXRjaEJvb3RSZWNlaXZlciINCiAgICAgICAgICAgIGFuZHJvaWQ6ZXhwb3J0ZWQ9InRydWUiPg0KICAgICAgICAgICAgPGludGVudC1maWx0ZXI+DQogICAgICAgICAgICAgICAgPGFjdGlvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmFjdGlvbi5CT09UX0NPTVBMRVRFRCIgLz4NCiAgICAgICAgICAgIDwvaW50ZW50LWZpbHRlcj4NCiAgICAgICAgPC9yZWNlaXZlcj4NCg0KICAgICAgICA8c2VydmljZQ0KICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIubm90aWZpY2F0aW9ucy5RckxpYnJlTm90aWZpY2F0aW9uTGlzdGVuZXIiDQogICAgICAgICAgICBhbmRyb2lkOmV4cG9ydGVkPSJmYWxzZSINCiAgICAgICAgICAgIGFuZHJvaWQ6bGFiZWw9IkBzdHJpbmcvbGlzdGVuZXJfbGFiZWwiDQogICAgICAgICAgICBhbmRyb2lkOnBlcm1pc3Npb249ImFuZHJvaWQucGVybWlzc2lvbi5CSU5EX05PVElGSUNBVElPTl9MSVNURU5FUl9TRVJWSUNFIj4NCiAgICAgICAgICAgIDxpbnRlbnQtZmlsdGVyPg0KICAgICAgICAgICAgICAgIDxhY3Rpb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnNlcnZpY2Uubm90aWZpY2F0aW9uLk5vdGlmaWNhdGlvbkxpc3RlbmVyU2VydmljZSIgLz4NCiAgICAgICAgICAgIDwvaW50ZW50LWZpbHRlcj4NCiAgICAgICAgPC9zZXJ2aWNlPg0KDQogICAgPC9hcHBsaWNhdGlvbj4NCg0KPC9tYW5pZmVzdD4NCg==
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      INTERNET is used only by the authenticated ENVAX observation sync and
+      legacy optional email validation. Notification text never leaves the
+      device; all remote traffic is HTTPS and cleartext is disabled.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!--
+      Both roles speak and listen over Bluetooth. Android 12+ splits Bluetooth
+      into runtime permissions; older releases keep the install-time pair.
+      BLUETOOTH_SCAN is for the speaker looking for the capture service and for
+      the external display screen looking for the provisioning service, and
+      neverForLocation keeps it from implying location access. None grants
+      network access.
+
+      CAMERA belongs to the embedded QR scanner (zxing-android-embedded): the
+      merchant can scan the Bre-B code with the camera, and two phones pair by
+      scanning the capture phone's QR. The library injects this permission into
+      the merged manifest on its own, so it is declared here on purpose: a
+      permission that is written down and explained gets reviewed, one that
+      appears from a dependency does not. It grants no network access.
+    -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation"
+        tools:targetApi="s" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!--
+      The short cue that opens a recognised payment buzzes once before the
+      voice. VIBRATE is a normal permission: it is granted at install time and
+      never asks the owner, and it grants no network access.
+    -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!--
+      The foreground service keeps the voice alive while the app is closed, so
+      a locked phone still hears the capture phone or reads its own stored
+      notices. A paired speaker runs as connectedDevice because the Bluetooth
+      link is the reason to run; local announcing has no Bluetooth link and
+      runs as mediaPlayback because it is only text-to-speech. Both types are
+      declared, and each start passes only the type it needs. The fixed
+      notification is required by the platform and gains no network access.
+    -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Restores the email watch after a reboot when the owner had it on. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Needed on Android 11+ to list apps that have a launcher screen. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".QrLibreApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QrLibre">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.QrLibre.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!--
+              Sharing an image or a text code with QR Libre imports it into the
+              QR tab. The filter grants no storage or network access: the shared
+              content URI is read once through the content resolver, and the
+              system already gives this app read access to it.
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".speaker.SpeakerService"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice|mediaPlayback" />
+
+        <service
+            android:name=".email.EmailWatchService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <receiver
+            android:name=".email.EmailWatchBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".notifications.QrLibreNotificationListener"
+            android:exported="false"
+            android:label="@string/listener_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+</manifest>

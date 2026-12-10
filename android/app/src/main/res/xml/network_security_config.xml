@@ -1,1 +1,14 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjwhLS0NCiAgQ2xlYXJ0ZXh0IGlzIGRpc2FibGVkIGZvciBldmVyeSBob3N0LiBMaXRlIHVzZXMgdGhlIHBsYXRmb3JtIHN5c3RlbSB0cnVzdA0KICBhbmNob3JzIGZvciBpdHMgdXBzdHJlYW0gaW50ZWdyYXRpb247IGZ1bGwgaGFzIG5vIElOVEVSTkVUIHBlcm1pc3Npb24uDQogIENlcnRpZmljYXRlIHBpbm5pbmcgaXMgaW50ZW50aW9uYWxseSBub3QgaGFyZGNvZGVkIGJlY2F1c2UgaXQgd291bGQgYmxvY2sNCiAgbGVnaXRpbWF0ZSBjZXJ0aWZpY2F0ZSByb3RhdGlvbi4NCi0tPg0KPG5ldHdvcmstc2VjdXJpdHktY29uZmlnPg0KICAgIDxiYXNlLWNvbmZpZyBjbGVhcnRleHRUcmFmZmljUGVybWl0dGVkPSJmYWxzZSI+DQogICAgICAgIDx0cnVzdC1hbmNob3JzPg0KICAgICAgICAgICAgPGNlcnRpZmljYXRlcyBzcmM9InN5c3RlbSIgLz4NCiAgICAgICAgPC90cnVzdC1hbmNob3JzPg0KICAgIDwvYmFzZS1jb25maWc+DQo8L25ldHdvcmstc2VjdXJpdHktY29uZmlnPg0K
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cleartext is disabled for every host. Lite uses the platform system trust
+  anchors for its upstream integration; full has no INTERNET permission.
+  Certificate pinning is intentionally not hardcoded because it would block
+  legitimate certificate rotation.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

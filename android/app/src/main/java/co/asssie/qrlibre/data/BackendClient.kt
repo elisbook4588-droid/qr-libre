@@ -1,1 +1,278 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhDQoNCmltcG9ydCBjby5hc3NzaWUucXJsaWJyZS5CdWlsZENvbmZpZw0KaW1wb3J0IG9yZy5qc29uLkpTT05BcnJheQ0KaW1wb3J0IG9yZy5qc29uLkpTT05FeGNlcHRpb24NCmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0DQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbg0KaW1wb3J0IGphdmEubmV0Lkh0dHBVUkxDb25uZWN0aW9uDQppbXBvcnQgamF2YS5uZXQuVVJMDQoNCi8qKg0KICogVGhlIG9ubHkgbmV0d29yayBob3N0IHRoZSBhcHAgdGFsa3MgdG8uIEl0IGlzIGEgY29uc3RhbnQgb24gcHVycG9zZTogYQ0KICogdXNlci1zdXBwbGllZCBVUkwgd291bGQgdHVybiBhIHN0b2xlbiBkZXZpY2UgdG9rZW4gaW50byBhbiBleGZpbHRyYXRpb24gcGF0aC4NCiAqLw0KaW50ZXJuYWwgY29uc3QgdmFsIFBBSVJJTkdfQ09ERV9MRU5HVEggPSAxMA0KDQppbnRlcm5hbCBkYXRhIGNsYXNzIFBhaXJlZERldmljZSgNCiAgICB2YWwgZGV2aWNlSWQ6IFN0cmluZywNCiAgICB2YWwgbWVyY2hhbnRJZDogU3RyaW5nLA0KICAgIHZhbCB0b2tlbjogU3RyaW5nLA0KKQ0KDQovKiogT25lIG9ic2VydmF0aW9uIHJlYWQgZnJvbSB0aGUgYmFja2VuZC4gTm8gbm90aWZpY2F0aW9uIHRleHQgaXMgZXZlciBzZW50LiAqLw0KaW50ZXJuYWwgZGF0YSBjbGFzcyBFbWFpbE9ic2VydmF0aW9uKA0KICAgIHZhbCBzZXE6IExvbmcsDQogICAgdmFsIHByb3ZpZGVyOiBTdHJpbmcsDQogICAgdmFsIGFtb3VudE1pbm9yOiBMb25nLA0KICAgIHZhbCBjdXJyZW5jeTogU3RyaW5nLA0KICAgIHZhbCBvY2N1cnJlZEF0OiBTdHJpbmc/LA0KICAgIHZhbCBzdGF0dXM6IFN0cmluZywNCikNCg0KLyoqIFdoYXQgdGhlIGJhY2tlbmQgc2F5cyBhYm91dCB0aGUgY3VycmVudCByZWxlYXNlLiAqLw0KaW50ZXJuYWwgZGF0YSBjbGFzcyBBcHBWZXJzaW9uSW5mbygNCiAgICB2YWwgbWluaW11bTogU3RyaW5nLA0KICAgIHZhbCBsYXRlc3Q6IFN0cmluZywNCiAgICB2YWwgdXBkYXRlVXJsOiBTdHJpbmcsDQogICAgdmFsIG1lc3NhZ2U6IFN0cmluZywNCikNCg0KaW50ZXJuYWwgc2VhbGVkIGludGVyZmFjZSBQYWlyUmVzdWx0IHsNCiAgICBkYXRhIGNsYXNzIFN1Y2Nlc3ModmFsIGRldmljZTogUGFpcmVkRGV2aWNlKSA6IFBhaXJSZXN1bHQNCiAgICBvYmplY3QgSW52YWxpZENvZGUgOiBQYWlyUmVzdWx0DQogICAgb2JqZWN0IFVuYXZhaWxhYmxlIDogUGFpclJlc3VsdA0KfQ0KDQppbnRlcm5hbCBzZWFsZWQgaW50ZXJmYWNlIFJlcXVlc3RDb2RlUmVzdWx0IHsNCiAgICBvYmplY3QgU2VudCA6IFJlcXVlc3RDb2RlUmVzdWx0DQogICAgb2JqZWN0IEludmFsaWRFbWFpbCA6IFJlcXVlc3RDb2RlUmVzdWx0DQogICAgb2JqZWN0IERpc2FibGVkIDogUmVxdWVzdENvZGVSZXN1bHQNCiAgICBvYmplY3QgVW5hdmFpbGFibGUgOiBSZXF1ZXN0Q29kZVJlc3VsdA0KfQ0KDQppbnRlcm5hbCBzZWFsZWQgaW50ZXJmYWNlIE9ic2VydmF0aW9uc1Jlc3VsdCB7DQogICAgZGF0YSBjbGFzcyBTdWNjZXNzKHZhbCBvYnNlcnZhdGlvbnM6IExpc3Q8RW1haWxPYnNlcnZhdGlvbj4pIDogT2JzZXJ2YXRpb25zUmVzdWx0DQogICAgb2JqZWN0IFVuYXV0aG9yaXplZCA6IE9ic2VydmF0aW9uc1Jlc3VsdA0KICAgIG9iamVjdCBVbmF2YWlsYWJsZSA6IE9ic2VydmF0aW9uc1Jlc3VsdA0KfQ0KDQppbnRlcm5hbCBzZWFsZWQgaW50ZXJmYWNlIFJldm9rZVJlc3VsdCB7DQogICAgb2JqZWN0IFJldm9rZWQgOiBSZXZva2VSZXN1bHQNCiAgICBvYmplY3QgVW5hdXRob3JpemVkIDogUmV2b2tlUmVzdWx0DQogICAgb2JqZWN0IFVuYXZhaWxhYmxlIDogUmV2b2tlUmVzdWx0DQp9DQoNCmludGVybmFsIGZ1biBpc1ZhbGlkRW1haWwodmFsdWU6IFN0cmluZyk6IEJvb2xlYW4gew0KICAgIHZhbCBub3JtYWxpemVkID0gdmFsdWUudHJpbSgpDQogICAgaWYgKG5vcm1hbGl6ZWQuaXNFbXB0eSgpIHx8IG5vcm1hbGl6ZWQubGVuZ3RoID4gMjU0KSByZXR1cm4gZmFsc2UNCiAgICBpZiAobm9ybWFsaXplZC5hbnkoQ2hhcjo6aXNXaGl0ZXNwYWNlKSkgcmV0dXJuIGZhbHNlDQogICAgdmFsIGF0ID0gbm9ybWFsaXplZC5sYXN0SW5kZXhPZignQCcpDQogICAgaWYgKGF0IDw9IDAgfHwgYXQgPT0gbm9ybWFsaXplZC5sYXN0SW5kZXgpIHJldHVybiBmYWxzZQ0KICAgIHZhbCBkb21haW4gPSBub3JtYWxpemVkLnN1YnN0cmluZyhhdCArIDEpDQogICAgcmV0dXJuIGRvbWFpbi5jb250YWlucygnLicpICYmICFkb21haW4uc3RhcnRzV2l0aCgnLicpICYmICFkb21haW4uZW5kc1dpdGgoJy4nKQ0KfQ0KDQppbnRlcm5hbCBmdW4gbm9ybWFsaXplUGFpcmluZ0NvZGUoY29kZTogU3RyaW5nKTogU3RyaW5nID0gY29kZQ0KICAgIC5maWx0ZXIgeyBpdCBpbiAnMCcuLic5JyB8fCBpdCBpbiAnQScuLidaJyB8fCBpdCBpbiAnYScuLid6JyB9DQogICAgLnVwcGVyY2FzZSgpDQoNCi8qKg0KICogTWluaW1hbCByZWFkLW9ubHkgSFRUUFMgY2xpZW50LiBJdCBuZXZlciBsb2dzIHRoZSB0b2tlbiBvciB0aGUgY29kZSwgZm9sbG93cw0KICogbm8gcmVkaXJlY3RzLCBhbmQgc2VuZHMgdGhlIGNvZGUgaW4gdGhlIGJvZHkgaW5zdGVhZCBvZiB0aGUgVVJMLg0KICovDQppbnRlcm5hbCBjbGFzcyBCYWNrZW5kQ2xpZW50KA0KICAgIHByaXZhdGUgdmFsIGJhc2VVcmw6IFN0cmluZyA9IEJ1aWxkQ29uZmlnLlVQU1RSRUFNX0JBU0VfVVJMLA0KICAgIC8qKiBOZXR3b3JrIG9ic2VydmF0aW9ucyBhbmQgcGFpcmluZyByZW1haW4gYXZhaWxhYmxlIG9ubHkgdG8gdGhlIExpdGUgZWRpdGlvbi4gKi8NCiAgICBwcml2YXRlIHZhbCBhbGxvd1JlbW90ZU9wZXJhdGlvbnM6IEJvb2xlYW4gPSBCdWlsZENvbmZpZy5MSVRFLA0KKSB7DQogICAgZnVuIHBhaXIoY29kZTogU3RyaW5nLCBkZXZpY2VMYWJlbDogU3RyaW5nKTogUGFpclJlc3VsdCB7DQogICAgICAgIHZhbCBub3JtYWxpemVkID0gbm9ybWFsaXplUGFpcmluZ0NvZGUoY29kZSkNCiAgICAgICAgaWYgKG5vcm1hbGl6ZWQubGVuZ3RoICE9IFBBSVJJTkdfQ09ERV9MRU5HVEgpIHJldHVybiBQYWlyUmVzdWx0LkludmFsaWRDb2RlDQogICAgICAgIHZhbCBib2R5ID0gSlNPTk9iamVjdCgpDQogICAgICAgICAgICAucHV0KCJjb2RlIiwgbm9ybWFsaXplZCkNCiAgICAgICAgICAgIC5wdXQoImRldmljZV9sYWJlbCIsIGRldmljZUxhYmVsLnRha2UoODApKQ0KICAgICAgICAgICAgLnRvU3RyaW5nKCkNCiAgICAgICAgdmFsIHJlc3BvbnNlID0gcmVxdWVzdCgiUE9TVCIsICIvdjEvcGFpciIsIGJvZHkgPSBib2R5KQ0KICAgICAgICBpZiAocmVzcG9uc2UuY29kZSBpbiBzZXRPZig0MDAsIDQwMSwgNDIyKSkgcmV0dXJuIFBhaXJSZXN1bHQuSW52YWxpZENvZGUNCiAgICAgICAgaWYgKHJlc3BvbnNlLmNvZGUgIT0gMjAxKSByZXR1cm4gUGFpclJlc3VsdC5VbmF2YWlsYWJsZQ0KICAgICAgICByZXR1cm4gcGFyc2VEZXZpY2UocmVzcG9uc2UuYm9keSkNCiAgICB9DQoNCiAgICBmdW4gcmVxdWVzdFBhaXJpbmdDb2RlKGVtYWlsOiBTdHJpbmcpOiBSZXF1ZXN0Q29kZVJlc3VsdCB7DQogICAgICAgIHZhbCBub3JtYWxpemVkID0gZW1haWwudHJpbSgpLmxvd2VyY2FzZSgpDQogICAgICAgIGlmICghaXNWYWxpZEVtYWlsKG5vcm1hbGl6ZWQpKSB7DQogICAgICAgICAgICByZXR1cm4gUmVxdWVzdENvZGVSZXN1bHQuSW52YWxpZEVtYWlsDQogICAgICAgIH0NCiAgICAgICAgdmFsIGJvZHkgPSBKU09OT2JqZWN0KCkucHV0KCJlbWFpbCIsIG5vcm1hbGl6ZWQpLnRvU3RyaW5nKCkNCiAgICAgICAgdmFsIHJlc3BvbnNlID0gcmVxdWVzdCgiUE9TVCIsICIvdjEvcGFpci9zdGFydCIsIGJvZHkgPSBib2R5KQ0KICAgICAgICByZXR1cm4gd2hlbiAocmVzcG9uc2UuY29kZSkgew0KICAgICAgICAgICAgMjAyIC0+IFJlcXVlc3RDb2RlUmVzdWx0LlNlbnQNCiAgICAgICAgICAgIDUwMyAtPiBSZXF1ZXN0Q29kZVJlc3VsdC5EaXNhYmxlZA0KICAgICAgICAgICAgZWxzZSAtPiBSZXF1ZXN0Q29kZVJlc3VsdC5VbmF2YWlsYWJsZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZnVuIHZlcmlmeVBhaXJpbmdDb2RlKGVtYWlsOiBTdHJpbmcsIGNvZGU6IFN0cmluZywgZGV2aWNlTGFiZWw6IFN0cmluZyk6IFBhaXJSZXN1bHQgew0KICAgICAgICB2YWwgbm9ybWFsaXplZEVtYWlsID0gZW1haWwudHJpbSgpLmxvd2VyY2FzZSgpDQogICAgICAgIHZhbCBub3JtYWxpemVkQ29kZSA9IGNvZGUudHJpbSgpDQogICAgICAgIGlmICghaXNWYWxpZEVtYWlsKG5vcm1hbGl6ZWRFbWFpbCkgfHwNCiAgICAgICAgICAgIG5vcm1hbGl6ZWRDb2RlLmxlbmd0aCAhPSA2IHx8DQogICAgICAgICAgICAhbm9ybWFsaXplZENvZGUuYWxsIHsgaXQgaW4gJzAnLi4nOScgfQ0KICAgICAgICApIHsNCiAgICAgICAgICAgIHJldHVybiBQYWlyUmVzdWx0LkludmFsaWRDb2RlDQogICAgICAgIH0NCiAgICAgICAgdmFsIGJvZHkgPSBKU09OT2JqZWN0KCkNCiAgICAgICAgICAgIC5wdXQoImVtYWlsIiwgbm9ybWFsaXplZEVtYWlsKQ0KICAgICAgICAgICAgLnB1dCgiY29kZSIsIG5vcm1hbGl6ZWRDb2RlKQ0KICAgICAgICAgICAgLnB1dCgiZGV2aWNlX2xhYmVsIiwgZGV2aWNlTGFiZWwudGFrZSg4MCkpDQogICAgICAgICAgICAudG9TdHJpbmcoKQ0KICAgICAgICB2YWwgcmVzcG9uc2UgPSByZXF1ZXN0KCJQT1NUIiwgIi92MS9wYWlyL3ZlcmlmeSIsIGJvZHkgPSBib2R5KQ0KICAgICAgICBpZiAocmVzcG9uc2UuY29kZSBpbiBzZXRPZig0MDAsIDQwMSwgNDIyKSkgcmV0dXJuIFBhaXJSZXN1bHQuSW52YWxpZENvZGUNCiAgICAgICAgaWYgKHJlc3BvbnNlLmNvZGUgIT0gMjAxKSByZXR1cm4gUGFpclJlc3VsdC5VbmF2YWlsYWJsZQ0KICAgICAgICByZXR1cm4gcGFyc2VEZXZpY2UocmVzcG9uc2UuYm9keSkNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBwYXJzZURldmljZShib2R5OiBTdHJpbmcpOiBQYWlyUmVzdWx0ID0gdHJ5IHsNCiAgICAgICAgdmFsIGpzb24gPSBKU09OT2JqZWN0KGJvZHkpDQogICAgICAgIHZhbCBkZXZpY2VJZCA9IGpzb24uc3RyaW5nKCJkZXZpY2VfaWQiKQ0KICAgICAgICB2YWwgbWVyY2hhbnRJZCA9IGpzb24uc3RyaW5nKCJtZXJjaGFudF9pZCIpDQogICAgICAgIHZhbCB0b2tlbiA9IGpzb24uc3RyaW5nKCJ0b2tlbiIpDQogICAgICAgIGlmICghREVWSUNFX0lELm1hdGNoZXMoZGV2aWNlSWQpIHx8IG1lcmNoYW50SWQuaXNFbXB0eSgpIHx8IHRva2VuLmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgUGFpclJlc3VsdC5VbmF2YWlsYWJsZQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgUGFpclJlc3VsdC5TdWNjZXNzKFBhaXJlZERldmljZShkZXZpY2VJZCwgbWVyY2hhbnRJZCwgdG9rZW4pKQ0KICAgICAgICB9DQogICAgfSBjYXRjaCAoXzogSlNPTkV4Y2VwdGlvbikgew0KICAgICAgICBQYWlyUmVzdWx0LlVuYXZhaWxhYmxlDQogICAgfQ0KDQogICAgZnVuIG9ic2VydmF0aW9ucyh0b2tlbjogU3RyaW5nLCBzaW5jZTogTG9uZywgbGltaXQ6IEludCA9IDEwMCk6IE9ic2VydmF0aW9uc1Jlc3VsdCB7DQogICAgICAgIHZhbCBwYXRoID0gIi92MS9vYnNlcnZhdGlvbnM/c2luY2U9JHtzaW5jZS5jb2VyY2VBdExlYXN0KDApfSZsaW1pdD0ke2xpbWl0LmNvZXJjZUluKDEsIDUwMCl9Ig0KICAgICAgICB2YWwgcmVzcG9uc2UgPSByZXF1ZXN0KCJHRVQiLCBwYXRoLCB0b2tlbiA9IHRva2VuKQ0KICAgICAgICBpZiAocmVzcG9uc2UuY29kZSA9PSA0MDEpIHJldHVybiBPYnNlcnZhdGlvbnNSZXN1bHQuVW5hdXRob3JpemVkDQogICAgICAgIGlmIChyZXNwb25zZS5jb2RlICE9IDIwMCkgcmV0dXJuIE9ic2VydmF0aW9uc1Jlc3VsdC5VbmF2YWlsYWJsZQ0KICAgICAgICByZXR1cm4gdHJ5IHsNCiAgICAgICAgICAgIHZhbCBhcnJheSA9IEpTT05BcnJheShyZXNwb25zZS5ib2R5KQ0KICAgICAgICAgICAgdmFsIG9ic2VydmF0aW9ucyA9IGJ1aWxkTGlzdCB7DQogICAgICAgICAgICAgICAgZm9yIChpbmRleCBpbiAwIHVudGlsIGFycmF5Lmxlbmd0aCgpKSB7DQogICAgICAgICAgICAgICAgICAgIHZhbCBpdGVtID0gYXJyYXkuZ2V0SlNPTk9iamVjdChpbmRleCkNCiAgICAgICAgICAgICAgICAgICAgdmFsIHNlcSA9IGl0ZW0ub3B0TG9uZygic2VxIiwgMCkNCiAgICAgICAgICAgICAgICAgICAgdmFsIHByb3ZpZGVyID0gaXRlbS5vcHRTdHJpbmcoInByb3ZpZGVyIikNCiAgICAgICAgICAgICAgICAgICAgaWYgKHNlcSA8PSAwIHx8IHByb3ZpZGVyLmlzQmxhbmsoKSkgY29udGludWUNCiAgICAgICAgICAgICAgICAgICAgYWRkKA0KICAgICAgICAgICAgICAgICAgICAgICAgRW1haWxPYnNlcnZhdGlvbigNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZXEgPSBzZXEsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJvdmlkZXIgPSBwcm92aWRlciwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbW91bnRNaW5vciA9IGl0ZW0ub3B0TG9uZygiYW1vdW50X21pbm9yIiwgMCksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVuY3kgPSBpdGVtLm9wdFN0cmluZygiY3VycmVuY3kiKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvY2N1cnJlZEF0ID0gaWYgKGl0ZW0uaXNOdWxsKCJvY2N1cnJlZF9hdCIpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG51bGwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdGVtLm9wdFN0cmluZygib2NjdXJyZWRfYXQiKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RhdHVzID0gaXRlbS5vcHRTdHJpbmcoInN0YXR1cyIpLA0KICAgICAgICAgICAgICAgICAgICAgICAgKSwNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIE9ic2VydmF0aW9uc1Jlc3VsdC5TdWNjZXNzKG9ic2VydmF0aW9ucykNCiAgICAgICAgfSBjYXRjaCAoXzogSlNPTkV4Y2VwdGlvbikgew0KICAgICAgICAgICAgT2JzZXJ2YXRpb25zUmVzdWx0LlVuYXZhaWxhYmxlDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gVGhlIHB1YmxpYyByZWxlYXNlIHBvbGljeTogbWluaW11bSwgbGF0ZXN0LCB1cGRhdGUgVVJMIGFuZCBtZXNzYWdlLg0KICAgIC8vLyBBIGZhaWxlZCByZXF1ZXN0IHJldHVybnMgbnVsbCBzbyBhbiBvZmZsaW5lIGFwcCBzaW1wbHkga2VlcHMgd29ya2luZy4NCiAgICBmdW4gYXBwVmVyc2lvbigpOiBBcHBWZXJzaW9uSW5mbz8gew0KICAgICAgICB2YWwgcmVzcG9uc2UgPSByZXF1ZXN0KCJHRVQiLCAiL3YxL2FwcC92ZXJzaW9uIikNCiAgICAgICAgaWYgKHJlc3BvbnNlLmNvZGUgIT0gMjAwKSByZXR1cm4gbnVsbA0KICAgICAgICByZXR1cm4gdHJ5IHsNCiAgICAgICAgICAgIHZhbCBpdGVtID0gSlNPTk9iamVjdChyZXNwb25zZS5ib2R5KQ0KICAgICAgICAgICAgQXBwVmVyc2lvbkluZm8oDQogICAgICAgICAgICAgICAgbWluaW11bSA9IGl0ZW0uc3RyaW5nKCJtaW5pbXVtX3ZlcnNpb24iKSwNCiAgICAgICAgICAgICAgICBsYXRlc3QgPSBpdGVtLnN0cmluZygibGF0ZXN0X3ZlcnNpb24iKSwNCiAgICAgICAgICAgICAgICB1cGRhdGVVcmwgPSBpdGVtLnN0cmluZygidXBkYXRlX3VybCIpLA0KICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBpdGVtLnN0cmluZygibWVzc2FnZSIpLA0KICAgICAgICAgICAgKQ0KICAgICAgICB9IGNhdGNoIChfOiBKU09ORXhjZXB0aW9uKSB7DQogICAgICAgICAgICBudWxsDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gVGhlIG1lcmNoYW50J3Mgb3duIGZvcndhcmRpbmcgYWRkcmVzcywgc2hvd24gaW4gdGhlIGFwcC4gSXQgaXMgYQ0KICAgIC8vLyBjcmVkZW50aWFsLCBzbyBpdCBpcyBvbmx5IHJlcXVlc3RlZCB3aXRoIGEgcGFpcmVkIHRva2VuLg0KICAgIGZ1biBpbmdlc3RBZGRyZXNzKHRva2VuOiBTdHJpbmcpOiBTdHJpbmc/IHsNCiAgICAgICAgdmFsIHJlc3BvbnNlID0gcmVxdWVzdCgiR0VUIiwgIi92MS9tZS9pbmdlc3QiLCB0b2tlbiA9IHRva2VuKQ0KICAgICAgICBpZiAocmVzcG9uc2UuY29kZSAhPSAyMDApIHJldHVybiBudWxsDQogICAgICAgIHJldHVybiB0cnkgew0KICAgICAgICAgICAgSlNPTk9iamVjdChyZXNwb25zZS5ib2R5KS5vcHRTdHJpbmcoImFkZHJlc3MiKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQ0KICAgICAgICB9IGNhdGNoIChfOiBKU09ORXhjZXB0aW9uKSB7DQogICAgICAgICAgICBudWxsDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW4gcmV2b2tlKHRva2VuOiBTdHJpbmcsIGRldmljZUlkOiBTdHJpbmcpOiBSZXZva2VSZXN1bHQgew0KICAgICAgICBpZiAoIURFVklDRV9JRC5tYXRjaGVzKGRldmljZUlkKSkgcmV0dXJuIFJldm9rZVJlc3VsdC5VbmF2YWlsYWJsZQ0KICAgICAgICB2YWwgcmVzcG9uc2UgPSByZXF1ZXN0KCJERUxFVEUiLCAiL3YxL2RldmljZXMvJGRldmljZUlkIiwgdG9rZW4gPSB0b2tlbikNCiAgICAgICAgcmV0dXJuIHdoZW4gKHJlc3BvbnNlLmNvZGUpIHsNCiAgICAgICAgICAgIDIwNCAtPiBSZXZva2VSZXN1bHQuUmV2b2tlZA0KICAgICAgICAgICAgNDAxIC0+IFJldm9rZVJlc3VsdC5VbmF1dGhvcml6ZWQNCiAgICAgICAgICAgIGVsc2UgLT4gUmV2b2tlUmVzdWx0LlVuYXZhaWxhYmxlDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biByZXF1ZXN0KA0KICAgICAgICBtZXRob2Q6IFN0cmluZywNCiAgICAgICAgcGF0aDogU3RyaW5nLA0KICAgICAgICB0b2tlbjogU3RyaW5nPyA9IG51bGwsDQogICAgICAgIGJvZHk6IFN0cmluZz8gPSBudWxsLA0KICAgICk6IFJlc3BvbnNlIHsNCiAgICAgICAgLy8gS2VlcCB0aGlzIGF0IHRoZSBzaW5nbGUgdHJhbnNwb3J0IGJvdW5kYXJ5OiBldmVyeSBpbmhlcml0ZWQgZW5kcG9pbnQNCiAgICAgICAgLy8gKHBhaXJpbmcsIGVtYWlsIG9ic2VydmF0aW9ucywgcmV2b2NhdGlvbiBhbmQgdXBkYXRlIHBvbGljeSkgaXMgZGVuaWVkDQogICAgICAgIC8vIGJ5IGRlZmF1bHQgaW4gRU5WQVggUGF5LCBldmVuIGlmIGEgY2FsbGVyIGJ5cGFzc2VzIHRoZSBVSS4NCiAgICAgICAgaWYgKCFhbGxvd1JlbW90ZU9wZXJhdGlvbnMpIHJldHVybiBSZXNwb25zZSgtMSwgIiIpDQogICAgICAgIHZhciBjb25uZWN0aW9uOiBIdHRwVVJMQ29ubmVjdGlvbj8gPSBudWxsDQogICAgICAgIHJldHVybiB0cnkgew0KICAgICAgICAgICAgY29ubmVjdGlvbiA9IFVSTChiYXNlVXJsLnRyaW1FbmQoJy8nKSArIHBhdGgpLm9wZW5Db25uZWN0aW9uKCkgYXMgSHR0cFVSTENvbm5lY3Rpb24NCiAgICAgICAgICAgIGNvbm5lY3Rpb24ucmVxdWVzdE1ldGhvZCA9IG1ldGhvZA0KICAgICAgICAgICAgY29ubmVjdGlvbi5jb25uZWN0VGltZW91dCA9IDEwXzAwMA0KICAgICAgICAgICAgY29ubmVjdGlvbi5yZWFkVGltZW91dCA9IDEwXzAwMA0KICAgICAgICAgICAgY29ubmVjdGlvbi5pbnN0YW5jZUZvbGxvd1JlZGlyZWN0cyA9IGZhbHNlDQogICAgICAgICAgICBjb25uZWN0aW9uLnVzZUNhY2hlcyA9IGZhbHNlDQogICAgICAgICAgICBjb25uZWN0aW9uLnNldFJlcXVlc3RQcm9wZXJ0eSgiQWNjZXB0IiwgImFwcGxpY2F0aW9uL2pzb24iKQ0KICAgICAgICAgICAgLy8gVGhlIGJhY2tlbmQgY2FuIGZvcmNlIGFuIHVwZGF0ZSBieSByZWplY3Rpbmcgb2xkIHZlcnNpb25zLg0KICAgICAgICAgICAgY29ubmVjdGlvbi5zZXRSZXF1ZXN0UHJvcGVydHkoIlgtQXBwLVZlcnNpb24iLCBCdWlsZENvbmZpZy5WRVJTSU9OX05BTUUpDQogICAgICAgICAgICBpZiAodG9rZW4gIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24uc2V0UmVxdWVzdFByb3BlcnR5KCJBdXRob3JpemF0aW9uIiwgIkJlYXJlciAkdG9rZW4iKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgKGJvZHkgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24uZG9PdXRwdXQgPSB0cnVlDQogICAgICAgICAgICAgICAgY29ubmVjdGlvbi5zZXRSZXF1ZXN0UHJvcGVydHkoDQogICAgICAgICAgICAgICAgICAgICJDb250ZW50LVR5cGUiLA0KICAgICAgICAgICAgICAgICAgICAiYXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOCIsDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24ub3V0cHV0U3RyZWFtLnVzZSB7IGl0LndyaXRlKGJvZHkudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKSB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICB2YWwgY29kZSA9IGNvbm5lY3Rpb24ucmVzcG9uc2VDb2RlDQogICAgICAgICAgICB2YWwgc3RyZWFtID0gaWYgKGNvZGUgaW4gMjAwLi4yOTkpIGNvbm5lY3Rpb24uaW5wdXRTdHJlYW0gZWxzZSBjb25uZWN0aW9uLmVycm9yU3RyZWFtDQogICAgICAgICAgICB2YWwgdGV4dCA9IHN0cmVhbT8uYnVmZmVyZWRSZWFkZXIoQ2hhcnNldHMuVVRGXzgpPy51c2UgeyBpdC5yZWFkVGV4dCgpIH0ub3JFbXB0eSgpDQogICAgICAgICAgICBSZXNwb25zZShjb2RlLCB0ZXh0KQ0KICAgICAgICB9IGNhdGNoIChfOiBJT0V4Y2VwdGlvbikgew0KICAgICAgICAgICAgUmVzcG9uc2UoLTEsICIiKQ0KICAgICAgICB9IGNhdGNoIChfOiBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIFJlc3BvbnNlKC0xLCAiIikNCiAgICAgICAgfSBmaW5hbGx5IHsNCiAgICAgICAgICAgIGNvbm5lY3Rpb24/LmRpc2Nvbm5lY3QoKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIFJlc3BvbnNlKHZhbCBjb2RlOiBJbnQsIHZhbCBib2R5OiBTdHJpbmcpDQoNCiAgICBwcml2YXRlIGZ1biBKU09OT2JqZWN0LnN0cmluZyhuYW1lOiBTdHJpbmcpOiBTdHJpbmcgPQ0KICAgICAgICBpZiAoaXNOdWxsKG5hbWUpKSAiIiBlbHNlIG9wdFN0cmluZyhuYW1lKQ0KDQogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsNCiAgICAgICAgdmFsIERFVklDRV9JRCA9IFJlZ2V4KCIiIlswLTlhLWZBLUYtXXszNn0iIiIpDQogICAgfQ0KfQ0K
+package co.asssie.qrlibre.data
+
+import co.asssie.qrlibre.BuildConfig
+import org.json.JSONArray
+import org.json.JSONException
+import org.json.JSONObject
+import java.io.IOException
+import java.net.HttpURLConnection
+import java.net.URL
+
+/**
+ * The only network host the app talks to. It is a constant on purpose: a
+ * user-supplied URL would turn a stolen device token into an exfiltration path.
+ */
+internal const val PAIRING_CODE_LENGTH = 10
+
+internal data class PairedDevice(
+    val deviceId: String,
+    val merchantId: String,
+    val token: String,
+)
+
+/** One observation read from the backend. No notification text is ever sent. */
+internal data class EmailObservation(
+    val seq: Long,
+    val provider: String,
+    val amountMinor: Long,
+    val currency: String,
+    val occurredAt: String?,
+    val status: String,
+)
+
+/** What the backend says about the current release. */
+internal data class AppVersionInfo(
+    val minimum: String,
+    val latest: String,
+    val updateUrl: String,
+    val message: String,
+)
+
+internal sealed interface PairResult {
+    data class Success(val device: PairedDevice) : PairResult
+    object InvalidCode : PairResult
+    object Unavailable : PairResult
+}
+
+internal sealed interface RequestCodeResult {
+    object Sent : RequestCodeResult
+    object InvalidEmail : RequestCodeResult
+    object Disabled : RequestCodeResult
+    object Unavailable : RequestCodeResult
+}
+
+internal sealed interface ObservationsResult {
+    data class Success(val observations: List<EmailObservation>) : ObservationsResult
+    object Unauthorized : ObservationsResult
+    object Unavailable : ObservationsResult
+}
+
+internal sealed interface RevokeResult {
+    object Revoked : RevokeResult
+    object Unauthorized : RevokeResult
+    object Unavailable : RevokeResult
+}
+
+internal fun isValidEmail(value: String): Boolean {
+    val normalized = value.trim()
+    if (normalized.isEmpty() || normalized.length > 254) return false
+    if (normalized.any(Char::isWhitespace)) return false
+    val at = normalized.lastIndexOf('@')
+    if (at <= 0 || at == normalized.lastIndex) return false
+    val domain = normalized.substring(at + 1)
+    return domain.contains('.') && !domain.startsWith('.') && !domain.endsWith('.')
+}
+
+internal fun normalizePairingCode(code: String): String = code
+    .filter { it in '0'..'9' || it in 'A'..'Z' || it in 'a'..'z' }
+    .uppercase()
+
+/**
+ * Minimal read-only HTTPS client. It never logs the token or the code, follows
+ * no redirects, and sends the code in the body instead of the URL.
+ */
+internal class BackendClient(
+    private val baseUrl: String = BuildConfig.UPSTREAM_BASE_URL,
+    /** Network observations and pairing remain available only to the Lite edition. */
+    private val allowRemoteOperations: Boolean = BuildConfig.LITE,
+) {
+    fun pair(code: String, deviceLabel: String): PairResult {
+        val normalized = normalizePairingCode(code)
+        if (normalized.length != PAIRING_CODE_LENGTH) return PairResult.InvalidCode
+        val body = JSONObject()
+            .put("code", normalized)
+            .put("device_label", deviceLabel.take(80))
+            .toString()
+        val response = request("POST", "/v1/pair", body = body)
+        if (response.code in setOf(400, 401, 422)) return PairResult.InvalidCode
+        if (response.code != 201) return PairResult.Unavailable
+        return parseDevice(response.body)
+    }
+
+    fun requestPairingCode(email: String): RequestCodeResult {
+        val normalized = email.trim().lowercase()
+        if (!isValidEmail(normalized)) {
+            return RequestCodeResult.InvalidEmail
+        }
+        val body = JSONObject().put("email", normalized).toString()
+        val response = request("POST", "/v1/pair/start", body = body)
+        return when (response.code) {
+            202 -> RequestCodeResult.Sent
+            503 -> RequestCodeResult.Disabled
+            else -> RequestCodeResult.Unavailable
+        }
+    }
+
+    fun verifyPairingCode(email: String, code: String, deviceLabel: String): PairResult {
+        val normalizedEmail = email.trim().lowercase()
+        val normalizedCode = code.trim()
+        if (!isValidEmail(normalizedEmail) ||
+            normalizedCode.length != 6 ||
+            !normalizedCode.all { it in '0'..'9' }
+        ) {
+            return PairResult.InvalidCode
+        }
+        val body = JSONObject()
+            .put("email", normalizedEmail)
+            .put("code", normalizedCode)
+            .put("device_label", deviceLabel.take(80))
+            .toString()
+        val response = request("POST", "/v1/pair/verify", body = body)
+        if (response.code in setOf(400, 401, 422)) return PairResult.InvalidCode
+        if (response.code != 201) return PairResult.Unavailable
+        return parseDevice(response.body)
+    }
+
+    private fun parseDevice(body: String): PairResult = try {
+        val json = JSONObject(body)
+        val deviceId = json.string("device_id")
+        val merchantId = json.string("merchant_id")
+        val token = json.string("token")
+        if (!DEVICE_ID.matches(deviceId) || merchantId.isEmpty() || token.isEmpty()) {
+            PairResult.Unavailable
+        } else {
+            PairResult.Success(PairedDevice(deviceId, merchantId, token))
+        }
+    } catch (_: JSONException) {
+        PairResult.Unavailable
+    }
+
+    fun observations(token: String, since: Long, limit: Int = 100): ObservationsResult {
+        val path = "/v1/observations?since=${since.coerceAtLeast(0)}&limit=${limit.coerceIn(1, 500)}"
+        val response = request("GET", path, token = token)
+        if (response.code == 401) return ObservationsResult.Unauthorized
+        if (response.code != 200) return ObservationsResult.Unavailable
+        return try {
+            val array = JSONArray(response.body)
+            val observations = buildList {
+                for (index in 0 until array.length()) {
+                    val item = array.getJSONObject(index)
+                    val seq = item.optLong("seq", 0)
+                    val provider = item.optString("provider")
+                    if (seq <= 0 || provider.isBlank()) continue
+                    add(
+                        EmailObservation(
+                            seq = seq,
+                            provider = provider,
+                            amountMinor = item.optLong("amount_minor", 0),
+                            currency = item.optString("currency"),
+                            occurredAt = if (item.isNull("occurred_at")) {
+                                null
+                            } else {
+                                item.optString("occurred_at").takeIf { it.isNotBlank() }
+                            },
+                            status = item.optString("status"),
+                        ),
+                    )
+                }
+            }
+            ObservationsResult.Success(observations)
+        } catch (_: JSONException) {
+            ObservationsResult.Unavailable
+        }
+    }
+
+    /// The public release policy: minimum, latest, update URL and message.
+    /// A failed request returns null so an offline app simply keeps working.
+    fun appVersion(): AppVersionInfo? {
+        val response = request("GET", "/v1/app/version")
+        if (response.code != 200) return null
+        return try {
+            val item = JSONObject(response.body)
+            AppVersionInfo(
+                minimum = item.string("minimum_version"),
+                latest = item.string("latest_version"),
+                updateUrl = item.string("update_url"),
+                message = item.string("message"),
+            )
+        } catch (_: JSONException) {
+            null
+        }
+    }
+
+    /// The merchant's own forwarding address, shown in the app. It is a
+    /// credential, so it is only requested with a paired token.
+    fun ingestAddress(token: String): String? {
+        val response = request("GET", "/v1/me/ingest", token = token)
+        if (response.code != 200) return null
+        return try {
+            JSONObject(response.body).optString("address").takeIf { it.isNotBlank() }
+        } catch (_: JSONException) {
+            null
+        }
+    }
+
+    fun revoke(token: String, deviceId: String): RevokeResult {
+        if (!DEVICE_ID.matches(deviceId)) return RevokeResult.Unavailable
+        val response = request("DELETE", "/v1/devices/$deviceId", token = token)
+        return when (response.code) {
+            204 -> RevokeResult.Revoked
+            401 -> RevokeResult.Unauthorized
+            else -> RevokeResult.Unavailable
+        }
+    }
+
+    private fun request(
+        method: String,
+        path: String,
+        token: String? = null,
+        body: String? = null,
+    ): Response {
+        // Keep this at the single transport boundary: every inherited endpoint
+        // (pairing, email observations, revocation and update policy) is denied
+        // by default in ENVAX Pay, even if a caller bypasses the UI.
+        if (!allowRemoteOperations) return Response(-1, "")
+        var connection: HttpURLConnection? = null
+        return try {
+            connection = URL(baseUrl.trimEnd('/') + path).openConnection() as HttpURLConnection
+            connection.requestMethod = method
+            connection.connectTimeout = 10_000
+            connection.readTimeout = 10_000
+            connection.instanceFollowRedirects = false
+            connection.useCaches = false
+            connection.setRequestProperty("Accept", "application/json")
+            // The backend can force an update by rejecting old versions.
+            connection.setRequestProperty("X-App-Version", BuildConfig.VERSION_NAME)
+            if (token != null) {
+                connection.setRequestProperty("Authorization", "Bearer $token")
+            }
+            if (body != null) {
+                connection.doOutput = true
+                connection.setRequestProperty(
+                    "Content-Type",
+                    "application/json; charset=utf-8",
+                )
+                connection.outputStream.use { it.write(body.toByteArray(Charsets.UTF_8)) }
+            }
+            val code = connection.responseCode
+            val stream = if (code in 200..299) connection.inputStream else connection.errorStream
+            val text = stream?.bufferedReader(Charsets.UTF_8)?.use { it.readText() }.orEmpty()
+            Response(code, text)
+        } catch (_: IOException) {
+            Response(-1, "")
+        } catch (_: IllegalArgumentException) {
+            Response(-1, "")
+        } finally {
+            connection?.disconnect()
+        }
+    }
+
+    private data class Response(val code: Int, val body: String)
+
+    private fun JSONObject.string(name: String): String =
+        if (isNull(name)) "" else optString(name)
+
+    private companion object {
+        val DEVICE_ID = Regex("""[0-9a-fA-F-]{36}""")
+    }
+}

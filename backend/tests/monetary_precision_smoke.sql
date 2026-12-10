@@ -1,1 +1,83 @@
-LS0gRGlzcG9zYWJsZSBsb2NhbCBTdXBhYmFzZSBkYXRhYmFzZSBvbmx5LiBOZXZlciB1c2UgcHJvZHVjdGlvbiBmaW5hbmNpYWwgZGF0YS4KXHNldCBPTl9FUlJPUl9TVE9QIG9uCmJlZ2luOwpzZWxlY3Qgc2V0X2NvbmZpZygncmVxdWVzdC5qd3QuY2xhaW0uc3ViJywgOidvd25lcl9pZCcsIHRydWUpOwpzZXQgbG9jYWwgcm9sZSBhdXRoZW50aWNhdGVkOwpkbyAkJApkZWNsYXJlCiB3IHV1aWQ7IGNhc2hfYWNjb3VudCB1dWlkOyBleHBlbnNlX2NhdGVnb3J5IHV1aWQ7IHBheWFibGUgdXVpZDsgcGF5bWVudF9pZCB1dWlkOyBkZXBvc2l0X2lkIHV1aWQ7CiB2X2J1ZGdldF9pZCB1dWlkOyB2X3NjaGVkdWxlX2lkIHV1aWQ7IHJvd19qc29uIGpzb25iOyBodWdlIGNvbnN0YW50IHRleHQ6PSc5MDA3MTk5MjU0NzQwOTkzJzsKIG1vbnRoX3N0YXJ0IGRhdGU6PWRhdGVfdHJ1bmMoJ21vbnRoJywobm93KCkgYXQgdGltZSB6b25lICdBbWVyaWNhL0JvZ290YScpKTo6ZGF0ZTsKYmVnaW4KIHc6PXB1YmxpYy5lbnZheF9jcmVhdGVfd29ya3NwYWNlKCdNb25ldGFyeSBwcmVjaXNpb24gc21va2UnLCdidXNpbmVzcycpOwogY2FzaF9hY2NvdW50Oj1wdWJsaWMuZW52YXhfY3JlYXRlX2FjY291bnQodywnUHJlY2lzaW9uIGNhc2gnLCdjYXNoJyk7CiBwZXJmb3JtIHB1YmxpYy5lbnZheF9yZWNvcmRfb3BlbmluZ19iYWxhbmNlKHcsY2FzaF9hY2NvdW50LDkwMDcxOTkyNTQ3NDA5OTEsJ0NPUCcsbm93KCktaW50ZXJ2YWwgJzEgZGF5JyxnZW5fcmFuZG9tX3V1aWQoKSk7CiBleHBlbnNlX2NhdGVnb3J5Oj1wdWJsaWMuZW52YXhfY3JlYXRlX2NhdGVnb3J5KHcsJ1ByZWNpc2lvbiBleHBlbnNlJywnZXhwZW5zZScsZ2VuX3JhbmRvbV91dWlkKCkpOwogcGF5YWJsZTo9cHVibGljLmVudmF4X2NyZWF0ZV9vYmxpZ2F0aW9uKHcsJ3B1cmNoYXNlJywnY3JlZGl0JywncGF5YWJsZScsOTAwNzE5OTI1NDc0MDk5MywnQ09QJyxjdXJyZW50X2RhdGUrMTAsCiAgJ1BSRUNJU0lPTi1BUCcsZ2VuX3JhbmRvbV91dWlkKCksZXhwZW5zZV9jYXRlZ29yeSk7CiBwYXltZW50X2lkOj1wdWJsaWMuZW52YXhfcmVjb3JkX3BheW1lbnQodyxjYXNoX2FjY291bnQsJ291dCcsJ2Nhc2gnLDIsJ0NPUCcsbm93KCksZ2VuX3JhbmRvbV91dWlkKCksCiAganNvbmJfYnVpbGRfYXJyYXkoanNvbmJfYnVpbGRfb2JqZWN0KCdvYmxpZ2F0aW9uX2lkJyxwYXlhYmxlLCdhbW91bnRfbWlub3InLDIpKSxleHBlbnNlX2NhdGVnb3J5KTsKIGRlcG9zaXRfaWQ6PXB1YmxpYy5lbnZheF9yZWNvcmRfcGF5bWVudCh3LGNhc2hfYWNjb3VudCwnaW4nLCdjYXNoJyw0LCdDT1AnLG5vdygpLGdlbl9yYW5kb21fdXVpZCgpLCdbXScpOwogdl9idWRnZXRfaWQ6PXB1YmxpYy5lbnZheF9jcmVhdGVfYnVkZ2V0KHcsZXhwZW5zZV9jYXRlZ29yeSxtb250aF9zdGFydCw5MDA3MTk5MjU0NzQwOTkzLCdDT1AnLGdlbl9yYW5kb21fdXVpZCgpKTsKIHZfc2NoZWR1bGVfaWQ6PXB1YmxpYy5lbnZheF9jcmVhdGVfaW5zdGFsbG1lbnRfc2NoZWR1bGUodyxwYXlhYmxlLAogIGpzb25iX2J1aWxkX2FycmF5KGpzb25iX2J1aWxkX29iamVjdCgnZHVlX2RhdGUnLChjdXJyZW50X2RhdGUrNSk6OnRleHQsJ2Ftb3VudF9taW5vcicsOTAwNzE5OTI1NDc0MDk5MykpLGdlbl9yYW5kb21fdXVpZCgpKTsKCiBzZWxlY3QgdG9fanNvbmIoYikgaW50byByb3dfanNvbiBmcm9tIHB1YmxpYy5lbnZheF9saXN0X2FjY291bnRfYmFsYW5jZXModykgYiB3aGVyZSBiLmFjY291bnRfaWQ9Y2FzaF9hY2NvdW50OwogaWYgcm93X2pzb24tPj4nYmFsYW5jZV9taW5vcicgaXMgZGlzdGluY3QgZnJvbSBodWdlIHRoZW4KICByYWlzZSBleGNlcHRpb24gJ0FHR1JFR0FURURfQUNDT1VOVF9CQUxBTkNFX05PVF9FWEFDVF9URVhUOiAlJyxyb3dfanNvbi0+PidiYWxhbmNlX21pbm9yJzsKIGVuZCBpZjsKIGlmIGpzb25iX3R5cGVvZihyb3dfanNvbi0+J29wZW5pbmdfbWlub3InKSBpcyBkaXN0aW5jdCBmcm9tICdzdHJpbmcnCiAgb3IganNvbmJfdHlwZW9mKHJvd19qc29uLT4nYmFsYW5jZV9taW5vcicpIGlzIGRpc3RpbmN0IGZyb20gJ3N0cmluZycgdGhlbgogIHJhaXNlIGV4Y2VwdGlvbiAnQUNDT1VOVF9CQUxBTkNFX01PTkVZX0ZJRUxEU19OT1RfU1RSSU5HUyc7CiBlbmQgaWY7Cgogc2VsZWN0IHRvX2pzb25iKG8pIGludG8gcm93X2pzb24gZnJvbSBwdWJsaWMuZW52YXhfbGlzdF9vcGVyYXRpb25zKHcsNTAsbnVsbCxudWxsKSBvCiB3aGVyZSBvLmlkPShzZWxlY3Qgb3AuaWQgZnJvbSBlbnZheC5vcGVyYXRpb24gb3Agam9pbiBlbnZheC5vYmxpZ2F0aW9uIG9iCiAgb24gb2Iud29ya3NwYWNlX2lkPW9wLndvcmtzcGFjZV9pZCBhbmQgb2Iub3BlcmF0aW9uX2lkPW9wLmlkIHdoZXJlIG9iLmlkPXBheWFibGUpOwogaWYgcm93X2pzb24tPj4nYW1vdW50X21pbm9yJyBpcyBkaXN0aW5jdCBmcm9tIGh1Z2Ugb3IganNvbmJfdHlwZW9mKHJvd19qc29uLT4nYW1vdW50X21pbm9yJyk8PidzdHJpbmcnIHRoZW4KICByYWlzZSBleGNlcHRpb24gJ09QRVJBVElPTl9BTU9VTlRfTk9UX0VYQUNUX0RFQ0lNQUxfU1RSSU5HJzsKIGVuZCBpZjsKCiBzZWxlY3QgdG9fanNvbmIoYikgaW50byByb3dfanNvbiBmcm9tIHB1YmxpYy5lbnZheF9vYmxpZ2F0aW9uX2JhbGFuY2VzKHcpIGIgd2hlcmUgYi5pZD1wYXlhYmxlOwogaWYgcm93X2pzb24tPj4nYW1vdW50X21pbm9yJyBpcyBkaXN0aW5jdCBmcm9tIGh1Z2Ugb3Igcm93X2pzb24tPj4ncGFpZF9taW5vcicgaXMgZGlzdGluY3QgZnJvbSAnMicKICBvciByb3dfanNvbi0+PidiYWxhbmNlX21pbm9yJyBpcyBkaXN0aW5jdCBmcm9tICc5MDA3MTk5MjU0NzQwOTkxJwogIG9yIGpzb25iX3R5cGVvZihyb3dfanNvbi0+J2Ftb3VudF9taW5vcicpPD4nc3RyaW5nJwogIG9yIGpzb25iX3R5cGVvZihyb3dfanNvbi0+J3BhaWRfbWlub3InKTw+J3N0cmluZycKICBvciBqc29uYl90eXBlb2Yocm93X2pzb24tPidiYWxhbmNlX21pbm9yJyk8PidzdHJpbmcnIHRoZW4KICByYWlzZSBleGNlcHRpb24gJ09CTElHQVRJT05fTU9ORVlfRklFTERTX05PVF9FWEFDVF9ERUNJTUFMX1NUUklOR1M6ICUnLHJvd19qc29uOwogZW5kIGlmOwoKIHNlbGVjdCB0b19qc29uYihwKSBpbnRvIHJvd19qc29uIGZyb20gcHVibGljLmVudmF4X2xpc3RfcGF5bWVudHModyw1MCxudWxsLG51bGwpIHAgd2hlcmUgcC5pZD1wYXltZW50X2lkOwogaWYgcm93X2pzb24tPj4nYW1vdW50X21pbm9yJzw+JzInIG9yIHJvd19qc29uLT4+J3VuYXBwbGllZF9taW5vcic8PicwJwogIG9yIGpzb25iX3R5cGVvZihyb3dfanNvbi0+J2Ftb3VudF9taW5vcicpPD4nc3RyaW5nJwogIG9yIGpzb25iX3R5cGVvZihyb3dfanNvbi0+J3VuYXBwbGllZF9taW5vcicpPD4nc3RyaW5nJyB0aGVuCiAgcmFpc2UgZXhjZXB0aW9uICdQQVlNRU5UX01PTkVZX0ZJRUxEU19OT1RfREVDSU1BTF9TVFJJTkdTOiAlJyxyb3dfanNvbjsKIGVuZCBpZjsKCiBzZWxlY3QgdG9fanNvbmIocCkgaW50byByb3dfanNvbiBmcm9tIHB1YmxpYy5lbnZheF9saXN0X2FjY291bnRfcG9zdGluZ3ModywxMDApIHAKIHdoZXJlIHAubW92ZW1lbnRfaWQ9cGF5bWVudF9pZCBhbmQgcC5hY2NvdW50X2lkPWNhc2hfYWNjb3VudCBsaW1pdCAxOwogaWYgcm93X2pzb24gaXMgbnVsbCBvciBqc29uYl90eXBlb2Yocm93X2pzb24tPidkZWJpdF9taW5vcicpPD4nc3RyaW5nJwogIG9yIGpzb25iX3R5cGVvZihyb3dfanNvbi0+J2NyZWRpdF9taW5vcicpPD4nc3RyaW5nJyB0aGVuCiAgcmFpc2UgZXhjZXB0aW9uICdQT1NUSU5HX01PTkVZX0ZJRUxEU19OT1RfREVDSU1BTF9TVFJJTkdTOiAlJyxyb3dfanNvbjsKIGVuZCBpZjsKCiBzZWxlY3QgdG9fanNvbmIoYikgaW50byByb3dfanNvbiBmcm9tIHB1YmxpYy5lbnZheF9saXN0X2J1ZGdldHModykgYiB3aGVyZSBiLmJ1ZGdldF9pZD12X2J1ZGdldF9pZDsKIGlmIHJvd19qc29uLT4+J2xpbWl0X21pbm9yJyBpcyBkaXN0aW5jdCBmcm9tIGh1Z2Ugb3Igcm93X2pzb24tPj4nYWN0dWFsX21pbm9yJzw+JzInCiAgb3Igcm93X2pzb24tPj4ncmVtYWluaW5nX21pbm9yJzw+JzkwMDcxOTkyNTQ3NDA5OTEnCiAgb3IganNvbmJfdHlwZW9mKHJvd19qc29uLT4nbGltaXRfbWlub3InKTw+J3N0cmluZycKICBvciBqc29uYl90eXBlb2Yocm93X2pzb24tPidhY3R1YWxfbWlub3InKTw+J3N0cmluZycKICBvciBqc29uYl90eXBlb2Yocm93X2pzb24tPidyZW1haW5pbmdfbWlub3InKTw+J3N0cmluZycgdGhlbgogIHJhaXNlIGV4Y2VwdGlvbiAnQlVER0VUX01PTkVZX0ZJRUxEU19OT1RfRVhBQ1RfREVDSU1BTF9TVFJJTkdTOiAlJyxyb3dfanNvbjsKIGVuZCBpZjsKCiBzZWxlY3QgdG9fanNvbmIoaSkgaW50byByb3dfanNvbiBmcm9tIHB1YmxpYy5lbnZheF9saXN0X2luc3RhbGxtZW50X3NjaGVkdWxlcyh3KSBpCiB3aGVyZSBpLnNjaGVkdWxlX2lkPXZfc2NoZWR1bGVfaWQ7CiBpZiByb3dfanNvbi0+PidhbW91bnRfbWlub3InIGlzIGRpc3RpbmN0IGZyb20gaHVnZSBvciByb3dfanNvbi0+PidwYWlkX21pbm9yJzw+JzInCiAgb3Igcm93X2pzb24tPj4nYmFsYW5jZV9taW5vcic8Pic5MDA3MTk5MjU0NzQwOTkxJwogIG9yIGpzb25iX3R5cGVvZihyb3dfanNvbi0+J2Ftb3VudF9taW5vcicpPD4nc3RyaW5nJwogIG9yIGpzb25iX3R5cGVvZihyb3dfanNvbi0+J3BhaWRfbWlub3InKTw+J3N0cmluZycKICBvciBqc29uYl90eXBlb2Yocm93X2pzb24tPidiYWxhbmNlX21pbm9yJyk8PidzdHJpbmcnIHRoZW4KICByYWlzZSBleGNlcHRpb24gJ0lOU1RBTExNRU5UX01PTkVZX0ZJRUxEU19OT1RfRVhBQ1RfREVDSU1BTF9TVFJJTkdTOiAlJyxyb3dfanNvbjsKIGVuZCBpZjsKZW5kICQkOwpyb2xsYmFjazsK
+-- Disposable local Supabase database only. Never use production financial data.
+\set ON_ERROR_STOP on
+begin;
+select set_config('request.jwt.claim.sub', :'owner_id', true);
+set local role authenticated;
+do $$
+declare
+ w uuid; cash_account uuid; expense_category uuid; payable uuid; payment_id uuid; deposit_id uuid;
+ v_budget_id uuid; v_schedule_id uuid; row_json jsonb; huge constant text:='9007199254740993';
+ month_start date:=date_trunc('month',(now() at time zone 'America/Bogota'))::date;
+begin
+ w:=public.envax_create_workspace('Monetary precision smoke','business');
+ cash_account:=public.envax_create_account(w,'Precision cash','cash');
+ perform public.envax_record_opening_balance(w,cash_account,9007199254740991,'COP',now()-interval '1 day',gen_random_uuid());
+ expense_category:=public.envax_create_category(w,'Precision expense','expense',gen_random_uuid());
+ payable:=public.envax_create_obligation(w,'purchase','credit','payable',9007199254740993,'COP',current_date+10,
+  'PRECISION-AP',gen_random_uuid(),expense_category);
+ payment_id:=public.envax_record_payment(w,cash_account,'out','cash',2,'COP',now(),gen_random_uuid(),
+  jsonb_build_array(jsonb_build_object('obligation_id',payable,'amount_minor',2)),expense_category);
+ deposit_id:=public.envax_record_payment(w,cash_account,'in','cash',4,'COP',now(),gen_random_uuid(),'[]');
+ v_budget_id:=public.envax_create_budget(w,expense_category,month_start,9007199254740993,'COP',gen_random_uuid());
+ v_schedule_id:=public.envax_create_installment_schedule(w,payable,
+  jsonb_build_array(jsonb_build_object('due_date',(current_date+5)::text,'amount_minor',9007199254740993)),gen_random_uuid());
+
+ select to_jsonb(b) into row_json from public.envax_list_account_balances(w) b where b.account_id=cash_account;
+ if row_json->>'balance_minor' is distinct from huge then
+  raise exception 'AGGREGATED_ACCOUNT_BALANCE_NOT_EXACT_TEXT: %',row_json->>'balance_minor';
+ end if;
+ if jsonb_typeof(row_json->'opening_minor') is distinct from 'string'
+  or jsonb_typeof(row_json->'balance_minor') is distinct from 'string' then
+  raise exception 'ACCOUNT_BALANCE_MONEY_FIELDS_NOT_STRINGS';
+ end if;
+
+ select to_jsonb(o) into row_json from public.envax_list_operations(w,50,null,null) o
+ where o.id=(select op.id from envax.operation op join envax.obligation ob
+  on ob.workspace_id=op.workspace_id and ob.operation_id=op.id where ob.id=payable);
+ if row_json->>'amount_minor' is distinct from huge or jsonb_typeof(row_json->'amount_minor')<>'string' then
+  raise exception 'OPERATION_AMOUNT_NOT_EXACT_DECIMAL_STRING';
+ end if;
+
+ select to_jsonb(b) into row_json from public.envax_obligation_balances(w) b where b.id=payable;
+ if row_json->>'amount_minor' is distinct from huge or row_json->>'paid_minor' is distinct from '2'
+  or row_json->>'balance_minor' is distinct from '9007199254740991'
+  or jsonb_typeof(row_json->'amount_minor')<>'string'
+  or jsonb_typeof(row_json->'paid_minor')<>'string'
+  or jsonb_typeof(row_json->'balance_minor')<>'string' then
+  raise exception 'OBLIGATION_MONEY_FIELDS_NOT_EXACT_DECIMAL_STRINGS: %',row_json;
+ end if;
+
+ select to_jsonb(p) into row_json from public.envax_list_payments(w,50,null,null) p where p.id=payment_id;
+ if row_json->>'amount_minor'<>'2' or row_json->>'unapplied_minor'<>'0'
+  or jsonb_typeof(row_json->'amount_minor')<>'string'
+  or jsonb_typeof(row_json->'unapplied_minor')<>'string' then
+  raise exception 'PAYMENT_MONEY_FIELDS_NOT_DECIMAL_STRINGS: %',row_json;
+ end if;
+
+ select to_jsonb(p) into row_json from public.envax_list_account_postings(w,100) p
+ where p.movement_id=payment_id and p.account_id=cash_account limit 1;
+ if row_json is null or jsonb_typeof(row_json->'debit_minor')<>'string'
+  or jsonb_typeof(row_json->'credit_minor')<>'string' then
+  raise exception 'POSTING_MONEY_FIELDS_NOT_DECIMAL_STRINGS: %',row_json;
+ end if;
+
+ select to_jsonb(b) into row_json from public.envax_list_budgets(w) b where b.budget_id=v_budget_id;
+ if row_json->>'limit_minor' is distinct from huge or row_json->>'actual_minor'<>'2'
+  or row_json->>'remaining_minor'<>'9007199254740991'
+  or jsonb_typeof(row_json->'limit_minor')<>'string'
+  or jsonb_typeof(row_json->'actual_minor')<>'string'
+  or jsonb_typeof(row_json->'remaining_minor')<>'string' then
+  raise exception 'BUDGET_MONEY_FIELDS_NOT_EXACT_DECIMAL_STRINGS: %',row_json;
+ end if;
+
+ select to_jsonb(i) into row_json from public.envax_list_installment_schedules(w) i
+ where i.schedule_id=v_schedule_id;
+ if row_json->>'amount_minor' is distinct from huge or row_json->>'paid_minor'<>'2'
+  or row_json->>'balance_minor'<>'9007199254740991'
+  or jsonb_typeof(row_json->'amount_minor')<>'string'
+  or jsonb_typeof(row_json->'paid_minor')<>'string'
+  or jsonb_typeof(row_json->'balance_minor')<>'string' then
+  raise exception 'INSTALLMENT_MONEY_FIELDS_NOT_EXACT_DECIMAL_STRINGS: %',row_json;
+ end if;
+end $$;
+rollback;
