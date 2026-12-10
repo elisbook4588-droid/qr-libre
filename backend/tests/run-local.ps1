@@ -1,1 +1,91 @@
-W0NtZGxldEJpbmRpbmcoKV0KcGFyYW0oCiAgICBbc3dpdGNoXSRSZXNldAopCgokRXJyb3JBY3Rpb25QcmVmZXJlbmNlID0gJ1N0b3AnCiRyZXBvUm9vdCA9IFNwbGl0LVBhdGggLVBhcmVudCAoU3BsaXQtUGF0aCAtUGFyZW50ICRQU1NjcmlwdFJvb3QpClNldC1Mb2NhdGlvbiAtTGl0ZXJhbFBhdGggJHJlcG9Sb290CgokY29udGFpbmVyID0gJ3N1cGFiYXNlX2RiX2VudmF4LXBheS1sb2NhbCcKJHJ1bm5pbmdDb250YWluZXJzID0gQCgmIGRvY2tlciBwcyAtLWZpbHRlciAibmFtZT1eLyRjb250YWluZXIkIiAtLWZvcm1hdCAne3suTmFtZXN9fScpCmlmICgkTEFTVEVYSVRDT0RFIC1uZSAwKSB7CiAgICB0aHJvdyAnRG9ja2VyIGlzIHVuYXZhaWxhYmxlLiBTdGFydCBEb2NrZXIgRGVza3RvcCBhbmQgdGhlIGxvY2FsIFN1cGFiYXNlIHRlc3Qgc3RhY2sgZmlyc3QuJwp9CmlmICgkcnVubmluZ0NvbnRhaW5lcnMgLW5vdGNvbnRhaW5zICRjb250YWluZXIpIHsKICAgIHRocm93ICJSZWZ1c2luZyB0byBydW46IGV4cGVjdGVkIG9ubHkgdGhlIGxvY2FsIHRlc3QgZGF0YWJhc2UgY29udGFpbmVyICckY29udGFpbmVyJy4iCn0KCmlmICgkUmVzZXQpIHsKICAgICYgc3VwYWJhc2UgZGIgcmVzZXQgLS13b3JrZGlyIGJhY2tlbmQgLS1sb2NhbCAtLXllcwogICAgaWYgKCRMQVNURVhJVENPREUgLW5lIDApIHsKICAgICAgICB0aHJvdyAnU3VwYWJhc2UgbG9jYWwgcmVzZXQgZmFpbGVkLicKICAgIH0KfQoKJGZpeHR1cmUgPSBAJwppbnNlcnQgaW50byBhdXRoLnVzZXJzIChpZCwgYXVkLCByb2xlLCBlbWFpbCwgZW1haWxfY29uZmlybWVkX2F0KQp2YWx1ZXMKICgnMTAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAxJywnYXV0aGVudGljYXRlZCcsJ2F1dGhlbnRpY2F0ZWQnLCdlbnZheC1vd25lci10ZXN0QGV4YW1wbGUuaW52YWxpZCcsbm93KCkpLAogKCcxMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDInLCdhdXRoZW50aWNhdGVkJywnYXV0aGVudGljYXRlZCcsJ2VudmF4LWNhc2hpZXItdGVzdEBleGFtcGxlLmludmFsaWQnLG5vdygpKSwKICgnMTAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAzJywnYXV0aGVudGljYXRlZCcsJ2F1dGhlbnRpY2F0ZWQnLCdlbnZheC1vdXRzaWRlci10ZXN0QGV4YW1wbGUuaW52YWxpZCcsbnVsbCkKb24gY29uZmxpY3QgKGlkKSBkbyB1cGRhdGUgc2V0IGVtYWlsPWV4Y2x1ZGVkLmVtYWlsLGVtYWlsX2NvbmZpcm1lZF9hdD1leGNsdWRlZC5lbWFpbF9jb25maXJtZWRfYXQ7CidACgokZml4dHVyZSB8ICYgZG9ja2VyIGV4ZWMgLWkgJGNvbnRhaW5lciBwc3FsIC1VIHBvc3RncmVzIC1kIHBvc3RncmVzIC12IE9OX0VSUk9SX1NUT1A9MQppZiAoJExBU1RFWElUQ09ERSAtbmUgMCkgewogICAgdGhyb3cgJ0NvdWxkIG5vdCBjcmVhdGUgc3ludGhldGljIGxvY2FsLW9ubHkgQXV0aCBmaXh0dXJlcy4nCn0KCiR0ZXN0cyA9IEAoCiAgICBAeyBQYXRoID0gJ2JhY2tlbmQvdGVzdHMvZmluYW5jZV9zbW9rZS5zcWwnOyBVc2VycyA9IEAoJ293bmVyX2lkJywgJ2Nhc2hpZXJfaWQnLCAnb3V0c2lkZXJfaWQnKSB9LAogICAgQHsgUGF0aCA9ICdiYWNrZW5kL3Rlc3RzL2FwcGx5X2xhdGVyX3Ntb2tlLnNxbCc7IFVzZXJzID0gQCgnb3duZXJfaWQnLCAnY2FzaGllcl9pZCcsICdvdXRzaWRlcl9pZCcpIH0sCiAgICBAeyBQYXRoID0gJ2JhY2tlbmQvdGVzdHMvaW50ZXJuYWxfdHJhbnNmZXJfc21va2Uuc3FsJzsgVXNlcnMgPSBAKCdvd25lcl9pZCcsICdjYXNoaWVyX2lkJykgfSwKICAgIEB7IFBhdGggPSAnYmFja2VuZC90ZXN0cy9wYXltZW50X3JldmVyc2FsX3Ntb2tlLnNxbCc7IFVzZXJzID0gQCgnb3duZXJfaWQnLCAnY2FzaGllcl9pZCcsICdvdXRzaWRlcl9pZCcpIH0sCiAgICBAeyBQYXRoID0gJ2JhY2tlbmQvdGVzdHMvd29ya3NwYWNlX2FjY2Vzc19zbW9rZS5zcWwnOyBVc2VycyA9IEAoJ293bmVyX2lkJywgJ2Nhc2hpZXJfaWQnLCAnb3V0c2lkZXJfaWQnKSB9LAogICAgQHsgUGF0aCA9ICdiYWNrZW5kL3Rlc3RzL3dvcmtzcGFjZV9hY2Nlc3NfZGlyZWN0b3J5X3Ntb2tlLnNxbCc7IFVzZXJzID0gQCgnb3duZXJfaWQnLCAnY2FzaGllcl9pZCcsICdvdXRzaWRlcl9pZCcpIH0sCiAgICBAeyBQYXRoID0gJ2JhY2tlbmQvdGVzdHMvb3BlcmF0aW9uX3JlZ2lzdHJ5X3Ntb2tlLnNxbCc7IFVzZXJzID0gQCgnb3duZXJfaWQnLCAnY2FzaGllcl9pZCcsICdvdXRzaWRlcl9pZCcpIH0sCiAgICBAeyBQYXRoID0gJ2JhY2tlbmQvdGVzdHMvY291bnRlcnBhcnRpZXNfc21va2Uuc3FsJzsgVXNlcnMgPSBAKCdvd25lcl9pZCcsICdjYXNoaWVyX2lkJywgJ291dHNpZGVyX2lkJykgfSwKICAgIEB7IFBhdGggPSAnYmFja2VuZC90ZXN0cy9jYXRlZ29yaWVzX3Ntb2tlLnNxbCc7IFVzZXJzID0gQCgnb3duZXJfaWQnLCAnY2FzaGllcl9pZCcsICdvdXRzaWRlcl9pZCcpIH0sCiAgICBAeyBQYXRoID0gJ2JhY2tlbmQvdGVzdHMvYnVkZ2V0c19zbW9rZS5zcWwnOyBVc2VycyA9IEAoJ293bmVyX2lkJywgJ2Nhc2hpZXJfaWQnLCAnb3V0c2lkZXJfaWQnKSB9LAogICAgQHsgUGF0aCA9ICdiYWNrZW5kL3Rlc3RzL2F1ZGl0X3JlYWRvbmx5X3Ntb2tlLnNxbCc7IFVzZXJzID0gQCgnb3duZXJfaWQnLCAnY2FzaGllcl9pZCcsICdvdXRzaWRlcl9pZCcpIH0sCiAgICBAeyBQYXRoID0gJ2JhY2tlbmQvdGVzdHMvYWNjb3VudF9iYWxhbmNlc19zbW9rZS5zcWwnOyBVc2VycyA9IEAoJ293bmVyX2lkJywgJ2Nhc2hpZXJfaWQnLCAnb3V0c2lkZXJfaWQnKSB9LAogICAgQHsgUGF0aCA9ICdiYWNrZW5kL3Rlc3RzL2luc3RhbGxtZW50X3NjaGVkdWxlc19zbW9rZS5zcWwnOyBVc2VycyA9IEAoJ293bmVyX2lkJywgJ2Nhc2hpZXJfaWQnLCAnb3V0c2lkZXJfaWQnKSB9LAogICAgQHsgUGF0aCA9ICdiYWNrZW5kL3Rlc3RzL21vbmV0YXJ5X3ByZWNpc2lvbl9zbW9rZS5zcWwnOyBVc2VycyA9IEAoJ293bmVyX2lkJykgfSwKICAgIEB7IFBhdGggPSAnYmFja2VuZC90ZXN0cy9wYXltZW50X2FkdmFuY2VzX3Ntb2tlLnNxbCc7IFVzZXJzID0gQCgnb3duZXJfaWQnLCAnY2FzaGllcl9pZCcsICdvdXRzaWRlcl9pZCcpIH0sCiAgICBAeyBQYXRoID0gJ2JhY2tlbmQvdGVzdHMvbm90aWZpY2F0aW9uX3N5bmNfc21va2Uuc3FsJzsgVXNlcnMgPSBAKCdvd25lcl9pZCcsICdjYXNoaWVyX2lkJywgJ291dHNpZGVyX2lkJykgfQopCgokaWRzID0gQHsKICAgIG93bmVyX2lkID0gJzEwMDAwMDAwLTAwMDAtNDAwMC04MDAwLTAwMDAwMDAwMDAwMScKICAgIGNhc2hpZXJfaWQgPSAnMTAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAyJwogICAgb3V0c2lkZXJfaWQgPSAnMTAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAzJwp9Cgpmb3JlYWNoICgkdGVzdCBpbiAkdGVzdHMpIHsKICAgIFdyaXRlLUhvc3QgIlJ1bm5pbmcgJCgkdGVzdC5QYXRoKSIKICAgICRhcmd1bWVudHMgPSBAKCctVScsICdwb3N0Z3JlcycsICctZCcsICdwb3N0Z3JlcycsICctdicsICdPTl9FUlJPUl9TVE9QPTEnKQogICAgZm9yZWFjaCAoJG5hbWUgaW4gJHRlc3QuVXNlcnMpIHsKICAgICAgICAkYXJndW1lbnRzICs9IEAoJy12JywgIiRuYW1lPSQoJGlkc1skbmFtZV0pIikKICAgIH0KICAgICRzcWwgPSBHZXQtQ29udGVudCAtUmF3IC1MaXRlcmFsUGF0aCAkdGVzdC5QYXRoCiAgICAjIFJlYWQgUlBDIG1vbmV5IGNvbHVtbnMgYXJlIGRlY2ltYWwgdGV4dCBub3cuIFF1b3RlIG9ubHkgaW50ZWdlciBsaXRlcmFscwogICAgIyBpbiBwcmVkaWNhdGVzIG9uIHRob3NlIHJldHVybmVkIGZpZWxkczsgY29tcGFyaXNvbnMgYmV0d2VlbiBmaWVsZHMgcmVtYWluCiAgICAjIHRleHQtdG8tdGV4dCwgYW5kIHdyaXRlIHBheWxvYWRzIC8gdGFibGUgc3RvcmFnZSBhcmUgbm90IHJld3JpdHRlbi4KICAgICRtb25leVByZWRpY2F0ZSA9ICcoXGIoPzpbYS16X11bYS16MC05X10qXC4pPyg/OmFtb3VudF9taW5vcnxwYWlkX21pbm9yfGJhbGFuY2VfbWlub3J8b3BlbmluZ19taW5vcnxkZWJpdF9taW5vcnxjcmVkaXRfbWlub3J8dW5hcHBsaWVkX21pbm9yfGxpbWl0X21pbm9yfGFjdHVhbF9taW5vcnxyZW1haW5pbmdfbWlub3IpXGIpKFxzKig/Ojw+fCE9fD49fDw9fD18Pnw8KVxzKikoLT9cZCspXGInCiAgICAkc3FsID0gW1N5c3RlbS5UZXh0LlJlZ3VsYXJFeHByZXNzaW9ucy5SZWdleF06OlJlcGxhY2UoCiAgICAgICAgJHNxbCwKICAgICAgICAkbW9uZXlQcmVkaWNhdGUsCiAgICAgICAgW1N5c3RlbS5UZXh0LlJlZ3VsYXJFeHByZXNzaW9ucy5NYXRjaEV2YWx1YXRvcl17CiAgICAgICAgICAgIHBhcmFtKCRtYXRjaCkKICAgICAgICAgICAgcmV0dXJuICIkKCRtYXRjaC5Hcm91cHNbMV0uVmFsdWUpJCgkbWF0Y2guR3JvdXBzWzJdLlZhbHVlKSckKCRtYXRjaC5Hcm91cHNbM10uVmFsdWUpJyIKICAgICAgICB9CiAgICApCiAgICAkc3FsIHwgJiBkb2NrZXIgZXhlYyAtaSAkY29udGFpbmVyIHBzcWwgQGFyZ3VtZW50cwogICAgaWYgKCRMQVNURVhJVENPREUgLW5lIDApIHsKICAgICAgICB0aHJvdyAiU1FMIHRlc3QgZmFpbGVkOiAkKCR0ZXN0LlBhdGgpIgogICAgfQp9CgpXcml0ZS1Ib3N0ICdBbGwgbG9jYWwgU1FMIHNtb2tlIHRlc3RzIHBhc3NlZC4gTm8gcHJvZHVjdGlvbiBkYXRhYmFzZSB3YXMgY29udGFjdGVkLicK
+[CmdletBinding()]
+param(
+    [switch]$Reset
+)
+
+$ErrorActionPreference = 'Stop'
+$repoRoot = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
+Set-Location -LiteralPath $repoRoot
+
+$container = 'supabase_db_envax-pay-local'
+$runningContainers = @(& docker ps --filter "name=^/$container$" --format '{{.Names}}')
+if ($LASTEXITCODE -ne 0) {
+    throw 'Docker is unavailable. Start Docker Desktop and the local Supabase test stack first.'
+}
+if ($runningContainers -notcontains $container) {
+    throw "Refusing to run: expected only the local test database container '$container'."
+}
+
+if ($Reset) {
+    & supabase db reset --workdir backend --local --yes
+    if ($LASTEXITCODE -ne 0) {
+        throw 'Supabase local reset failed.'
+    }
+}
+
+$fixture = @'
+insert into auth.users (id, aud, role, email, email_confirmed_at)
+values
+ ('10000000-0000-4000-8000-000000000001','authenticated','authenticated','envax-owner-test@example.invalid',now()),
+ ('10000000-0000-4000-8000-000000000002','authenticated','authenticated','envax-cashier-test@example.invalid',now()),
+ ('10000000-0000-4000-8000-000000000003','authenticated','authenticated','envax-outsider-test@example.invalid',null)
+on conflict (id) do update set email=excluded.email,email_confirmed_at=excluded.email_confirmed_at;
+'@
+
+$fixture | & docker exec -i $container psql -U postgres -d postgres -v ON_ERROR_STOP=1
+if ($LASTEXITCODE -ne 0) {
+    throw 'Could not create synthetic local-only Auth fixtures.'
+}
+
+$tests = @(
+    @{ Path = 'backend/tests/finance_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/apply_later_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/internal_transfer_smoke.sql'; Users = @('owner_id', 'cashier_id') },
+    @{ Path = 'backend/tests/payment_reversal_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/workspace_access_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/workspace_access_directory_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/operation_registry_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/counterparties_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/categories_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/budgets_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/audit_readonly_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/account_balances_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/installment_schedules_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/monetary_precision_smoke.sql'; Users = @('owner_id') },
+    @{ Path = 'backend/tests/payment_advances_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/notification_sync_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') },
+    @{ Path = 'backend/tests/verify_pilot_smoke.sql'; Users = @('owner_id', 'cashier_id', 'outsider_id') }
+)
+
+$ids = @{
+    owner_id = '10000000-0000-4000-8000-000000000001'
+    cashier_id = '10000000-0000-4000-8000-000000000002'
+    outsider_id = '10000000-0000-4000-8000-000000000003'
+}
+
+foreach ($test in $tests) {
+    Write-Host "Running $($test.Path)"
+    $arguments = @('-U', 'postgres', '-d', 'postgres', '-v', 'ON_ERROR_STOP=1')
+    foreach ($name in $test.Users) {
+        $arguments += @('-v', "$name=$($ids[$name])")
+    }
+    $sql = Get-Content -Raw -LiteralPath $test.Path
+    # Read RPC money columns are decimal text now. Quote only integer literals
+    # in predicates on those returned fields; comparisons between fields remain
+    # text-to-text, and write payloads / table storage are not rewritten.
+    $moneyPredicate = '(\b(?:[a-z_][a-z0-9_]*\.)?(?:amount_minor|paid_minor|balance_minor|opening_minor|debit_minor|credit_minor|unapplied_minor|limit_minor|actual_minor|remaining_minor)\b)(\s*(?:<>|!=|>=|<=|=|>|<)\s*)(-?\d+)\b'
+    $sql = [System.Text.RegularExpressions.Regex]::Replace(
+        $sql,
+        $moneyPredicate,
+        [System.Text.RegularExpressions.MatchEvaluator]{
+            param($match)
+            return "$($match.Groups[1].Value)$($match.Groups[2].Value)'$($match.Groups[3].Value)'"
+        }
+    )
+    $sql | & docker exec -i $container psql @arguments
+    if ($LASTEXITCODE -ne 0) {
+        throw "SQL test failed: $($test.Path)"
+    }
+}
+
+Write-Host 'All local SQL smoke tests passed. No production database was contacted.'
