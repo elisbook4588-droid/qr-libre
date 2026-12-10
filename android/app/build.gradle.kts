@@ -1,1 +1,173 @@
-aW1wb3J0IGphdmEuaW8uRmlsZQ0KaW1wb3J0IGphdmEudXRpbC5Qcm9wZXJ0aWVzDQoNCnBsdWdpbnMgew0KICAgIGlkKCJjb20uYW5kcm9pZC5hcHBsaWNhdGlvbiIpDQogICAgaWQoIm9yZy5qZXRicmFpbnMua290bGluLmFuZHJvaWQiKQ0KICAgIGlkKCJvcmcuamV0YnJhaW5zLmtvdGxpbi5wbHVnaW4uY29tcG9zZSIpDQp9DQoNCi8vIFJlbGVhc2Ugc2lnbmluZyBpcyBvcHRpb25hbCBzbyBhIGNsZWFuIGNoZWNrb3V0IGFuZCBDSSBjYW4gc3RpbGwgYnVpbGQuDQovLyBMb29rdXAgb3JkZXI6IFFSX0xJQlJFX0tFWVNUT1JFX1BST1BFUlRJRVMsIHRoZW4gLi4vLi4va2V5c3RvcmUucHJvcGVydGllcw0KLy8gKHRoZSByZXBvc2l0b3J5IHJvb3QpLiBUaGUgcHJvcGVydGllcyBmaWxlIGhvbGRzIHRoZSBwYXNzd29yZHMgYW5kIGxpdmVzDQovLyBvdXRzaWRlIHZlcnNpb24gY29udHJvbDsgbm90aGluZyBzZWNyZXQgaXMgd3JpdHRlbiBoZXJlLg0KdmFsIGtleXN0b3JlRW52UGF0aCA9IFN5c3RlbS5nZXRlbnYoIlFSX0xJQlJFX0tFWVNUT1JFX1BST1BFUlRJRVMiKQ0KdmFsIHJlcG9LZXlzdG9yZUZpbGUgPSBGaWxlKHByb2plY3REaXIsICIuLi8uLi9rZXlzdG9yZS5wcm9wZXJ0aWVzIikuY2Fub25pY2FsRmlsZQ0KdmFsIGtleXN0b3JlUHJvcGVydGllc0ZpbGU6IEZpbGU/ID0ga2V5c3RvcmVFbnZQYXRoDQogICAgPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQ0KICAgID8ubGV0IHsgRmlsZShpdCkgfQ0KICAgID8udGFrZUlmIHsgaXQuaXNGaWxlIH0NCiAgICA/OiByZXBvS2V5c3RvcmVGaWxlLnRha2VJZiB7IGl0LmlzRmlsZSB9DQoNCmlmICgha2V5c3RvcmVFbnZQYXRoLmlzTnVsbE9yQmxhbmsoKSAmJiAhRmlsZShrZXlzdG9yZUVudlBhdGgpLmlzRmlsZSkgew0KICAgIGxvZ2dlci53YXJuKCJRUiBMaWJyZTogUVJfTElCUkVfS0VZU1RPUkVfUFJPUEVSVElFUyBwb2ludHMgdG8gYSBtaXNzaW5nIGZpbGU6ICRrZXlzdG9yZUVudlBhdGgiKQ0KfQ0KDQp2YWwga2V5c3RvcmVQcm9wZXJ0aWVzID0gUHJvcGVydGllcygpLmFwcGx5IHsNCiAgICBrZXlzdG9yZVByb3BlcnRpZXNGaWxlPy5pbnB1dFN0cmVhbSgpPy51c2UgeyBsb2FkKGl0KSB9DQp9DQoNCi8vIE9ubHkgdXNlIHRoZSBmaWxlIHdoZW4gaXQgY2FycmllcyBhbGwgZm91ciByZXF1aXJlZCBrZXlzLg0KdmFsIHJlbGVhc2VLZXlzdG9yZUZpbGU6IEZpbGU/ID0ga2V5c3RvcmVQcm9wZXJ0aWVzRmlsZT8udGFrZUlmIHsNCiAgICBsaXN0T2YoInN0b3JlRmlsZSIsICJzdG9yZVBhc3N3b3JkIiwgImtleUFsaWFzIiwgImtleVBhc3N3b3JkIikNCiAgICAgICAgLmFsbCB7IGtleSAtPiAha2V5c3RvcmVQcm9wZXJ0aWVzLmdldFByb3BlcnR5KGtleSkuaXNOdWxsT3JCbGFuaygpIH0NCn0NCg0KaWYgKHJlbGVhc2VLZXlzdG9yZUZpbGUgPT0gbnVsbCkgew0KICAgIGxvZ2dlci5saWZlY3ljbGUoDQogICAgICAgICJFTlZBWCBQYXk6IG5vIGNvbXBsZXRlIGtleXN0b3JlLnByb3BlcnRpZXMgZm91bmQ7IHJlbGVhc2UgdmFyaWFudHMgYXJlIGludGVudGlvbmFsbHkgYmxvY2tlZC4iLA0KICAgICkNCn0gZWxzZSB7DQogICAgbG9nZ2VyLmxpZmVjeWNsZSgiUVIgTGlicmU6IHJlbGVhc2Ugc2lnbmluZyB1c2VzICRyZWxlYXNlS2V5c3RvcmVGaWxlIikNCn0NCg0KYW5kcm9pZCB7DQogICAgLy8gS2VlcCB0aGUgS290bGluIG5hbWVzcGFjZSBzdGFibGUgZHVyaW5nIHRoZSBwYWNrYWdlIG1pZ3JhdGlvbjsgdGhlDQogICAgLy8gcHVibGljIGFwcGxpY2F0aW9uIGlkZW50aXR5IGlzIGNoYW5nZWQgYmVsb3cgd2l0aG91dCBicmVha2luZyBpbXBvcnRzLg0KICAgIG5hbWVzcGFjZSA9ICJjby5hc3NzaWUucXJsaWJyZSINCiAgICBjb21waWxlU2RrID0gMzUNCg0KICAgIGRlZmF1bHRDb25maWcgew0KICAgICAgICBhcHBsaWNhdGlvbklkID0gImNvLmVudmF4LnBheSINCiAgICAgICAgbWluU2RrID0gMjYNCiAgICAgICAgdGFyZ2V0U2RrID0gMzUNCiAgICAgICAgdmVyc2lvbkNvZGUgPSAxMA0KICAgICAgICB2ZXJzaW9uTmFtZSA9ICIwLjguMSINCiAgICB9DQoNCiAgICBzaWduaW5nQ29uZmlncyB7DQogICAgICAgIHZhbCBwcm9wZXJ0aWVzRmlsZSA9IHJlbGVhc2VLZXlzdG9yZUZpbGUNCiAgICAgICAgaWYgKHByb3BlcnRpZXNGaWxlICE9IG51bGwpIHsNCiAgICAgICAgICAgIGNyZWF0ZSgicmVsZWFzZSIpIHsNCiAgICAgICAgICAgICAgICB2YWwgc3RvcmVQYXRoID0gRmlsZShrZXlzdG9yZVByb3BlcnRpZXMuZ2V0UHJvcGVydHkoInN0b3JlRmlsZSIpKQ0KICAgICAgICAgICAgICAgIHN0b3JlRmlsZSA9IGlmIChzdG9yZVBhdGguaXNBYnNvbHV0ZSkgew0KICAgICAgICAgICAgICAgICAgICBzdG9yZVBhdGgNCiAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICBwcm9wZXJ0aWVzRmlsZS5wYXJlbnRGaWxlLnJlc29sdmUoc3RvcmVQYXRoKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBzdG9yZVBhc3N3b3JkID0ga2V5c3RvcmVQcm9wZXJ0aWVzLmdldFByb3BlcnR5KCJzdG9yZVBhc3N3b3JkIikNCiAgICAgICAgICAgICAgICBrZXlBbGlhcyA9IGtleXN0b3JlUHJvcGVydGllcy5nZXRQcm9wZXJ0eSgia2V5QWxpYXMiKQ0KICAgICAgICAgICAgICAgIGtleVBhc3N3b3JkID0ga2V5c3RvcmVQcm9wZXJ0aWVzLmdldFByb3BlcnR5KCJrZXlQYXNzd29yZCIpDQogICAgICAgICAgICAgICAgLy8gU2hpcCBldmVyeSBzY2hlbWUgdGhlIHBsYXRmb3JtIHVuZGVyc3RhbmRzOiB2MSBmb3Igb2xkDQogICAgICAgICAgICAgICAgLy8gZGV2aWNlcywgdjIgZm9yIEFuZHJvaWQgNyssIHYzIGZvciBrZXkgcm90YXRpb24uIEEgdjItb25seQ0KICAgICAgICAgICAgICAgIC8vIEFQSyBsb29rcyBvbGRlciB0byBpbnN0YWxsZXJzIGFuZCBzY2FubmVycyB0aGFuIGl0IGlzLg0KICAgICAgICAgICAgICAgIGVuYWJsZVYxU2lnbmluZyA9IHRydWUNCiAgICAgICAgICAgICAgICBlbmFibGVWMlNpZ25pbmcgPSB0cnVlDQogICAgICAgICAgICAgICAgZW5hYmxlVjNTaWduaW5nID0gdHJ1ZQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZmxhdm9yRGltZW5zaW9ucyArPSAiZWRpdGlvbiINCiAgICBwcm9kdWN0Rmxhdm9ycyB7DQogICAgICAgIGNyZWF0ZSgiZnVsbCIpIHsNCiAgICAgICAgICAgIGRpbWVuc2lvbiA9ICJlZGl0aW9uIg0KICAgICAgICAgICAgYnVpbGRDb25maWdGaWVsZCgiYm9vbGVhbiIsICJMSVRFIiwgImZhbHNlIikNCiAgICAgICAgICAgIGJ1aWxkQ29uZmlnRmllbGQoIlN0cmluZyIsICJVUFNUUkVBTV9CQVNFX1VSTCIsICJcIlwiIikNCiAgICAgICAgfQ0KICAgICAgICBjcmVhdGUoImxpdGUiKSB7DQogICAgICAgICAgICBkaW1lbnNpb24gPSAiZWRpdGlvbiINCiAgICAgICAgICAgIGFwcGxpY2F0aW9uSWRTdWZmaXggPSAiLmxpdGUiDQogICAgICAgICAgICB2ZXJzaW9uTmFtZVN1ZmZpeCA9ICItbGl0ZSINCiAgICAgICAgICAgIGJ1aWxkQ29uZmlnRmllbGQoImJvb2xlYW4iLCAiTElURSIsICJ0cnVlIikNCiAgICAgICAgICAgIGJ1aWxkQ29uZmlnRmllbGQoIlN0cmluZyIsICJVUFNUUkVBTV9CQVNFX1VSTCIsICJcImh0dHBzOi8vYXBpLmFzc3NpZS5jb1wiIikNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGJ1aWxkVHlwZXMgew0KICAgICAgICByZWxlYXNlIHsNCiAgICAgICAgICAgIGlzTWluaWZ5RW5hYmxlZCA9IGZhbHNlDQogICAgICAgICAgICAvLyBBIHB1YmxpYyByZWxlYXNlIG11c3QgbmV2ZXIgYmUgaW5zdGFsbGFibGUgd2l0aCB0aGUgZGVidWcga2V5Lg0KICAgICAgICAgICAgaWYgKHJlbGVhc2VLZXlzdG9yZUZpbGUgPT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIHRocm93IEdyYWRsZUV4Y2VwdGlvbigNCiAgICAgICAgICAgICAgICAgICAgIkVOVkFYIFBheSByZWxlYXNlIGlzIGJsb2NrZWQ6IHByb3ZpZGUgUVJfTElCUkVfS0VZU1RPUkVfUFJPUEVSVElFUyBvciAuLi8uLi9rZXlzdG9yZS5wcm9wZXJ0aWVzIiwNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICB9DQogICAgICAgICAgICBzaWduaW5nQ29uZmlnID0gc2lnbmluZ0NvbmZpZ3MuZ2V0QnlOYW1lKCJyZWxlYXNlIikNCiAgICAgICAgICAgIHByb2d1YXJkRmlsZXMoDQogICAgICAgICAgICAgICAgZ2V0RGVmYXVsdFByb2d1YXJkRmlsZSgicHJvZ3VhcmQtYW5kcm9pZC1vcHRpbWl6ZS50eHQiKSwNCiAgICAgICAgICAgICAgICAicHJvZ3VhcmQtcnVsZXMucHJvIiwNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGNvbXBpbGVPcHRpb25zIHsNCiAgICAgICAgc291cmNlQ29tcGF0aWJpbGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTcNCiAgICAgICAgdGFyZ2V0Q29tcGF0aWJpbGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTcNCiAgICB9DQoNCiAgICBrb3RsaW5PcHRpb25zIHsNCiAgICAgICAganZtVGFyZ2V0ID0gIjE3Ig0KICAgIH0NCg0KICAgIGJ1aWxkRmVhdHVyZXMgew0KICAgICAgICBjb21wb3NlID0gdHJ1ZQ0KICAgICAgICBidWlsZENvbmZpZyA9IHRydWUNCiAgICB9DQoNCiAgICBwYWNrYWdpbmcgew0KICAgICAgICByZXNvdXJjZXMgew0KICAgICAgICAgICAgZXhjbHVkZXMgKz0gIi9NRVRBLUlORi97QUwyLjAsTEdQTDIuMX0iDQogICAgICAgIH0NCiAgICB9DQp9DQoNCmtvdGxpbiB7DQogICAganZtVG9vbGNoYWluKDE3KQ0KfQ0KDQpkZXBlbmRlbmNpZXMgew0KICAgIGltcGxlbWVudGF0aW9uKHBsYXRmb3JtKCJhbmRyb2lkeC5jb21wb3NlOmNvbXBvc2UtYm9tOjIwMjQuMTEuMDAiKSkNCiAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguYWN0aXZpdHk6YWN0aXZpdHktY29tcG9zZToxLjkuMyIpDQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmNvcmU6Y29yZS1rdHg6MS4xMy4xIikNCiAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHgubGlmZWN5Y2xlOmxpZmVjeWNsZS1ydW50aW1lLWNvbXBvc2U6Mi44LjciKQ0KICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5jb21wb3NlLnVpOnVpIikNCiAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguY29tcG9zZS51aTp1aS1ncmFwaGljcyIpDQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmNvbXBvc2UudWk6dWktdG9vbGluZy1wcmV2aWV3IikNCiAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDM6bWF0ZXJpYWwzIikNCiAgICBpbXBsZW1lbnRhdGlvbigiY29tLmdvb2dsZS56eGluZzpjb3JlOjMuNS4zIikNCiAgICBpbXBsZW1lbnRhdGlvbigiY29tLmpvdXJuZXlhcHBzOnp4aW5nLWFuZHJvaWQtZW1iZWRkZWQ6NC4zLjAiKQ0KDQogICAgZGVidWdJbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguY29tcG9zZS51aTp1aS10b29saW5nIikNCg0KICAgIHRlc3RJbXBsZW1lbnRhdGlvbigianVuaXQ6anVuaXQ6NC4xMy4yIikNCiAgICB0ZXN0SW1wbGVtZW50YXRpb24oIm9yZy5qc29uOmpzb246MjAyNDAzMDMiKQ0KICAgIHRlc3RJbXBsZW1lbnRhdGlvbigiY29tLnNxdWFyZXVwLm9raHR0cDM6bW9ja3dlYnNlcnZlcjo0LjEyLjAiKQ0KfQ0K
+import java.io.File
+import java.util.Properties
+
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+    id("org.jetbrains.kotlin.plugin.compose")
+}
+
+// Release signing is optional so a clean checkout and CI can still build.
+// Lookup order: QR_LIBRE_KEYSTORE_PROPERTIES, then ../../keystore.properties
+// (the repository root). The properties file holds the passwords and lives
+// outside version control; nothing secret is written here.
+val keystoreEnvPath = System.getenv("QR_LIBRE_KEYSTORE_PROPERTIES")
+val repoKeystoreFile = File(projectDir, "../../keystore.properties").canonicalFile
+val keystorePropertiesFile: File? = keystoreEnvPath
+    ?.takeIf { it.isNotBlank() }
+    ?.let { File(it) }
+    ?.takeIf { it.isFile }
+    ?: repoKeystoreFile.takeIf { it.isFile }
+
+if (!keystoreEnvPath.isNullOrBlank() && !File(keystoreEnvPath).isFile) {
+    logger.warn("QR Libre: QR_LIBRE_KEYSTORE_PROPERTIES points to a missing file: $keystoreEnvPath")
+}
+
+val keystoreProperties = Properties().apply {
+    keystorePropertiesFile?.inputStream()?.use { load(it) }
+}
+
+// Only use the file when it carries all four required keys.
+val releaseKeystoreFile: File? = keystorePropertiesFile?.takeIf {
+    listOf("storeFile", "storePassword", "keyAlias", "keyPassword")
+        .all { key -> !keystoreProperties.getProperty(key).isNullOrBlank() }
+}
+
+if (releaseKeystoreFile == null) {
+    logger.lifecycle(
+        "ENVAX Pay: no complete keystore.properties found; release variants are intentionally blocked.",
+    )
+} else {
+    logger.lifecycle("QR Libre: release signing uses $releaseKeystoreFile")
+}
+
+android {
+    // Keep the Kotlin namespace stable during the package migration; the
+    // public application identity is changed below without breaking imports.
+    namespace = "co.asssie.qrlibre"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "co.envax.pay"
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 10
+        versionName = "0.8.1"
+    }
+
+    signingConfigs {
+        val propertiesFile = releaseKeystoreFile
+        if (propertiesFile != null) {
+            create("release") {
+                val storePath = File(keystoreProperties.getProperty("storeFile"))
+                storeFile = if (storePath.isAbsolute) {
+                    storePath
+                } else {
+                    propertiesFile.parentFile.resolve(storePath)
+                }
+                storePassword = keystoreProperties.getProperty("storePassword")
+                keyAlias = keystoreProperties.getProperty("keyAlias")
+                keyPassword = keystoreProperties.getProperty("keyPassword")
+                // Ship every scheme the platform understands: v1 for old
+                // devices, v2 for Android 7+, v3 for key rotation. A v2-only
+                // APK looks older to installers and scanners than it is.
+                enableV1Signing = true
+                enableV2Signing = true
+                enableV3Signing = true
+            }
+        }
+    }
+
+    flavorDimensions += "edition"
+    productFlavors {
+        create("full") {
+            dimension = "edition"
+            buildConfigField("boolean", "LITE", "false")
+            buildConfigField("String", "UPSTREAM_BASE_URL", "\"\"")
+        }
+        create("lite") {
+            dimension = "edition"
+            applicationIdSuffix = ".lite"
+            versionNameSuffix = "-lite"
+            buildConfigField("boolean", "LITE", "true")
+            buildConfigField("String", "UPSTREAM_BASE_URL", "\"https://api.asssie.co\"")
+        }
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            // A public release must never be installable with the debug key.
+            // Configure debug builds without a release key; release packaging is guarded below.
+            signingConfig = signingConfigs.findByName("release")
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
+
+    packaging {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+// Never block debug configuration, but refuse to package unsigned release artifacts.
+val requireEnvaxReleaseSigning = tasks.register("requireEnvaxReleaseSigning") {
+    doLast {
+        check(releaseKeystoreFile != null) {
+            "ENVAX Pay release is blocked: provide QR_LIBRE_KEYSTORE_PROPERTIES or ../../keystore.properties"
+        }
+        val path = File(keystoreProperties.getProperty("storeFile"))
+        val resolved = if (path.isAbsolute) path else releaseKeystoreFile!!.parentFile.resolve(path)
+        check(resolved.isFile && resolved.canonicalFile != File(System.getProperty("user.home"), ".android/debug.keystore").canonicalFile &&
+            keystoreProperties.getProperty("keyAlias")?.equals("androiddebugkey", ignoreCase = true) != true) {
+            "ENVAX Pay release requires a valid non-debug keystore"
+        }
+    }
+}
+tasks.configureEach {
+    if (name.contains("Release", ignoreCase = true) &&
+        listOf("assemble", "package", "bundle", "sign", "publish", "validateSigning").any { name.startsWith(it, ignoreCase = true) }) {
+        dependsOn(requireEnvaxReleaseSigning)
+    }
+}
+
+kotlin {
+    jvmToolchain(17)
+}
+
+dependencies {
+    implementation(platform("androidx.compose:compose-bom:2024.11.00"))
+    implementation("androidx.activity:activity-compose:1.9.3")
+    implementation("androidx.core:core-ktx:1.13.1")
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+    implementation("androidx.compose.ui:ui")
+    implementation("androidx.compose.ui:ui-graphics")
+    implementation("androidx.compose.ui:ui-tooling-preview")
+    implementation("androidx.compose.material3:material3")
+    implementation("com.google.zxing:core:3.5.3")
+    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
+
+    debugImplementation("androidx.compose.ui:ui-tooling")
+
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.json:json:20240303")
+    testImplementation("com.squareup.okhttp3:mockwebserver:4.12.0")
+}

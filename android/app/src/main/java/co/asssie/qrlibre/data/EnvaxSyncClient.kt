@@ -1,1 +1,174 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhCgppbXBvcnQgb3JnLmpzb24uSlNPTkFycmF5CmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLm5ldC5IdHRwVVJMQ29ubmVjdGlvbgppbXBvcnQgamF2YS5uZXQuVVJMCmltcG9ydCBqYXZhLnNlY3VyaXR5LlNlY3VyZVJhbmRvbQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFbnZheERldmljZUNyZWRlbnRpYWxzKAogICAgdmFsIHdvcmtzcGFjZUlkOiBTdHJpbmcsCiAgICB2YWwgZGV2aWNlSWQ6IFN0cmluZywKICAgIHZhbCB0b2tlbjogU3RyaW5nLAopCgppbnRlcm5hbCBzZWFsZWQgaW50ZXJmYWNlIEVudmF4U3luY1Jlc3VsdCB7CiAgICBkYXRhIGNsYXNzIFN5bmNlZCh2YWwgb2JzZXJ2YXRpb25JZDogU3RyaW5nPywgdmFsIGNhbmRpZGF0ZUlkOiBTdHJpbmc/KSA6IEVudmF4U3luY1Jlc3VsdAogICAgb2JqZWN0IFVuYXV0aG9yaXplZCA6IEVudmF4U3luY1Jlc3VsdAogICAgb2JqZWN0IFJlamVjdGVkIDogRW52YXhTeW5jUmVzdWx0CiAgICBvYmplY3QgVW5hdmFpbGFibGUgOiBFbnZheFN5bmNSZXN1bHQKfQoKaW50ZXJuYWwgc2VhbGVkIGludGVyZmFjZSBFbnZheERldmljZVJlZ2lzdHJhdGlvblJlc3VsdCB7CiAgICBkYXRhIGNsYXNzIFN1Y2Nlc3ModmFsIGNyZWRlbnRpYWxzOiBFbnZheERldmljZUNyZWRlbnRpYWxzKSA6IEVudmF4RGV2aWNlUmVnaXN0cmF0aW9uUmVzdWx0CiAgICBvYmplY3QgVW5hdXRob3JpemVkIDogRW52YXhEZXZpY2VSZWdpc3RyYXRpb25SZXN1bHQKICAgIG9iamVjdCBSZWplY3RlZCA6IEVudmF4RGV2aWNlUmVnaXN0cmF0aW9uUmVzdWx0CiAgICBvYmplY3QgVW5hdmFpbGFibGUgOiBFbnZheERldmljZVJlZ2lzdHJhdGlvblJlc3VsdAp9CgovKioKICogTWluaW1hbCBQb3N0Z1JFU1QgY2xpZW50IGZvciB0aGUgRU5WQVggb2JzZXJ2YXRpb24gY29udHJhY3QuCiAqIEl0IHNlbmRzIHBhcnNlZCBmYWN0cyBvbmx5OyBub3RpZmljYXRpb24gdGl0bGUvYm9keSBuZXZlciBjcm9zcyB0aGlzIGJvdW5kYXJ5LgogKi8KaW50ZXJuYWwgY2xhc3MgRW52YXhTeW5jQ2xpZW50KAogICAgcHJpdmF0ZSB2YWwgYmFzZVVybDogU3RyaW5nLAogICAgcHJpdmF0ZSB2YWwgYW5vbktleTogU3RyaW5nLAopIHsKICAgIGZ1biBpbmdlc3QoCiAgICAgICAgY3JlZGVudGlhbHM6IEVudmF4RGV2aWNlQ3JlZGVudGlhbHMsCiAgICAgICAgb2JzZXJ2YXRpb246IE5vdGlmaWNhdGlvbk9ic2VydmF0aW9uLAogICAgKTogRW52YXhTeW5jUmVzdWx0IHsKICAgICAgICBpZiAoY3JlZGVudGlhbHMud29ya3NwYWNlSWQuaXNCbGFuaygpIHx8IGNyZWRlbnRpYWxzLmRldmljZUlkLmlzQmxhbmsoKSB8fAogICAgICAgICAgICBjcmVkZW50aWFscy50b2tlbi5pc0JsYW5rKCkgfHwgYmFzZVVybC5pc0JsYW5rKCkgfHwgYW5vbktleS5pc0JsYW5rKCkKICAgICAgICApIHJldHVybiBFbnZheFN5bmNSZXN1bHQuVW5hdmFpbGFibGUKICAgICAgICB2YWwgcGF5bG9hZCA9IEpTT05PYmplY3QoKQogICAgICAgICAgICAucHV0KCJwX2RldmljZSIsIGNyZWRlbnRpYWxzLmRldmljZUlkKQogICAgICAgICAgICAucHV0KCJwX3Rva2VuIiwgY3JlZGVudGlhbHMudG9rZW4pCiAgICAgICAgICAgIC5wdXQoInBfcHJvdmlkZXIiLCBvYnNlcnZhdGlvbi5wcm92aWRlcikKICAgICAgICAgICAgLnB1dCgicF9zb3VyY2VfcGFja2FnZSIsIG9ic2VydmF0aW9uLnNvdXJjZVBhY2thZ2UpCiAgICAgICAgICAgIC5wdXQoInBfb2JzZXJ2ZWRfYXQiLCBqYXZhLnRpbWUuSW5zdGFudC5vZkVwb2NoTWlsbGkob2JzZXJ2YXRpb24ub2JzZXJ2ZWRBdEVwb2NoTXMpLnRvU3RyaW5nKCkpCiAgICAgICAgICAgIC5wdXROdWxsYWJsZSgicF9hbW91bnRfbWlub3IiLCBvYnNlcnZhdGlvbi5hbW91bnRNaW5vcikKICAgICAgICAgICAgLnB1dE51bGxhYmxlKCJwX2N1cnJlbmN5Iiwgb2JzZXJ2YXRpb24uY3VycmVuY3kpCiAgICAgICAgICAgIC5wdXROdWxsYWJsZSgicF9yZWZlcmVuY2UiLCBvYnNlcnZhdGlvbi5yZWZlcmVuY2UpCiAgICAgICAgICAgIC5wdXQoInBfZmluZ2VycHJpbnQiLCBvYnNlcnZhdGlvbi5maW5nZXJwcmludCkKICAgICAgICAgICAgLnB1dCgicF9rZXkiLCBvYnNlcnZhdGlvbi5pZGVtcG90ZW5jeUtleSkKICAgICAgICAgICAgLnB1dCgicF9kaXJlY3Rpb24iLCBvYnNlcnZhdGlvbi5kaXJlY3Rpb24pCiAgICAgICAgdmFsIHJlc3BvbnNlID0gcmVxdWVzdChwYXlsb2FkLnRvU3RyaW5nKCksIG51bGwsICJlbnZheF9pbmdlc3Rfbm90aWZpY2F0aW9uIikKICAgICAgICByZXR1cm4gd2hlbiAocmVzcG9uc2UuY29kZSkgewogICAgICAgICAgICAyMDAsIDIwMSAtPiBwYXJzZVN1Y2Nlc3MocmVzcG9uc2UuYm9keSkKICAgICAgICAgICAgNDAxLCA0MDMgLT4gRW52YXhTeW5jUmVzdWx0LlVuYXV0aG9yaXplZAogICAgICAgICAgICA0MDAsIDQwNCwgNDA5LCA0MjIgLT4gRW52YXhTeW5jUmVzdWx0LlJlamVjdGVkCiAgICAgICAgICAgIGVsc2UgLT4gRW52YXhTeW5jUmVzdWx0LlVuYXZhaWxhYmxlCiAgICAgICAgfQogICAgfQoKICAgIC8qKiBSZWdpc3RlcnMgdGhpcyBpbnN0YWxsYXRpb24gdGhyb3VnaCB0aGUgb3duZXItYXV0aGVudGljYXRlZCBSUEMuICovCiAgICBmdW4gcmVnaXN0ZXJEZXZpY2UoCiAgICAgICAgb3duZXJBY2Nlc3NUb2tlbjogU3RyaW5nLAogICAgICAgIHdvcmtzcGFjZUlkOiBTdHJpbmcsCiAgICAgICAgbGFiZWw6IFN0cmluZywKICAgICAgICBkZXZpY2VUb2tlbjogU3RyaW5nLAogICAgICAgIGlkZW1wb3RlbmN5S2V5OiBTdHJpbmcsCiAgICApOiBFbnZheERldmljZVJlZ2lzdHJhdGlvblJlc3VsdCB7CiAgICAgICAgaWYgKG93bmVyQWNjZXNzVG9rZW4uaXNCbGFuaygpIHx8IHdvcmtzcGFjZUlkLmlzQmxhbmsoKSB8fCBsYWJlbC5pc0JsYW5rKCkgfHwKICAgICAgICAgICAgIURFVklDRV9UT0tFTl9QQVRURVJOLm1hdGNoZXMoZGV2aWNlVG9rZW4pIHx8IGlkZW1wb3RlbmN5S2V5LmlzQmxhbmsoKSB8fAogICAgICAgICAgICBiYXNlVXJsLmlzQmxhbmsoKSB8fCBhbm9uS2V5LmlzQmxhbmsoKQogICAgICAgICkgcmV0dXJuIEVudmF4RGV2aWNlUmVnaXN0cmF0aW9uUmVzdWx0LlVuYXZhaWxhYmxlCiAgICAgICAgdmFsIHBheWxvYWQgPSBKU09OT2JqZWN0KCkKICAgICAgICAgICAgLnB1dCgicF93b3Jrc3BhY2UiLCB3b3Jrc3BhY2VJZCkKICAgICAgICAgICAgLnB1dCgicF9sYWJlbCIsIGxhYmVsLnRyaW0oKS50YWtlKDEyMCkpCiAgICAgICAgICAgIC5wdXQoInBfdG9rZW4iLCBkZXZpY2VUb2tlbikKICAgICAgICAgICAgLnB1dCgicF9rZXkiLCBpZGVtcG90ZW5jeUtleSkKICAgICAgICB2YWwgcmVzcG9uc2UgPSByZXF1ZXN0KHBheWxvYWQudG9TdHJpbmcoKSwgb3duZXJBY2Nlc3NUb2tlbiwgImVudmF4X3JlZ2lzdGVyX2RldmljZSIpCiAgICAgICAgcmV0dXJuIHdoZW4gKHJlc3BvbnNlLmNvZGUpIHsKICAgICAgICAgICAgMjAwLCAyMDEgLT4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgdmFsIHJvdyA9IEpTT05BcnJheShyZXNwb25zZS5ib2R5KS5vcHRKU09OT2JqZWN0KDApCiAgICAgICAgICAgICAgICAgICAgPzogcmV0dXJuQHJ1bkNhdGNoaW5nIEVudmF4RGV2aWNlUmVnaXN0cmF0aW9uUmVzdWx0LlVuYXZhaWxhYmxlCiAgICAgICAgICAgICAgICB2YWwgZGV2aWNlSWQgPSByb3cub3B0U3RyaW5nKCJkZXZpY2VfaWQiKQogICAgICAgICAgICAgICAgdmFsIHJldHVybmVkVG9rZW4gPSByb3cub3B0U3RyaW5nKCJkZXZpY2VfdG9rZW4iKQogICAgICAgICAgICAgICAgaWYgKGRldmljZUlkLmlzQmxhbmsoKSB8fCByZXR1cm5lZFRva2VuICE9IGRldmljZVRva2VuKSB7CiAgICAgICAgICAgICAgICAgICAgRW52YXhEZXZpY2VSZWdpc3RyYXRpb25SZXN1bHQuVW5hdmFpbGFibGUKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgRW52YXhEZXZpY2VSZWdpc3RyYXRpb25SZXN1bHQuU3VjY2VzcygKICAgICAgICAgICAgICAgICAgICAgICAgRW52YXhEZXZpY2VDcmVkZW50aWFscyh3b3Jrc3BhY2VJZCwgZGV2aWNlSWQsIHJldHVybmVkVG9rZW4pLAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfS5nZXRPckVsc2UgeyBFbnZheERldmljZVJlZ2lzdHJhdGlvblJlc3VsdC5VbmF2YWlsYWJsZSB9CiAgICAgICAgICAgIDQwMSwgNDAzIC0+IEVudmF4RGV2aWNlUmVnaXN0cmF0aW9uUmVzdWx0LlVuYXV0aG9yaXplZAogICAgICAgICAgICA0MDAsIDQwOSwgNDIyIC0+IEVudmF4RGV2aWNlUmVnaXN0cmF0aW9uUmVzdWx0LlJlamVjdGVkCiAgICAgICAgICAgIGVsc2UgLT4gRW52YXhEZXZpY2VSZWdpc3RyYXRpb25SZXN1bHQuVW5hdmFpbGFibGUKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGFyc2VTdWNjZXNzKGJvZHk6IFN0cmluZyk6IEVudmF4U3luY1Jlc3VsdCA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICB2YWwgcm93cyA9IEpTT05BcnJheShib2R5KQogICAgICAgIHZhbCByb3cgPSByb3dzLm9wdEpTT05PYmplY3QoMCkgPzogcmV0dXJuQHJ1bkNhdGNoaW5nIEVudmF4U3luY1Jlc3VsdC5TeW5jZWQobnVsbCwgbnVsbCkKICAgICAgICBFbnZheFN5bmNSZXN1bHQuU3luY2VkKAogICAgICAgICAgICBvYnNlcnZhdGlvbklkID0gcm93Lm9wdFN0cmluZygib2JzZXJ2YXRpb25faWQiKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfSwKICAgICAgICAgICAgY2FuZGlkYXRlSWQgPSByb3cub3B0U3RyaW5nKCJjYW5kaWRhdGVfaWQiKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfSwKICAgICAgICApCiAgICB9LmdldE9yRWxzZSB7IEVudmF4U3luY1Jlc3VsdC5VbmF2YWlsYWJsZSB9CgogICAgcHJpdmF0ZSBmdW4gcmVxdWVzdChib2R5OiBTdHJpbmcsIGJlYXJlclRva2VuOiBTdHJpbmc/LCBycGNOYW1lOiBTdHJpbmcpOiBSZXNwb25zZSB7CiAgICAgICAgaWYgKCFiYXNlVXJsLnN0YXJ0c1dpdGgoImh0dHBzOi8vIiwgaWdub3JlQ2FzZSA9IHRydWUpKSByZXR1cm4gUmVzcG9uc2UoLTEsICIiKQogICAgICAgIHZhciBjb25uZWN0aW9uOiBIdHRwVVJMQ29ubmVjdGlvbj8gPSBudWxsCiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIGNvbm5lY3Rpb24gPSBVUkwoCiAgICAgICAgICAgICAgICBiYXNlVXJsLnRyaW1FbmQoJy8nKSArICIvcmVzdC92MS9ycGMvJHJwY05hbWUiLAogICAgICAgICAgICApLm9wZW5Db25uZWN0aW9uKCkgYXMgSHR0cFVSTENvbm5lY3Rpb24KICAgICAgICAgICAgY29ubmVjdGlvbi5yZXF1ZXN0TWV0aG9kID0gIlBPU1QiCiAgICAgICAgICAgIGNvbm5lY3Rpb24uY29ubmVjdFRpbWVvdXQgPSAxMF8wMDAKICAgICAgICAgICAgY29ubmVjdGlvbi5yZWFkVGltZW91dCA9IDEwXzAwMAogICAgICAgICAgICBjb25uZWN0aW9uLmluc3RhbmNlRm9sbG93UmVkaXJlY3RzID0gZmFsc2UKICAgICAgICAgICAgY29ubmVjdGlvbi51c2VDYWNoZXMgPSBmYWxzZQogICAgICAgICAgICBjb25uZWN0aW9uLmRvT3V0cHV0ID0gdHJ1ZQogICAgICAgICAgICBjb25uZWN0aW9uLnNldFJlcXVlc3RQcm9wZXJ0eSgiQWNjZXB0IiwgImFwcGxpY2F0aW9uL2pzb24iKQogICAgICAgICAgICBjb25uZWN0aW9uLnNldFJlcXVlc3RQcm9wZXJ0eSgiQ29udGVudC1UeXBlIiwgImFwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9dXRmLTgiKQogICAgICAgICAgICBjb25uZWN0aW9uLnNldFJlcXVlc3RQcm9wZXJ0eSgiYXBpa2V5IiwgYW5vbktleSkKICAgICAgICAgICAgaWYgKCFiZWFyZXJUb2tlbi5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24uc2V0UmVxdWVzdFByb3BlcnR5KCJBdXRob3JpemF0aW9uIiwgIkJlYXJlciAkYmVhcmVyVG9rZW4iKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNvbm5lY3Rpb24ub3V0cHV0U3RyZWFtLnVzZSB7IGl0LndyaXRlKGJvZHkudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKSB9CiAgICAgICAgICAgIHZhbCBjb2RlID0gY29ubmVjdGlvbi5yZXNwb25zZUNvZGUKICAgICAgICAgICAgdmFsIHN0cmVhbSA9IGlmIChjb2RlIGluIDIwMC4uMjk5KSBjb25uZWN0aW9uLmlucHV0U3RyZWFtIGVsc2UgY29ubmVjdGlvbi5lcnJvclN0cmVhbQogICAgICAgICAgICBSZXNwb25zZShjb2RlLCBzdHJlYW0/LmJ1ZmZlcmVkUmVhZGVyKENoYXJzZXRzLlVURl84KT8udXNlIHsgaXQucmVhZFRleHQoKSB9Lm9yRW1wdHkoKSkKICAgICAgICB9IGNhdGNoIChfOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICBSZXNwb25zZSgtMSwgIiIpCiAgICAgICAgfSBjYXRjaCAoXzogSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKSB7CiAgICAgICAgICAgIFJlc3BvbnNlKC0xLCAiIikKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBjb25uZWN0aW9uPy5kaXNjb25uZWN0KCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIFJlc3BvbnNlKHZhbCBjb2RlOiBJbnQsIHZhbCBib2R5OiBTdHJpbmcpCgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIHZhbCBSQU5ET00gPSBTZWN1cmVSYW5kb20oKQogICAgICAgIHByaXZhdGUgdmFsIERFVklDRV9UT0tFTl9QQVRURVJOID0gUmVnZXgoIlswLTlhLWZdezY0fSIpCgogICAgICAgIGludGVybmFsIGZ1biBnZW5lcmF0ZURldmljZVRva2VuKCk6IFN0cmluZyB7CiAgICAgICAgICAgIHZhbCBieXRlcyA9IEJ5dGVBcnJheSgzMikKICAgICAgICAgICAgUkFORE9NLm5leHRCeXRlcyhieXRlcykKICAgICAgICAgICAgcmV0dXJuIGJ5dGVzLmpvaW5Ub1N0cmluZygiIikgeyBieXRlIC0+ICIlMDJ4Ii5mb3JtYXQoYnl0ZSkgfQogICAgICAgIH0KICAgIH0KfQoKcHJpdmF0ZSBmdW4gSlNPTk9iamVjdC5wdXROdWxsYWJsZShuYW1lOiBTdHJpbmcsIHZhbHVlOiBBbnk/KTogSlNPTk9iamVjdCA9IGFwcGx5IHsKICAgIGlmICh2YWx1ZSA9PSBudWxsKSBwdXQobmFtZSwgSlNPTk9iamVjdC5OVUxMKSBlbHNlIHB1dChuYW1lLCB2YWx1ZSkKfQo=
+package co.asssie.qrlibre.data
+
+import org.json.JSONArray
+import org.json.JSONObject
+import java.io.IOException
+import java.net.HttpURLConnection
+import java.net.URL
+import java.security.SecureRandom
+
+internal data class EnvaxDeviceCredentials(
+    val workspaceId: String,
+    val deviceId: String,
+    val token: String,
+)
+
+internal sealed interface EnvaxSyncResult {
+    data class Synced(val observationId: String?, val candidateId: String?) : EnvaxSyncResult
+    object Unauthorized : EnvaxSyncResult
+    object Rejected : EnvaxSyncResult
+    object Unavailable : EnvaxSyncResult
+}
+
+internal sealed interface EnvaxDeviceRegistrationResult {
+    data class Success(val credentials: EnvaxDeviceCredentials) : EnvaxDeviceRegistrationResult
+    object Unauthorized : EnvaxDeviceRegistrationResult
+    object Rejected : EnvaxDeviceRegistrationResult
+    object Unavailable : EnvaxDeviceRegistrationResult
+}
+
+/**
+ * Minimal PostgREST client for the ENVAX observation contract.
+ * It sends parsed facts only; notification title/body never cross this boundary.
+ */
+internal class EnvaxSyncClient(
+    private val baseUrl: String,
+    private val anonKey: String,
+) {
+    fun ingest(
+        credentials: EnvaxDeviceCredentials,
+        observation: NotificationObservation,
+    ): EnvaxSyncResult {
+        if (credentials.workspaceId.isBlank() || credentials.deviceId.isBlank() ||
+            credentials.token.isBlank() || baseUrl.isBlank() || anonKey.isBlank()
+        ) return EnvaxSyncResult.Unavailable
+        // Older outbox rows carry a SHA-256 hex key; RPC expects uuid.
+        val rpcKey = envaxObservationRpcKey(observation.idempotencyKey)
+            ?: return EnvaxSyncResult.Rejected
+        if (!isRemoteFinancialObservation(observation)) return EnvaxSyncResult.Rejected
+        val payload = JSONObject()
+            .put("p_device", credentials.deviceId)
+            .put("p_token", credentials.token)
+            .put("p_provider", observation.provider)
+            .put("p_source_package", observation.sourcePackage)
+            .put("p_observed_at", java.time.Instant.ofEpochMilli(observation.observedAtEpochMs).toString())
+            .putNullable("p_amount_minor", observation.amountMinor)
+            .putNullable("p_currency", observation.currency)
+            .putNullable("p_reference", observation.reference)
+            .put("p_fingerprint", observation.fingerprint)
+            .put("p_key", rpcKey)
+            .put("p_direction", observation.direction)
+        val response = request(payload.toString(), null, "envax_ingest_notification")
+        return when (response.code) {
+            200, 201 -> parseSuccess(response.body)
+            401, 403 -> EnvaxSyncResult.Unauthorized
+            400, 409, 422 -> {
+                val message = runCatching { JSONObject(response.body).optString("message") }.getOrDefault("")
+                when (message) {
+                    "DEVICE_REVOKED", "DEVICE_UNAUTHORIZED", "FORBIDDEN" -> EnvaxSyncResult.Unauthorized
+                    "INVALID_NOTIFICATION", "IDEMPOTENCY_CONFLICT" -> EnvaxSyncResult.Rejected
+                    else -> EnvaxSyncResult.Unavailable
+                }
+            }
+            404 -> EnvaxSyncResult.Unavailable
+            else -> EnvaxSyncResult.Unavailable
+        }
+    }
+
+    /** Registers this installation through the owner-authenticated RPC. */
+    fun registerDevice(
+        ownerAccessToken: String,
+        workspaceId: String,
+        label: String,
+        deviceToken: String,
+        idempotencyKey: String,
+    ): EnvaxDeviceRegistrationResult {
+        if (ownerAccessToken.isBlank() || workspaceId.isBlank() || label.isBlank() ||
+            !DEVICE_TOKEN_PATTERN.matches(deviceToken) || idempotencyKey.isBlank() ||
+            baseUrl.isBlank() || anonKey.isBlank()
+        ) return EnvaxDeviceRegistrationResult.Unavailable
+        val payload = JSONObject()
+            .put("p_workspace", workspaceId)
+            .put("p_label", label.trim().take(120))
+            .put("p_token", deviceToken)
+            .put("p_key", idempotencyKey)
+        val response = request(payload.toString(), ownerAccessToken, "envax_register_device")
+        return when (response.code) {
+            200, 201 -> runCatching {
+                val row = JSONArray(response.body).optJSONObject(0)
+                    ?: return@runCatching EnvaxDeviceRegistrationResult.Unavailable
+                val deviceId = row.optString("device_id")
+                val returnedToken = row.optString("device_token")
+                if (deviceId.isBlank() || returnedToken != deviceToken) {
+                    EnvaxDeviceRegistrationResult.Unavailable
+                } else {
+                    EnvaxDeviceRegistrationResult.Success(
+                        EnvaxDeviceCredentials(workspaceId, deviceId, returnedToken),
+                    )
+                }
+            }.getOrElse { EnvaxDeviceRegistrationResult.Unavailable }
+            401, 403 -> EnvaxDeviceRegistrationResult.Unauthorized
+            400, 409, 422 -> EnvaxDeviceRegistrationResult.Rejected
+            else -> EnvaxDeviceRegistrationResult.Unavailable
+        }
+    }
+
+    private fun parseSuccess(body: String): EnvaxSyncResult = runCatching {
+        val rows = JSONArray(body)
+        val row = rows.optJSONObject(0) ?: return@runCatching EnvaxSyncResult.Unavailable
+        val observationId = row.optString("observation_id").takeIf(::isEnvaxUuid)
+            ?: return@runCatching EnvaxSyncResult.Unavailable
+        val candidateId = row.optString("candidate_id").takeIf(::isEnvaxUuid)
+            ?: return@runCatching EnvaxSyncResult.Unavailable
+        EnvaxSyncResult.Synced(observationId, candidateId)
+    }.getOrElse { EnvaxSyncResult.Unavailable }
+
+    private fun request(body: String, bearerToken: String?, rpcName: String): Response {
+        if (!baseUrl.startsWith("https://", ignoreCase = true)) return Response(-1, "")
+        var connection: HttpURLConnection? = null
+        return try {
+            connection = URL(
+                baseUrl.trimEnd('/') + "/rest/v1/rpc/$rpcName",
+            ).openConnection() as HttpURLConnection
+            connection.requestMethod = "POST"
+            connection.connectTimeout = 10_000
+            connection.readTimeout = 10_000
+            connection.instanceFollowRedirects = false
+            connection.useCaches = false
+            connection.doOutput = true
+            connection.setRequestProperty("Accept", "application/json")
+            connection.setRequestProperty("Content-Type", "application/json; charset=utf-8")
+            connection.setRequestProperty("apikey", anonKey)
+            if (!bearerToken.isNullOrBlank()) {
+                connection.setRequestProperty("Authorization", "Bearer $bearerToken")
+            }
+            connection.outputStream.use { it.write(body.toByteArray(Charsets.UTF_8)) }
+            val code = connection.responseCode
+            val stream = if (code in 200..299) connection.inputStream else connection.errorStream
+            Response(code, stream?.bufferedReader(Charsets.UTF_8)?.use { it.readText() }.orEmpty())
+        } catch (_: IOException) {
+            Response(-1, "")
+        } catch (_: IllegalArgumentException) {
+            Response(-1, "")
+        } finally {
+            connection?.disconnect()
+        }
+    }
+
+    private data class Response(val code: Int, val body: String)
+
+    private companion object {
+        private val RANDOM = SecureRandom()
+        private val DEVICE_TOKEN_PATTERN = Regex("[0-9a-f]{64}")
+
+        internal fun generateDeviceToken(): String {
+            val bytes = ByteArray(32)
+            RANDOM.nextBytes(bytes)
+            return bytes.joinToString("") { byte -> "%02x".format(byte) }
+        }
+    }
+}
+
+private fun JSONObject.putNullable(name: String, value: Any?): JSONObject = apply {
+    if (value == null) put(name, JSONObject.NULL) else put(name, value)
+}

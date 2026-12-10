@@ -1,1 +1,39 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhCgovKiogRHJhaW5zIHRoZSBkdXJhYmxlIG91dGJveDsgY2FsbGVycyBkZWNpZGUgd2hlbiB0byBydW4gaXQgb2ZmIHRoZSBtYWluIHRocmVhZC4gKi8KaW50ZXJuYWwgY2xhc3MgRW52YXhTeW5jQ29vcmRpbmF0b3IoCiAgICBwcml2YXRlIHZhbCBkYjogQ2FwdHVyZXNEYiwKICAgIHByaXZhdGUgdmFsIGNsaWVudDogRW52YXhTeW5jQ2xpZW50LAopIHsKICAgIGZ1biBzeW5jKGNyZWRlbnRpYWxzOiBFbnZheERldmljZUNyZWRlbnRpYWxzLCBsaW1pdDogSW50ID0gMjUpOiBJbnQgewogICAgICAgIHZhciBjb21wbGV0ZWQgPSAwCiAgICAgICAgZm9yIChwZW5kaW5nIGluIGRiLnBlbmRpbmdOb3RpZmljYXRpb25PYnNlcnZhdGlvbnMobGltaXQpKSB7CiAgICAgICAgICAgIHZhbCBvYnNlcnZhdGlvbiA9IE5vdGlmaWNhdGlvbk9ic2VydmF0aW9uKAogICAgICAgICAgICAgICAgcHJvdmlkZXIgPSBwZW5kaW5nLnByb3ZpZGVyLAogICAgICAgICAgICAgICAgc291cmNlUGFja2FnZSA9IHBlbmRpbmcuc291cmNlUGFja2FnZSwKICAgICAgICAgICAgICAgIGRpcmVjdGlvbiA9IHBlbmRpbmcuZGlyZWN0aW9uLAogICAgICAgICAgICAgICAgYW1vdW50TWlub3IgPSBwZW5kaW5nLmFtb3VudE1pbm9yLAogICAgICAgICAgICAgICAgY3VycmVuY3kgPSBwZW5kaW5nLmN1cnJlbmN5LAogICAgICAgICAgICAgICAgcmVmZXJlbmNlID0gcGVuZGluZy5yZWZlcmVuY2UsCiAgICAgICAgICAgICAgICBvYnNlcnZlZEF0RXBvY2hNcyA9IHBlbmRpbmcub2JzZXJ2ZWRBdEVwb2NoTXMsCiAgICAgICAgICAgICAgICBmaW5nZXJwcmludCA9IHBlbmRpbmcuZmluZ2VycHJpbnQsCiAgICAgICAgICAgICAgICBpZGVtcG90ZW5jeUtleSA9IHBlbmRpbmcuaWRlbXBvdGVuY3lLZXksCiAgICAgICAgICAgICkKICAgICAgICAgICAgd2hlbiAodmFsIHJlc3VsdCA9IGNsaWVudC5pbmdlc3QoY3JlZGVudGlhbHMsIG9ic2VydmF0aW9uKSkgewogICAgICAgICAgICAgICAgaXMgRW52YXhTeW5jUmVzdWx0LlN5bmNlZCAtPiB7CiAgICAgICAgICAgICAgICAgICAgZGIubWFya09ic2VydmF0aW9uU3luY2VkKHBlbmRpbmcuY2FwdHVyZUlkKQogICAgICAgICAgICAgICAgICAgIGNvbXBsZXRlZCsrCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBFbnZheFN5bmNSZXN1bHQuUmVqZWN0ZWQgLT4gZGIubWFya09ic2VydmF0aW9uUmVqZWN0ZWQocGVuZGluZy5jYXB0dXJlSWQsICJiYWNrZW5kX3JlamVjdGVkIikKICAgICAgICAgICAgICAgIEVudmF4U3luY1Jlc3VsdC5VbmF1dGhvcml6ZWQgLT4gZGIubWFya09ic2VydmF0aW9uUmV0cnkocGVuZGluZy5jYXB0dXJlSWQsICJ1bmF1dGhvcml6ZWQiKQogICAgICAgICAgICAgICAgRW52YXhTeW5jUmVzdWx0LlVuYXZhaWxhYmxlIC0+IGRiLm1hcmtPYnNlcnZhdGlvblJldHJ5KHBlbmRpbmcuY2FwdHVyZUlkLCAidW5hdmFpbGFibGUiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBjb21wbGV0ZWQKICAgIH0KfQo=
+package co.asssie.qrlibre.data
+
+/** Drains the durable outbox; callers decide when to run it off the main thread. */
+internal class EnvaxSyncCoordinator(
+    private val db: CapturesDb,
+    private val client: EnvaxSyncClient,
+) {
+    fun sync(credentials: EnvaxDeviceCredentials, limit: Int = 25): Int {
+        var completed = 0
+        for (pending in db.pendingNotificationObservations(limit)) {
+            val observation = NotificationObservation(
+                provider = pending.provider,
+                sourcePackage = pending.sourcePackage,
+                direction = pending.direction,
+                amountMinor = pending.amountMinor,
+                currency = pending.currency,
+                reference = pending.reference,
+                observedAtEpochMs = pending.observedAtEpochMs,
+                fingerprint = pending.fingerprint,
+                idempotencyKey = pending.idempotencyKey,
+            )
+            // Legacy general notifications remain in local history, not remote finance.
+            if (!isRemoteFinancialObservation(observation)) {
+                db.markObservationRejected(pending.captureId, "local_only_nonfinancial")
+                continue
+            }
+            when (val result = client.ingest(credentials, observation)) {
+                is EnvaxSyncResult.Synced -> {
+                    db.markObservationSynced(pending.captureId)
+                    completed++
+                }
+                EnvaxSyncResult.Rejected -> db.markObservationRejected(pending.captureId, "backend_rejected")
+                EnvaxSyncResult.Unauthorized -> db.markObservationRetry(pending.captureId, "unauthorized")
+                EnvaxSyncResult.Unavailable -> db.markObservationRetry(pending.captureId, "unavailable")
+            }
+        }
+        return completed
+    }
+}
