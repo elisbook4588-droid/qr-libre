@@ -17,7 +17,7 @@ class NotificationObservationTest {
         )
 
         assertEquals("Nequi", result.provider)
-        assertEquals(2_500_000, result.amountMinor)
+        assertEquals(2_500_000L, result.amountMinor)
         assertEquals("COP", result.currency)
         assertEquals(64, result.fingerprint.length)
         assertEquals(64, result.idempotencyKey.length)
@@ -36,3 +36,4 @@ class NotificationObservationTest {
         assertNotEquals(first.fingerprint, later.fingerprint)
     }
 }
+
