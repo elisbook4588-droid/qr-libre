@@ -1,1 +1,358 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhDQoNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGVudFZhbHVlcw0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgYW5kcm9pZC5kYXRhYmFzZS5DdXJzb3INCmltcG9ydCBhbmRyb2lkLmRhdGFiYXNlLnNxbGl0ZS5TUUxpdGVEYXRhYmFzZQ0KaW1wb3J0IGFuZHJvaWQuZGF0YWJhc2Uuc3FsaXRlLlNRTGl0ZU9wZW5IZWxwZXINCg0KY2xhc3MgQ2FwdHVyZXNEYiBwcml2YXRlIGNvbnN0cnVjdG9yKGNvbnRleHQ6IENvbnRleHQpIDoNCiAgICBTUUxpdGVPcGVuSGVscGVyKGNvbnRleHQsIERCX05BTUUsIG51bGwsIERCX1ZFUlNJT04pIHsNCg0KICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShkYjogU1FMaXRlRGF0YWJhc2UpIHsNCiAgICAgICAgZGIuZXhlY1NRTCgNCiAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgQ1JFQVRFIFRBQkxFIGNhcHR1cmVzKA0KICAgICAgICAgICAgICAgIGlkIElOVEVHRVIgUFJJTUFSWSBLRVkgQVVUT0lOQ1JFTUVOVCwNCiAgICAgICAgICAgICAgICBgcGFja2FnZWAgVEVYVCBOT1QgTlVMTCwNCiAgICAgICAgICAgICAgICBhcHAgVEVYVCBOT1QgTlVMTCwNCiAgICAgICAgICAgICAgICB0aXRsZSBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGJvZHkgVEVYVCBOT1QgTlVMTCwNCiAgICAgICAgICAgICAgICBlcG9jaF9tcyBJTlRFR0VSIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIHZlcmRpY3QgVEVYVA0KICAgICAgICAgICAgKQ0KICAgICAgICAgICAgIiIiLnRyaW1JbmRlbnQoKSwNCiAgICAgICAgKQ0KICAgICAgICBjcmVhdGVPdXRib3hUYWJsZShkYikNCiAgICAgICAgZGIuZXhlY1NRTCgiQ1JFQVRFIElOREVYIGlkeF9jYXB0dXJlc19lcG9jaF9tcyBPTiBjYXB0dXJlcyhlcG9jaF9tcyBERVNDKSIpDQogICAgfQ0KDQogICAgb3ZlcnJpZGUgZnVuIG9uVXBncmFkZShkYjogU1FMaXRlRGF0YWJhc2UsIG9sZFZlcnNpb246IEludCwgbmV3VmVyc2lvbjogSW50KSB7DQogICAgICAgIC8vIFZlcnNpb24gMiBhZGRzIHRoZSBvd25lcidzIGNsYXNzaWZpY2F0aW9uLiBFeGlzdGluZyByb3dzIGtlZXAgdGhlaXINCiAgICAgICAgLy8gZGF0YSBhbmQgZ2V0IGEgbnVsbCB2ZXJkaWN0OyB0aGUgdGFibGUgaXMgbmV2ZXIgZHJvcHBlZC4NCiAgICAgICAgaWYgKG9sZFZlcnNpb24gPCAyKSB7DQogICAgICAgICAgICBkYi5leGVjU1FMKCJBTFRFUiBUQUJMRSBjYXB0dXJlcyBBREQgQ09MVU1OIHZlcmRpY3QgVEVYVCIpDQogICAgICAgIH0NCiAgICAgICAgaWYgKG9sZFZlcnNpb24gPCAzKSB7DQogICAgICAgICAgICBjcmVhdGVPdXRib3hUYWJsZShkYikNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIGNyZWF0ZU91dGJveFRhYmxlKGRiOiBTUUxpdGVEYXRhYmFzZSkgew0KICAgICAgICBkYi5leGVjU1FMKA0KICAgICAgICAgICAgIiIiDQogICAgICAgICAgICBDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBub3RpZmljYXRpb25fb3V0Ym94KA0KICAgICAgICAgICAgICAgIGNhcHR1cmVfaWQgSU5URUdFUiBQUklNQVJZIEtFWSwNCiAgICAgICAgICAgICAgICBwcm92aWRlciBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIHNvdXJjZV9wYWNrYWdlIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgZGlyZWN0aW9uIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYW1vdW50X21pbm9yIElOVEVHRVIsDQogICAgICAgICAgICAgICAgY3VycmVuY3kgVEVYVCwNCiAgICAgICAgICAgICAgICByZWZlcmVuY2UgVEVYVCwNCiAgICAgICAgICAgICAgICBvYnNlcnZlZF9hdCBJTlRFR0VSIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGZpbmdlcnByaW50IFRFWFQgTk9UIE5VTEwgVU5JUVVFLA0KICAgICAgICAgICAgICAgIGlkZW1wb3RlbmN5X2tleSBURVhUIE5PVCBOVUxMIFVOSVFVRSwNCiAgICAgICAgICAgICAgICBzdGF0ZSBURVhUIE5PVCBOVUxMIERFRkFVTFQgJ3BlbmRpbmcnLA0KICAgICAgICAgICAgICAgIGF0dGVtcHRzIElOVEVHRVIgTk9UIE5VTEwgREVGQVVMVCAwLA0KICAgICAgICAgICAgICAgIGxhc3RfZXJyb3IgVEVYVCwNCiAgICAgICAgICAgICAgICBuZXh0X2F0dGVtcHRfYXQgSU5URUdFUiwNCiAgICAgICAgICAgICAgICBGT1JFSUdOIEtFWShjYXB0dXJlX2lkKSBSRUZFUkVOQ0VTIGNhcHR1cmVzKGlkKSBPTiBERUxFVEUgQ0FTQ0FERQ0KICAgICAgICAgICAgKQ0KICAgICAgICAgICAgIiIiLnRyaW1JbmRlbnQoKSwNCiAgICAgICAgKQ0KICAgICAgICBkYi5leGVjU1FMKCJDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBpZHhfbm90aWZpY2F0aW9uX291dGJveF9wZW5kaW5nIE9OIG5vdGlmaWNhdGlvbl9vdXRib3goc3RhdGUsIG5leHRfYXR0ZW1wdF9hdCwgb2JzZXJ2ZWRfYXQpIikNCiAgICB9DQoNCiAgICAvKiogUmV0dXJucyB0aGUgbmV3IHJvdyBpZCwgb3IgLTEgd2hlbiB0aGUgaW5zZXJ0IGZhaWxlZC4gKi8NCiAgICBmdW4gaW5zZXJ0Q2FwdHVyZSgNCiAgICAgICAgcGFja2FnZU5hbWU6IFN0cmluZywNCiAgICAgICAgYXBwOiBTdHJpbmcsDQogICAgICAgIHRpdGxlOiBTdHJpbmcsDQogICAgICAgIGJvZHk6IFN0cmluZywNCiAgICAgICAgZXBvY2hNczogTG9uZywNCiAgICApOiBMb25nIHsNCiAgICAgICAgdmFsIHZhbHVlcyA9IENvbnRlbnRWYWx1ZXMoKS5hcHBseSB7DQogICAgICAgICAgICBwdXQoImBwYWNrYWdlYCIsIHBhY2thZ2VOYW1lKQ0KICAgICAgICAgICAgcHV0KCJhcHAiLCBhcHApDQogICAgICAgICAgICBwdXQoInRpdGxlIiwgdGl0bGUpDQogICAgICAgICAgICBwdXQoImJvZHkiLCBib2R5KQ0KICAgICAgICAgICAgcHV0KCJlcG9jaF9tcyIsIGVwb2NoTXMpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHdyaXRhYmxlRGF0YWJhc2UuaW5zZXJ0KCJjYXB0dXJlcyIsIG51bGwsIHZhbHVlcykNCiAgICB9DQoNCiAgICAvKiogUXVldWVzIHBhcnNlZCBmYWN0cyBmb3IgYXV0aGVudGljYXRlZCBzeW5jOyByYXcgbm90aWZpY2F0aW9uIHRleHQgbmV2ZXIgZW50ZXJzIHRoaXMgdGFibGUuICovDQogICAgZnVuIGVucXVldWVPYnNlcnZhdGlvbihjYXB0dXJlSWQ6IExvbmcsIG9ic2VydmF0aW9uOiBOb3RpZmljYXRpb25PYnNlcnZhdGlvbik6IEJvb2xlYW4gew0KICAgICAgICB2YWwgdmFsdWVzID0gQ29udGVudFZhbHVlcygpLmFwcGx5IHsNCiAgICAgICAgICAgIHB1dCgiY2FwdHVyZV9pZCIsIGNhcHR1cmVJZCkNCiAgICAgICAgICAgIHB1dCgicHJvdmlkZXIiLCBvYnNlcnZhdGlvbi5wcm92aWRlcikNCiAgICAgICAgICAgIHB1dCgic291cmNlX3BhY2thZ2UiLCBvYnNlcnZhdGlvbi5zb3VyY2VQYWNrYWdlKQ0KICAgICAgICAgICAgcHV0KCJkaXJlY3Rpb24iLCBvYnNlcnZhdGlvbi5kaXJlY3Rpb24pDQogICAgICAgICAgICBvYnNlcnZhdGlvbi5hbW91bnRNaW5vcj8ubGV0IHsgcHV0KCJhbW91bnRfbWlub3IiLCBpdCkgfSA/OiBwdXROdWxsKCJhbW91bnRfbWlub3IiKQ0KICAgICAgICAgICAgb2JzZXJ2YXRpb24uY3VycmVuY3k/LmxldCB7IHB1dCgiY3VycmVuY3kiLCBpdCkgfSA/OiBwdXROdWxsKCJjdXJyZW5jeSIpDQogICAgICAgICAgICBvYnNlcnZhdGlvbi5yZWZlcmVuY2U/LmxldCB7IHB1dCgicmVmZXJlbmNlIiwgaXQpIH0gPzogcHV0TnVsbCgicmVmZXJlbmNlIikNCiAgICAgICAgICAgIHB1dCgib2JzZXJ2ZWRfYXQiLCBvYnNlcnZhdGlvbi5vYnNlcnZlZEF0RXBvY2hNcykNCiAgICAgICAgICAgIHB1dCgiZmluZ2VycHJpbnQiLCBvYnNlcnZhdGlvbi5maW5nZXJwcmludCkNCiAgICAgICAgICAgIHB1dCgiaWRlbXBvdGVuY3lfa2V5Iiwgb2JzZXJ2YXRpb24uaWRlbXBvdGVuY3lLZXkpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHdyaXRhYmxlRGF0YWJhc2UuaW5zZXJ0V2l0aE9uQ29uZmxpY3QoDQogICAgICAgICAgICAibm90aWZpY2F0aW9uX291dGJveCIsDQogICAgICAgICAgICBudWxsLA0KICAgICAgICAgICAgdmFsdWVzLA0KICAgICAgICAgICAgU1FMaXRlRGF0YWJhc2UuQ09ORkxJQ1RfSUdOT1JFLA0KICAgICAgICApICE9IC0xTA0KICAgIH0NCg0KICAgIGZ1biBwZW5kaW5nTm90aWZpY2F0aW9uT2JzZXJ2YXRpb25zKGxpbWl0OiBJbnQgPSAyNSk6IExpc3Q8UGVuZGluZ05vdGlmaWNhdGlvbk9ic2VydmF0aW9uPiB7DQogICAgICAgIHZhbCByZXN1bHQgPSBtdXRhYmxlTGlzdE9mPFBlbmRpbmdOb3RpZmljYXRpb25PYnNlcnZhdGlvbj4oKQ0KICAgICAgICByZWFkYWJsZURhdGFiYXNlLnF1ZXJ5KA0KICAgICAgICAgICAgIm5vdGlmaWNhdGlvbl9vdXRib3giLA0KICAgICAgICAgICAgT1VUQk9YX0NPTFVNTlMsDQogICAgICAgICAgICAic3RhdGUgSU4gKCdwZW5kaW5nJywgJ3JldHJ5JykgQU5EIChuZXh0X2F0dGVtcHRfYXQgSVMgTlVMTCBPUiBuZXh0X2F0dGVtcHRfYXQgPD0gPykiLA0KICAgICAgICAgICAgYXJyYXlPZihTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKS50b1N0cmluZygpKSwNCiAgICAgICAgICAgIG51bGwsDQogICAgICAgICAgICBudWxsLA0KICAgICAgICAgICAgIm9ic2VydmVkX2F0IEFTQywgY2FwdHVyZV9pZCBBU0MiLA0KICAgICAgICAgICAgbGltaXQuY29lcmNlSW4oMSwgMTAwKS50b1N0cmluZygpLA0KICAgICAgICApLnVzZSB7IGN1cnNvciAtPg0KICAgICAgICAgICAgd2hpbGUgKGN1cnNvci5tb3ZlVG9OZXh0KCkpIHsNCiAgICAgICAgICAgICAgICByZXN1bHQgKz0gY3Vyc29yLnRvUGVuZGluZ09ic2VydmF0aW9uKCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gcmVzdWx0DQogICAgfQ0KDQogICAgZnVuIG1hcmtPYnNlcnZhdGlvblN5bmNlZChjYXB0dXJlSWQ6IExvbmcpIHsNCiAgICAgICAgd3JpdGFibGVEYXRhYmFzZS51cGRhdGUoDQogICAgICAgICAgICAibm90aWZpY2F0aW9uX291dGJveCIsDQogICAgICAgICAgICBDb250ZW50VmFsdWVzKCkuYXBwbHkgew0KICAgICAgICAgICAgICAgIHB1dCgic3RhdGUiLCAic3luY2VkIikNCiAgICAgICAgICAgICAgICBwdXROdWxsKCJsYXN0X2Vycm9yIikNCiAgICAgICAgICAgICAgICBwdXROdWxsKCJuZXh0X2F0dGVtcHRfYXQiKQ0KICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICJjYXB0dXJlX2lkID0gPyIsDQogICAgICAgICAgICBhcnJheU9mKGNhcHR1cmVJZC50b1N0cmluZygpKSwNCiAgICAgICAgKQ0KICAgIH0NCg0KICAgIGZ1biBtYXJrT2JzZXJ2YXRpb25SZXRyeShjYXB0dXJlSWQ6IExvbmcsIGVycm9yOiBTdHJpbmc/KSB7DQogICAgICAgIHdyaXRhYmxlRGF0YWJhc2UuZXhlY1NRTCgNCiAgICAgICAgICAgICJVUERBVEUgbm90aWZpY2F0aW9uX291dGJveCBTRVQgc3RhdGU9J3JldHJ5JywgYXR0ZW1wdHM9YXR0ZW1wdHMrMSwgbGFzdF9lcnJvcj0/LCBuZXh0X2F0dGVtcHRfYXQ9PyBXSEVSRSBjYXB0dXJlX2lkPT8iLA0KICAgICAgICAgICAgYXJyYXlPZihlcnJvcj8udGFrZSgyNDApLCBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSArIFJFVFJZX0RFTEFZX01TLCBjYXB0dXJlSWQpLA0KICAgICAgICApDQogICAgfQ0KDQogICAgZnVuIG1hcmtPYnNlcnZhdGlvblJlamVjdGVkKGNhcHR1cmVJZDogTG9uZywgZXJyb3I6IFN0cmluZz8pIHsNCiAgICAgICAgd3JpdGFibGVEYXRhYmFzZS51cGRhdGUoDQogICAgICAgICAgICAibm90aWZpY2F0aW9uX291dGJveCIsDQogICAgICAgICAgICBDb250ZW50VmFsdWVzKCkuYXBwbHkgew0KICAgICAgICAgICAgICAgIHB1dCgic3RhdGUiLCAicmVqZWN0ZWQiKQ0KICAgICAgICAgICAgICAgIHB1dCgibGFzdF9lcnJvciIsIGVycm9yPy50YWtlKDI0MCkpDQogICAgICAgICAgICAgICAgcHV0TnVsbCgibmV4dF9hdHRlbXB0X2F0IikNCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICAiY2FwdHVyZV9pZCA9ID8iLA0KICAgICAgICAgICAgYXJyYXlPZihjYXB0dXJlSWQudG9TdHJpbmcoKSksDQogICAgICAgICkNCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiBUcnVlIHdoZW4gYW4gaWRlbnRpY2FsIGNhcHR1cmUgd2FzIHN0b3JlZCB3aXRoaW4gW3dpbmRvd01zXSBvZg0KICAgICAqIFtlcG9jaE1zXS4gVGhlIGxpc3RlbmVyIGdldHMgYG9uTm90aWZpY2F0aW9uUG9zdGVkYCBtb3JlIHRoYW4gb25jZSBmb3IgYQ0KICAgICAqIHNpbmdsZSBwb3N0OyB0aGlzIGd1YXJkIGtlZXBzIHRoZSBzZWNvbmQgY2FsbGJhY2sgZnJvbSBpbnNlcnRpbmcgYSByb3cuDQogICAgICovDQogICAgZnVuIGhhc1JlY2VudER1cGxpY2F0ZSgNCiAgICAgICAgcGFja2FnZU5hbWU6IFN0cmluZywNCiAgICAgICAgdGl0bGU6IFN0cmluZywNCiAgICAgICAgYm9keTogU3RyaW5nLA0KICAgICAgICBlcG9jaE1zOiBMb25nLA0KICAgICAgICB3aW5kb3dNczogTG9uZyA9IDNfMDAwLA0KICAgICk6IEJvb2xlYW4gPSByZWFkYWJsZURhdGFiYXNlLnJhd1F1ZXJ5KA0KICAgICAgICAiU0VMRUNUIDEgRlJPTSBjYXB0dXJlcyAiICsNCiAgICAgICAgICAgICJXSEVSRSBgcGFja2FnZWAgPSA/IEFORCB0aXRsZSA9ID8gQU5EIGJvZHkgPSA/ICIgKw0KICAgICAgICAgICAgIkFORCBlcG9jaF9tcyBCRVRXRUVOID8gQU5EID8gTElNSVQgMSIsDQogICAgICAgIGFycmF5T2YoDQogICAgICAgICAgICBwYWNrYWdlTmFtZSwNCiAgICAgICAgICAgIHRpdGxlLA0KICAgICAgICAgICAgYm9keSwNCiAgICAgICAgICAgIChlcG9jaE1zIC0gd2luZG93TXMpLnRvU3RyaW5nKCksDQogICAgICAgICAgICAoZXBvY2hNcyArIHdpbmRvd01zKS50b1N0cmluZygpLA0KICAgICAgICApLA0KICAgICkudXNlIHsgY3Vyc29yIC0+IGN1cnNvci5tb3ZlVG9GaXJzdCgpIH0NCg0KICAgIC8qKiBOZXdlc3QgZmlyc3QuIFRoZSBoaXN0b3J5IHNjcmVlbiBrZWVwcyBhIGJvdW5kZWQgbGlzdC4gKi8NCiAgICBmdW4gcmVjZW50Q2FwdHVyZXMobGltaXQ6IEludCA9IERFRkFVTFRfTElNSVQpOiBMaXN0PENhcHR1cmU+IHsNCiAgICAgICAgdmFsIGNhcHR1cmVzID0gbXV0YWJsZUxpc3RPZjxDYXB0dXJlPigpDQogICAgICAgIHJlYWRhYmxlRGF0YWJhc2UucXVlcnkoDQogICAgICAgICAgICAiY2FwdHVyZXMiLA0KICAgICAgICAgICAgQ0FQVFVSRV9DT0xVTU5TLA0KICAgICAgICAgICAgbnVsbCwNCiAgICAgICAgICAgIG51bGwsDQogICAgICAgICAgICBudWxsLA0KICAgICAgICAgICAgbnVsbCwNCiAgICAgICAgICAgICJlcG9jaF9tcyBERVNDLCBpZCBERVNDIiwNCiAgICAgICAgICAgIGxpbWl0LnRvU3RyaW5nKCksDQogICAgICAgICkudXNlIHsgY3Vyc29yIC0+DQogICAgICAgICAgICB3aGlsZSAoY3Vyc29yLm1vdmVUb05leHQoKSkgew0KICAgICAgICAgICAgICAgIGNhcHR1cmVzICs9IGN1cnNvci50b0NhcHR1cmUoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBjYXB0dXJlcw0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIEV2ZXJ5IHJvdyBpbiBbc3RhcnRNc0luY2x1c2l2ZSwgZW5kTXNFeGNsdXNpdmUpLCBuZXdlc3QgZmlyc3QsIHdpdGhvdXQNCiAgICAgKiB0aGUgZGlzcGxheSBsaW1pdC4gVGhlIGhpc3RvcnkgY291bnRzIHRvZGF5J3MgdmlzaWJsZSBub3RpY2VzIGZyb20gdGhlc2UNCiAgICAgKiByb3dzLCBzbyBhIHRydW5jYXRlZCBsaXN0IGNhbiBuZXZlciBzaHJpbmsgdGhlIGNvdW50ZXIuDQogICAgICovDQogICAgZnVuIGNhcHR1cmVzQmV0d2VlbihzdGFydE1zSW5jbHVzaXZlOiBMb25nLCBlbmRNc0V4Y2x1c2l2ZTogTG9uZyk6IExpc3Q8Q2FwdHVyZT4gew0KICAgICAgICB2YWwgY2FwdHVyZXMgPSBtdXRhYmxlTGlzdE9mPENhcHR1cmU+KCkNCiAgICAgICAgcmVhZGFibGVEYXRhYmFzZS5xdWVyeSgNCiAgICAgICAgICAgICJjYXB0dXJlcyIsDQogICAgICAgICAgICBDQVBUVVJFX0NPTFVNTlMsDQogICAgICAgICAgICAiZXBvY2hfbXMgPj0gPyBBTkQgZXBvY2hfbXMgPCA/IiwNCiAgICAgICAgICAgIGFycmF5T2Yoc3RhcnRNc0luY2x1c2l2ZS50b1N0cmluZygpLCBlbmRNc0V4Y2x1c2l2ZS50b1N0cmluZygpKSwNCiAgICAgICAgICAgIG51bGwsDQogICAgICAgICAgICBudWxsLA0KICAgICAgICAgICAgImVwb2NoX21zIERFU0MsIGlkIERFU0MiLA0KICAgICAgICApLnVzZSB7IGN1cnNvciAtPg0KICAgICAgICAgICAgd2hpbGUgKGN1cnNvci5tb3ZlVG9OZXh0KCkpIHsNCiAgICAgICAgICAgICAgICBjYXB0dXJlcyArPSBjdXJzb3IudG9DYXB0dXJlKCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gY2FwdHVyZXMNCiAgICB9DQoNCiAgICAvKiogU3RvcmVzIHRoZSBvd25lcidzIGNsYXNzaWZpY2F0aW9uLCBvciBjbGVhcnMgaXQgd2hlbiBbdmVyZGljdF0gaXMgbnVsbC4gKi8NCiAgICBmdW4gc2V0VmVyZGljdChpZDogTG9uZywgdmVyZGljdDogVmVyZGljdD8pIHsNCiAgICAgICAgdmFsIHZhbHVlcyA9IENvbnRlbnRWYWx1ZXMoKS5hcHBseSB7DQogICAgICAgICAgICBpZiAodmVyZGljdCA9PSBudWxsKSBwdXROdWxsKCJ2ZXJkaWN0IikgZWxzZSBwdXQoInZlcmRpY3QiLCB2ZXJkaWN0LndpcmUpDQogICAgICAgIH0NCiAgICAgICAgd3JpdGFibGVEYXRhYmFzZS51cGRhdGUoImNhcHR1cmVzIiwgdmFsdWVzLCAiaWQgPSA/IiwgYXJyYXlPZihpZC50b1N0cmluZygpKSkNCiAgICB9DQoNCiAgICAvKiogVHJ1ZSB3aGVuIGFuIGlkZW50aWNhbCBjYXB0dXJlIGlzIGFscmVhZHkgc3RvcmVkLCB3aXRoIG5vIHRpbWUgd2luZG93LiAqLw0KICAgIGZ1biBoYXNFeGFjdChwYWNrYWdlTmFtZTogU3RyaW5nLCB0aXRsZTogU3RyaW5nLCBib2R5OiBTdHJpbmcsIGVwb2NoTXM6IExvbmcpOiBCb29sZWFuID0NCiAgICAgICAgcmVhZGFibGVEYXRhYmFzZS5yYXdRdWVyeSgNCiAgICAgICAgICAgICJTRUxFQ1QgMSBGUk9NIGNhcHR1cmVzIFdIRVJFIGBwYWNrYWdlYCA9ID8gQU5EIHRpdGxlID0gPyBBTkQgYm9keSA9ID8gQU5EIGVwb2NoX21zID0gPyBMSU1JVCAxIiwNCiAgICAgICAgICAgIGFycmF5T2YocGFja2FnZU5hbWUsIHRpdGxlLCBib2R5LCBlcG9jaE1zLnRvU3RyaW5nKCkpLA0KICAgICAgICApLnVzZSB7IGN1cnNvciAtPiBjdXJzb3IubW92ZVRvRmlyc3QoKSB9DQoNCiAgICAvKioNCiAgICAgKiBNZXJnZXMgYSBwYXJzZWQgYmFja3VwIGludG8gdGhlIHRhYmxlLiBJZGVudGljYWwgcm93cyBhbHJlYWR5IHByZXNlbnQgYXJlDQogICAgICogc2tpcHBlZCwgbmV2ZXIgb3ZlcndyaXR0ZW47IHRoZSB2ZXJkaWN0IHRyYXZlbHMgd2l0aCB0aGUgcm93Lg0KICAgICAqLw0KICAgIGZ1biBpbXBvcnRDYXB0dXJlcyhjYXB0dXJlczogTGlzdDxDYXB0dXJlPik6IEltcG9ydFN1bW1hcnkgew0KICAgICAgICB2YXIgaW1wb3J0ZWQgPSAwDQogICAgICAgIHZhciBza2lwcGVkID0gMA0KICAgICAgICB2YWwgZGIgPSB3cml0YWJsZURhdGFiYXNlDQogICAgICAgIGRiLmJlZ2luVHJhbnNhY3Rpb24oKQ0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgZm9yIChjYXB0dXJlIGluIGNhcHR1cmVzKSB7DQogICAgICAgICAgICAgICAgaWYgKGhhc0V4YWN0KGNhcHR1cmUucGFja2FnZU5hbWUsIGNhcHR1cmUudGl0bGUsIGNhcHR1cmUuYm9keSwgY2FwdHVyZS5lcG9jaE1zKSkgew0KICAgICAgICAgICAgICAgICAgICBza2lwcGVkKysNCiAgICAgICAgICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgdmFsIGlkID0gaW5zZXJ0Q2FwdHVyZSgNCiAgICAgICAgICAgICAgICAgICAgY2FwdHVyZS5wYWNrYWdlTmFtZSwNCiAgICAgICAgICAgICAgICAgICAgY2FwdHVyZS5hcHAsDQogICAgICAgICAgICAgICAgICAgIGNhcHR1cmUudGl0bGUsDQogICAgICAgICAgICAgICAgICAgIGNhcHR1cmUuYm9keSwNCiAgICAgICAgICAgICAgICAgICAgY2FwdHVyZS5lcG9jaE1zLA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICBpZiAoaWQgPCAwKSB7DQogICAgICAgICAgICAgICAgICAgIHNraXBwZWQrKw0KICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIGltcG9ydGVkKysNCiAgICAgICAgICAgICAgICAgICAgY2FwdHVyZS52ZXJkaWN0Py5sZXQgeyBzZXRWZXJkaWN0KGlkLCBpdCkgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGRiLnNldFRyYW5zYWN0aW9uU3VjY2Vzc2Z1bCgpDQogICAgICAgIH0gZmluYWxseSB7DQogICAgICAgICAgICBkYi5lbmRUcmFuc2FjdGlvbigpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIEltcG9ydFN1bW1hcnkoaW1wb3J0ZWQsIHNraXBwZWQsIDApDQogICAgfQ0KDQogICAgZnVuIGNsZWFyKCkgew0KICAgICAgICB3cml0YWJsZURhdGFiYXNlLmRlbGV0ZSgiY2FwdHVyZXMiLCBudWxsLCBudWxsKQ0KICAgIH0NCg0KICAgIGNvbXBhbmlvbiBvYmplY3Qgew0KICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBEQl9OQU1FID0gInFyX2xpYnJlLmRiIg0KICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBEQl9WRVJTSU9OID0gMw0KICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX0xJTUlUID0gNTAwDQoNCiAgICAgICAgcHJpdmF0ZSB2YWwgQ0FQVFVSRV9DT0xVTU5TID0gYXJyYXlPZigNCiAgICAgICAgICAgICJpZCIsDQogICAgICAgICAgICAiYHBhY2thZ2VgIiwNCiAgICAgICAgICAgICJhcHAiLA0KICAgICAgICAgICAgInRpdGxlIiwNCiAgICAgICAgICAgICJib2R5IiwNCiAgICAgICAgICAgICJlcG9jaF9tcyIsDQogICAgICAgICAgICAidmVyZGljdCIsDQogICAgICAgICkNCiAgICAgICAgcHJpdmF0ZSB2YWwgT1VUQk9YX0NPTFVNTlMgPSBhcnJheU9mKA0KICAgICAgICAgICAgImNhcHR1cmVfaWQiLA0KICAgICAgICAgICAgInByb3ZpZGVyIiwNCiAgICAgICAgICAgICJzb3VyY2VfcGFja2FnZSIsDQogICAgICAgICAgICAiZGlyZWN0aW9uIiwNCiAgICAgICAgICAgICJhbW91bnRfbWlub3IiLA0KICAgICAgICAgICAgImN1cnJlbmN5IiwNCiAgICAgICAgICAgICJyZWZlcmVuY2UiLA0KICAgICAgICAgICAgIm9ic2VydmVkX2F0IiwNCiAgICAgICAgICAgICJmaW5nZXJwcmludCIsDQogICAgICAgICAgICAiaWRlbXBvdGVuY3lfa2V5IiwNCiAgICAgICAgKQ0KICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBSRVRSWV9ERUxBWV9NUyA9IDMwXzAwMEwNCg0KICAgICAgICBAVm9sYXRpbGUNCiAgICAgICAgcHJpdmF0ZSB2YXIgaW5zdGFuY2U6IENhcHR1cmVzRGI/ID0gbnVsbA0KDQogICAgICAgIGZ1biBnZXQoY29udGV4dDogQ29udGV4dCk6IENhcHR1cmVzRGIgPQ0KICAgICAgICAgICAgaW5zdGFuY2UgPzogc3luY2hyb25pemVkKHRoaXMpIHsNCiAgICAgICAgICAgICAgICBpbnN0YW5jZSA/OiBDYXB0dXJlc0RiKGNvbnRleHQuYXBwbGljYXRpb25Db250ZXh0KS5hbHNvIHsgaW5zdGFuY2UgPSBpdCB9DQogICAgICAgICAgICB9DQogICAgfQ0KfQ0KDQpkYXRhIGNsYXNzIFBlbmRpbmdOb3RpZmljYXRpb25PYnNlcnZhdGlvbigNCiAgICB2YWwgY2FwdHVyZUlkOiBMb25nLA0KICAgIHZhbCBwcm92aWRlcjogU3RyaW5nLA0KICAgIHZhbCBzb3VyY2VQYWNrYWdlOiBTdHJpbmcsDQogICAgdmFsIGRpcmVjdGlvbjogU3RyaW5nLA0KICAgIHZhbCBhbW91bnRNaW5vcjogTG9uZz8sDQogICAgdmFsIGN1cnJlbmN5OiBTdHJpbmc/LA0KICAgIHZhbCByZWZlcmVuY2U6IFN0cmluZz8sDQogICAgdmFsIG9ic2VydmVkQXRFcG9jaE1zOiBMb25nLA0KICAgIHZhbCBmaW5nZXJwcmludDogU3RyaW5nLA0KICAgIHZhbCBpZGVtcG90ZW5jeUtleTogU3RyaW5nLA0KKQ0KDQovKiogTWFwcyBvbmUgcm93IHNlbGVjdGVkIHdpdGggdGhlIGNhcHR1cmUgY29sdW1ucyB0byBpdHMgW0NhcHR1cmVdLiAqLw0KcHJpdmF0ZSBmdW4gQ3Vyc29yLnRvQ2FwdHVyZSgpOiBDYXB0dXJlID0gQ2FwdHVyZSgNCiAgICBpZCA9IGdldExvbmcoMCksDQogICAgcGFja2FnZU5hbWUgPSBnZXRTdHJpbmcoMSksDQogICAgYXBwID0gZ2V0U3RyaW5nKDIpLA0KICAgIHRpdGxlID0gZ2V0U3RyaW5nKDMpLA0KICAgIGJvZHkgPSBnZXRTdHJpbmcoNCksDQogICAgZXBvY2hNcyA9IGdldExvbmcoNSksDQogICAgdmVyZGljdCA9IGlmIChpc051bGwoNikpIG51bGwgZWxzZSBWZXJkaWN0LmZyb21XaXJlKGdldFN0cmluZyg2KSksDQopDQoNCnByaXZhdGUgZnVuIEN1cnNvci50b1BlbmRpbmdPYnNlcnZhdGlvbigpOiBQZW5kaW5nTm90aWZpY2F0aW9uT2JzZXJ2YXRpb24gPSBQZW5kaW5nTm90aWZpY2F0aW9uT2JzZXJ2YXRpb24oDQogICAgY2FwdHVyZUlkID0gZ2V0TG9uZygwKSwNCiAgICBwcm92aWRlciA9IGdldFN0cmluZygxKSwNCiAgICBzb3VyY2VQYWNrYWdlID0gZ2V0U3RyaW5nKDIpLA0KICAgIGRpcmVjdGlvbiA9IGdldFN0cmluZygzKSwNCiAgICBhbW91bnRNaW5vciA9IGlmIChpc051bGwoNCkpIG51bGwgZWxzZSBnZXRMb25nKDQpLA0KICAgIGN1cnJlbmN5ID0gaWYgKGlzTnVsbCg1KSkgbnVsbCBlbHNlIGdldFN0cmluZyg1KSwNCiAgICByZWZlcmVuY2UgPSBpZiAoaXNOdWxsKDYpKSBudWxsIGVsc2UgZ2V0U3RyaW5nKDYpLA0KICAgIG9ic2VydmVkQXRFcG9jaE1zID0gZ2V0TG9uZyg3KSwNCiAgICBmaW5nZXJwcmludCA9IGdldFN0cmluZyg4KSwNCiAgICBpZGVtcG90ZW5jeUtleSA9IGdldFN0cmluZyg5KSwNCikNCg==
+package co.asssie.qrlibre.data
+
+import android.content.ContentValues
+import android.content.Context
+import android.database.Cursor
+import android.database.sqlite.SQLiteDatabase
+import android.database.sqlite.SQLiteOpenHelper
+
+class CapturesDb private constructor(context: Context) :
+    SQLiteOpenHelper(context, DB_NAME, null, DB_VERSION) {
+
+    override fun onCreate(db: SQLiteDatabase) {
+        db.execSQL(
+            """
+            CREATE TABLE captures(
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                `package` TEXT NOT NULL,
+                app TEXT NOT NULL,
+                title TEXT NOT NULL,
+                body TEXT NOT NULL,
+                epoch_ms INTEGER NOT NULL,
+                verdict TEXT
+            )
+            """.trimIndent(),
+        )
+        createOutboxTable(db)
+        db.execSQL("CREATE INDEX idx_captures_epoch_ms ON captures(epoch_ms DESC)")
+    }
+
+    override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
+        // Version 2 adds the owner's classification. Existing rows keep their
+        // data and get a null verdict; the table is never dropped.
+        if (oldVersion < 2) {
+            db.execSQL("ALTER TABLE captures ADD COLUMN verdict TEXT")
+        }
+        if (oldVersion < 3) {
+            createOutboxTable(db)
+        }
+    }
+
+    private fun createOutboxTable(db: SQLiteDatabase) {
+        db.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS notification_outbox(
+                capture_id INTEGER PRIMARY KEY,
+                provider TEXT NOT NULL,
+                source_package TEXT NOT NULL,
+                direction TEXT NOT NULL,
+                amount_minor INTEGER,
+                currency TEXT,
+                reference TEXT,
+                observed_at INTEGER NOT NULL,
+                fingerprint TEXT NOT NULL UNIQUE,
+                idempotency_key TEXT NOT NULL UNIQUE,
+                state TEXT NOT NULL DEFAULT 'pending',
+                attempts INTEGER NOT NULL DEFAULT 0,
+                last_error TEXT,
+                next_attempt_at INTEGER,
+                FOREIGN KEY(capture_id) REFERENCES captures(id) ON DELETE CASCADE
+            )
+            """.trimIndent(),
+        )
+        db.execSQL("CREATE INDEX IF NOT EXISTS idx_notification_outbox_pending ON notification_outbox(state, next_attempt_at, observed_at)")
+    }
+
+    /** Returns the new row id, or -1 when the insert failed. */
+    fun insertCapture(
+        packageName: String,
+        app: String,
+        title: String,
+        body: String,
+        epochMs: Long,
+    ): Long {
+        val values = ContentValues().apply {
+            put("`package`", packageName)
+            put("app", app)
+            put("title", title)
+            put("body", body)
+            put("epoch_ms", epochMs)
+        }
+        return writableDatabase.insert("captures", null, values)
+    }
+
+    /** Queues parsed facts for authenticated sync; raw notification text never enters this table. */
+    fun enqueueObservation(captureId: Long, observation: NotificationObservation): Boolean {
+        val values = ContentValues().apply {
+            put("capture_id", captureId)
+            put("provider", observation.provider)
+            put("source_package", observation.sourcePackage)
+            put("direction", observation.direction)
+            observation.amountMinor?.let { put("amount_minor", it) } ?: putNull("amount_minor")
+            observation.currency?.let { put("currency", it) } ?: putNull("currency")
+            observation.reference?.let { put("reference", it) } ?: putNull("reference")
+            put("observed_at", observation.observedAtEpochMs)
+            put("fingerprint", observation.fingerprint)
+            put("idempotency_key", observation.idempotencyKey)
+        }
+        return writableDatabase.insertWithOnConflict(
+            "notification_outbox",
+            null,
+            values,
+            SQLiteDatabase.CONFLICT_IGNORE,
+        ) != -1L
+    }
+
+    /** Quarantine pre-enrollment rows; keep the local notification history intact. */
+    fun quarantineUnboundObservations() {
+        writableDatabase.execSQL("UPDATE notification_outbox SET state='rejected', last_error='pre_enrollment', next_attempt_at=NULL WHERE state IN ('pending','retry')")
+    }
+
+    fun pendingNotificationObservations(limit: Int = 25): List<PendingNotificationObservation> {
+        val result = mutableListOf<PendingNotificationObservation>()
+        readableDatabase.query(
+            "notification_outbox",
+            OUTBOX_COLUMNS,
+            "state IN ('pending', 'retry') AND (next_attempt_at IS NULL OR next_attempt_at <= ?)",
+            arrayOf(System.currentTimeMillis().toString()),
+            null,
+            null,
+            "observed_at ASC, capture_id ASC",
+            limit.coerceIn(1, 100).toString(),
+        ).use { cursor ->
+            while (cursor.moveToNext()) {
+                result += cursor.toPendingObservation()
+            }
+        }
+        return result
+    }
+
+    fun markObservationSynced(captureId: Long) {
+        writableDatabase.update(
+            "notification_outbox",
+            ContentValues().apply {
+                put("state", "synced")
+                putNull("last_error")
+                putNull("next_attempt_at")
+            },
+            "capture_id = ?",
+            arrayOf(captureId.toString()),
+        )
+    }
+
+    fun markObservationRetry(captureId: Long, error: String?) {
+        writableDatabase.execSQL(
+            "UPDATE notification_outbox SET state='retry', attempts=attempts+1, last_error=?, next_attempt_at=? WHERE capture_id=?",
+            arrayOf(error?.take(240), System.currentTimeMillis() + RETRY_DELAY_MS, captureId),
+        )
+    }
+
+    fun markObservationRejected(captureId: Long, error: String?) {
+        writableDatabase.update(
+            "notification_outbox",
+            ContentValues().apply {
+                put("state", "rejected")
+                put("last_error", error?.take(240))
+                putNull("next_attempt_at")
+            },
+            "capture_id = ?",
+            arrayOf(captureId.toString()),
+        )
+    }
+
+    /**
+     * True when an identical capture was stored within [windowMs] of
+     * [epochMs]. The listener gets `onNotificationPosted` more than once for a
+     * single post; this guard keeps the second callback from inserting a row.
+     */
+    fun hasRecentDuplicate(
+        packageName: String,
+        title: String,
+        body: String,
+        epochMs: Long,
+        windowMs: Long = 3_000,
+    ): Boolean = readableDatabase.rawQuery(
+        "SELECT 1 FROM captures " +
+            "WHERE `package` = ? AND title = ? AND body = ? " +
+            "AND epoch_ms BETWEEN ? AND ? LIMIT 1",
+        arrayOf(
+            packageName,
+            title,
+            body,
+            (epochMs - windowMs).toString(),
+            (epochMs + windowMs).toString(),
+        ),
+    ).use { cursor -> cursor.moveToFirst() }
+
+    /** Newest first. The history screen keeps a bounded list. */
+    fun recentCaptures(limit: Int = DEFAULT_LIMIT): List<Capture> {
+        val captures = mutableListOf<Capture>()
+        readableDatabase.query(
+            "captures",
+            CAPTURE_COLUMNS,
+            null,
+            null,
+            null,
+            null,
+            "epoch_ms DESC, id DESC",
+            limit.toString(),
+        ).use { cursor ->
+            while (cursor.moveToNext()) {
+                captures += cursor.toCapture()
+            }
+        }
+        return captures
+    }
+
+    /**
+     * Every row in [startMsInclusive, endMsExclusive), newest first, without
+     * the display limit. The history counts today's visible notices from these
+     * rows, so a truncated list can never shrink the counter.
+     */
+    fun capturesBetween(startMsInclusive: Long, endMsExclusive: Long): List<Capture> {
+        val captures = mutableListOf<Capture>()
+        readableDatabase.query(
+            "captures",
+            CAPTURE_COLUMNS,
+            "epoch_ms >= ? AND epoch_ms < ?",
+            arrayOf(startMsInclusive.toString(), endMsExclusive.toString()),
+            null,
+            null,
+            "epoch_ms DESC, id DESC",
+        ).use { cursor ->
+            while (cursor.moveToNext()) {
+                captures += cursor.toCapture()
+            }
+        }
+        return captures
+    }
+
+    /** Stores the owner's classification, or clears it when [verdict] is null. */
+    fun setVerdict(id: Long, verdict: Verdict?) {
+        val values = ContentValues().apply {
+            if (verdict == null) putNull("verdict") else put("verdict", verdict.wire)
+        }
+        writableDatabase.update("captures", values, "id = ?", arrayOf(id.toString()))
+    }
+
+    /** True when an identical capture is already stored, with no time window. */
+    fun hasExact(packageName: String, title: String, body: String, epochMs: Long): Boolean =
+        readableDatabase.rawQuery(
+            "SELECT 1 FROM captures WHERE `package` = ? AND title = ? AND body = ? AND epoch_ms = ? LIMIT 1",
+            arrayOf(packageName, title, body, epochMs.toString()),
+        ).use { cursor -> cursor.moveToFirst() }
+
+    /**
+     * Merges a parsed backup into the table. Identical rows already present are
+     * skipped, never overwritten; the verdict travels with the row.
+     */
+    fun importCaptures(captures: List<Capture>): ImportSummary {
+        var imported = 0
+        var skipped = 0
+        val db = writableDatabase
+        db.beginTransaction()
+        try {
+            for (capture in captures) {
+                if (hasExact(capture.packageName, capture.title, capture.body, capture.epochMs)) {
+                    skipped++
+                    continue
+                }
+                val id = insertCapture(
+                    capture.packageName,
+                    capture.app,
+                    capture.title,
+                    capture.body,
+                    capture.epochMs,
+                )
+                if (id < 0) {
+                    skipped++
+                } else {
+                    imported++
+                    capture.verdict?.let { setVerdict(id, it) }
+                }
+            }
+            db.setTransactionSuccessful()
+        } finally {
+            db.endTransaction()
+        }
+        return ImportSummary(imported, skipped, 0)
+    }
+
+    fun clear() {
+        writableDatabase.delete("captures", null, null)
+    }
+
+    companion object {
+        private const val DB_NAME = "qr_libre.db"
+        private const val DB_VERSION = 3
+        private const val DEFAULT_LIMIT = 500
+
+        private val CAPTURE_COLUMNS = arrayOf(
+            "id",
+            "`package`",
+            "app",
+            "title",
+            "body",
+            "epoch_ms",
+            "verdict",
+        )
+        private val OUTBOX_COLUMNS = arrayOf(
+            "capture_id",
+            "provider",
+            "source_package",
+            "direction",
+            "amount_minor",
+            "currency",
+            "reference",
+            "observed_at",
+            "fingerprint",
+            "idempotency_key",
+        )
+        private const val RETRY_DELAY_MS = 30_000L
+
+        @Volatile
+        private var instance: CapturesDb? = null
+
+        fun get(context: Context): CapturesDb =
+            instance ?: synchronized(this) {
+                instance ?: CapturesDb(context.applicationContext).also { instance = it }
+            }
+    }
+}
+
+data class PendingNotificationObservation(
+    val captureId: Long,
+    val provider: String,
+    val sourcePackage: String,
+    val direction: String,
+    val amountMinor: Long?,
+    val currency: String?,
+    val reference: String?,
+    val observedAtEpochMs: Long,
+    val fingerprint: String,
+    val idempotencyKey: String,
+)
+
+/** Maps one row selected with the capture columns to its [Capture]. */
+private fun Cursor.toCapture(): Capture = Capture(
+    id = getLong(0),
+    packageName = getString(1),
+    app = getString(2),
+    title = getString(3),
+    body = getString(4),
+    epochMs = getLong(5),
+    verdict = if (isNull(6)) null else Verdict.fromWire(getString(6)),
+)
+
+private fun Cursor.toPendingObservation(): PendingNotificationObservation = PendingNotificationObservation(
+    captureId = getLong(0),
+    provider = getString(1),
+    sourcePackage = getString(2),
+    direction = getString(3),
+    amountMinor = if (isNull(4)) null else getLong(4),
+    currency = if (isNull(5)) null else getString(5),
+    reference = if (isNull(6)) null else getString(6),
+    observedAtEpochMs = getLong(7),
+    fingerprint = getString(8),
+    idempotencyKey = getString(9),
+)

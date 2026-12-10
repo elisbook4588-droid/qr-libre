@@ -12,6 +12,8 @@ import co.asssie.qrlibre.data.CaptureEvents
 import co.asssie.qrlibre.data.CapturesDb
 import co.asssie.qrlibre.data.DeviceRole
 import co.asssie.qrlibre.data.EnvaxSyncRunner
+import co.asssie.qrlibre.data.EnvaxDeviceStore
+import co.asssie.qrlibre.data.EnvaxSyncConfigStore
 import co.asssie.qrlibre.data.PairingStore
 import co.asssie.qrlibre.data.SelectedApps
 import co.asssie.qrlibre.data.parsePaymentNotice
@@ -29,6 +31,7 @@ class QrLibreNotificationListener : NotificationListenerService() {
     override fun onListenerConnected() {
         super.onListenerConnected()
         ListenerConnection.onListenerConnected()
+        EnvaxSyncRunner.start(this)
         // A capture phone may already have a role, a QR payload and a peer.
         // This reconciles advertising after a reboot or a rebind.
         try {
@@ -93,7 +96,8 @@ class QrLibreNotificationListener : NotificationListenerService() {
                     null
                 }
                 // General notifications and untrusted/unknown bank notices stay on-device.
-                if (providerVerified && paymentNotice != null) {
+                if (providerVerified && paymentNotice != null &&
+                    EnvaxDeviceStore(this).load() != null && EnvaxSyncConfigStore(this).load() != null) {
                     db.enqueueObservation(
                         rowId,
                         buildNotificationObservation(sourcePackage, title, body, epochMs, paymentNotice),

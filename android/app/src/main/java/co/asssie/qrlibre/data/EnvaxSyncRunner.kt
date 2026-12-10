@@ -1,1 +1,74 @@
-cGFja2FnZSBjby5hc3NzaWUucXJsaWJyZS5kYXRhCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkV4ZWN1dG9ycwoKaW50ZXJuYWwgY2xhc3MgRW52YXhTeW5jQ29uZmlnU3RvcmUoY29udGV4dDogQ29udGV4dCkgewogICAgcHJpdmF0ZSB2YWwgcHJlZnMgPSBjb250ZXh0LmdldFNoYXJlZFByZWZlcmVuY2VzKFBSRUZTLCBDb250ZXh0Lk1PREVfUFJJVkFURSkKCiAgICBmdW4gbG9hZCgpOiBDb25maWc/IHsKICAgICAgICB2YWwgYmFzZVVybCA9IHByZWZzLmdldFN0cmluZyhLRVlfQkFTRV9VUkwsIG51bGwpPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgdmFsIGFub25LZXkgPSBwcmVmcy5nZXRTdHJpbmcoS0VZX0FOT05fS0VZLCBudWxsKT8udHJpbSgpLm9yRW1wdHkoKQogICAgICAgIGlmICghYmFzZVVybC5zdGFydHNXaXRoKCJodHRwczovLyIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fCBhbm9uS2V5LmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gQ29uZmlnKGJhc2VVcmwsIGFub25LZXkpCiAgICB9CgogICAgZnVuIHNhdmUoYmFzZVVybDogU3RyaW5nLCBhbm9uS2V5OiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IGJhc2VVcmwudHJpbSgpLnRyaW1FbmQoJy8nKQogICAgICAgIGlmICghbm9ybWFsaXplZC5zdGFydHNXaXRoKCJodHRwczovLyIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fCBhbm9uS2V5LmlzQmxhbmsoKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgcHJlZnMuZWRpdCgpLnB1dFN0cmluZyhLRVlfQkFTRV9VUkwsIG5vcm1hbGl6ZWQpLnB1dFN0cmluZyhLRVlfQU5PTl9LRVksIGFub25LZXkudHJpbSgpKS5hcHBseSgpCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBkYXRhIGNsYXNzIENvbmZpZyh2YWwgYmFzZVVybDogU3RyaW5nLCB2YWwgYW5vbktleTogU3RyaW5nKQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFBSRUZTID0gImVudmF4X3N5bmNfY29uZmlnIgogICAgICAgIGNvbnN0IHZhbCBLRVlfQkFTRV9VUkwgPSAiYmFzZV91cmwiCiAgICAgICAgY29uc3QgdmFsIEtFWV9BTk9OX0tFWSA9ICJhbm9uX2tleSIKICAgIH0KfQoKLyoqIFNjaGVkdWxlcyBhIGJlc3QtZWZmb3J0IGRyYWluIHdpdGhvdXQgYmxvY2tpbmcgTm90aWZpY2F0aW9uTGlzdGVuZXJTZXJ2aWNlLiAqLwppbnRlcm5hbCBvYmplY3QgRW52YXhTeW5jUnVubmVyIHsKICAgIHByaXZhdGUgdmFsIGV4ZWN1dG9yID0gRXhlY3V0b3JzLm5ld1NpbmdsZVRocmVhZEV4ZWN1dG9yIHsgcnVubmFibGUgLT4KICAgICAgICBUaHJlYWQocnVubmFibGUsICJlbnZheC1zeW5jIikuYXBwbHkgeyBpc0RhZW1vbiA9IHRydWUgfQogICAgfQoKICAgIGZ1biBzdWJtaXQoY29udGV4dDogQ29udGV4dCkgewogICAgICAgIHZhbCBhcHBDb250ZXh0ID0gY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQKICAgICAgICBleGVjdXRvci5leGVjdXRlIHsKICAgICAgICAgICAgdmFsIGNyZWRlbnRpYWxzID0gRW52YXhEZXZpY2VTdG9yZShhcHBDb250ZXh0KS5sb2FkKCkgPzogcmV0dXJuQGV4ZWN1dGUKICAgICAgICAgICAgdmFsIGNvbmZpZyA9IEVudmF4U3luY0NvbmZpZ1N0b3JlKGFwcENvbnRleHQpLmxvYWQoKSA/OiByZXR1cm5AZXhlY3V0ZQogICAgICAgICAgICBFbnZheFN5bmNDb29yZGluYXRvcigKICAgICAgICAgICAgICAgIENhcHR1cmVzRGIuZ2V0KGFwcENvbnRleHQpLAogICAgICAgICAgICAgICAgRW52YXhTeW5jQ2xpZW50KGNvbmZpZy5iYXNlVXJsLCBjb25maWcuYW5vbktleSksCiAgICAgICAgICAgICkuc3luYyhjcmVkZW50aWFscykKICAgICAgICB9CiAgICB9Cn0K
+package co.asssie.qrlibre.data
+
+import android.content.Context
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicBoolean
+import java.net.URI
+
+internal class EnvaxSyncConfigStore(context: Context) {
+    private val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+
+    fun load(): Config? {
+        val baseUrl = prefs.getString(KEY_BASE_URL, null)?.trim().orEmpty()
+        val anonKey = prefs.getString(KEY_ANON_KEY, null)?.trim().orEmpty()
+        if (!validEnvaxEndpoint(baseUrl) || anonKey.isEmpty()) return null
+        return Config(baseUrl, anonKey)
+    }
+
+    fun save(baseUrl: String, anonKey: String): Boolean {
+        val normalized = baseUrl.trim().trimEnd('/')
+        if (!validEnvaxEndpoint(normalized) || anonKey.isBlank()) return false
+        val existing = load()
+        if (existing != null && existing != Config(normalized, anonKey.trim())) return false
+        return prefs.edit().putString(KEY_BASE_URL, normalized).putString(KEY_ANON_KEY, anonKey.trim()).commit()
+    }
+
+    data class Config(val baseUrl: String, val anonKey: String)
+
+    private companion object {
+        const val PREFS = "envax_sync_config"
+        const val KEY_BASE_URL = "base_url"
+        const val KEY_ANON_KEY = "anon_key"
+    }
+}
+
+internal fun validEnvaxEndpoint(url: String): Boolean = runCatching {
+    val uri = URI(url)
+    uri.scheme == "https" && !uri.host.isNullOrBlank() &&
+        uri.userInfo == null && uri.query == null && uri.fragment == null &&
+        (uri.path.isNullOrEmpty() || uri.path == "/")
+}.getOrDefault(false)
+
+/** Retry while the listener/process is alive; every rebind restarts the drain. */
+internal object EnvaxSyncRunner {
+    private val executor = Executors.newSingleThreadScheduledExecutor { runnable ->
+        Thread(runnable, "envax-sync").apply { isDaemon = true }
+    }
+    private val started = AtomicBoolean(false)
+    private val queued = AtomicBoolean(false)
+
+    fun start(context: Context) {
+        val appContext = context.applicationContext
+        if (started.compareAndSet(false, true)) {
+            executor.scheduleWithFixedDelay({ runCatching { drain(appContext) } }, 0, 15, TimeUnit.SECONDS)
+        }
+    }
+    fun submit(context: Context) {
+        val appContext = context.applicationContext
+        start(appContext)
+        if (!queued.compareAndSet(false, true)) return
+        executor.execute {
+            try { runCatching { drain(appContext) } }
+            finally { queued.set(false) }
+        }
+    }
+    private fun drain(context: Context) {
+        val credentials = EnvaxDeviceStore(context).load() ?: return
+        val config = EnvaxSyncConfigStore(context).load() ?: return
+        EnvaxSyncCoordinator(
+            CapturesDb.get(context),
+            EnvaxSyncClient(config.baseUrl, config.anonKey),
+        ).sync(credentials)
+    }
+}
