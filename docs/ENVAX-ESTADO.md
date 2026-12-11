@@ -18,7 +18,7 @@ Base del fork indicada por el historial del producto: `39e5ee10552c4608e343b3c75
 | Lint SQL | PASS | `supabase db lint --workdir backend --local --fail-on error`: “No schema errors found” con migraciones 001–017. |
 | Frontend tests / typecheck | PASS | En `web/`: Vitest 7 archivos / 32 pruebas y `npm run typecheck` PASS. Sin build ni deploy. |
 | PostgREST HTTP local | PASS | `backend/tests/postgrest_smoke.ps1`: 22 comprobaciones con Auth owner/cashier/outsider, permisos, RPCs financieras, cronogramas, anticipos y saldo exacto superior a `Number.MAX_SAFE_INTEGER`. Host/puerto de loopback validados antes de enviar HTTP; claves sólo en memoria. |
-| Android unit tests | PASS | `testFullDebugUnitTest`: 386 tests, 0 fallos, 0 errores, ejecutado con JDK 17. |
+| Android unit tests | PASS | `testFullDebugUnitTest` y `testLiteDebugUnitTest`: 386 tests cada uno, 0 fallos, 0 errores, ejecutados con JDK 17. |
 | Android APK de esta rama | PASS debug / release NOT READY | `assembleFullDebug` PASS. APK local en `release-verified/envax-pay-full-debug-5989ac7.apk`; no es release firmada. |
 | Teléfono Android | BLOCKED | `adb devices -l` no encontró dispositivo conectado; no hay verificación física de notificaciones, TTS, Bluetooth o permisos. |
 | Supabase remoto / cuenta | NOT RUN | No se vinculó ni modificó un proyecto remoto. No se usaron credenciales reales ni datos bancarios. |
