@@ -61,7 +61,7 @@ begin
  select * into o from envax.obligation where workspace_id=p_workspace and id=p_obligation;
  if not found then raise exception 'OBLIGATION_NOT_FOUND'; end if;
  select * into op from envax.operation where workspace_id=p_workspace and id=o.operation_id;
- if not found or o.currency is distinct from c.currency or o.direction is distinct from case when c.direction='in' then 'receivable' else 'payable' end then raise exception 'RECONCILIATION_MISMATCH'; end if;
+ if not found or o.currency is distinct from c.currency or o.direction is distinct from (case when c.direction='in' then 'receivable' else 'payable' end) then raise exception 'RECONCILIATION_MISMATCH'; end if;
  payload:=jsonb_build_object('candidate',p_candidate,'obligation',p_obligation,'method',p_method);
  select * into v_existing from envax.reconciliation where workspace_id=p_workspace and idempotency_key=p_key;
  if found then
@@ -125,3 +125,4 @@ begin
  insert into envax.audit_event(workspace_id,actor_id,action,entity_id) values(p_workspace,auth.uid(),'reconciliation.reviewed',p_reconciliation);
 end $$;
 commit;
+
