@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "build": "vite build",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
@@ -25,3 +26,4 @@
     "jsdom": "^25.0.1"
   }
 }
+
