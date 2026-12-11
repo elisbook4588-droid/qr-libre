@@ -1,1 +1,113 @@
-LS0gRU5WQVggUGF5IG1pZ3JhdGlvbiAxMTogcHJpdmFjeS1zY29wZWQgbW9udGhseSBleHBlbnNlIGJ1ZGdldHMuCmJlZ2luOwoKY3JlYXRlIHRhYmxlIGVudmF4LmJ1ZGdldCAoCiB3b3Jrc3BhY2VfaWQgdXVpZCBub3QgbnVsbCByZWZlcmVuY2VzIGVudmF4LndvcmtzcGFjZShpZCksCiBpZCB1dWlkIG5vdCBudWxsIGRlZmF1bHQgZ2VuX3JhbmRvbV91dWlkKCksCiBjYXRlZ29yeV9pZCB1dWlkIG5vdCBudWxsLAogbW9udGhfc3RhcnQgZGF0ZSBub3QgbnVsbCBjaGVjayhleHRyYWN0KGRheSBmcm9tIG1vbnRoX3N0YXJ0KT0xKSwKIGN1cnJlbmN5IHRleHQgbm90IG51bGwgY2hlY2soY3VycmVuY3kgfiAnXltBLVpdezN9JCcpLAogbGltaXRfbWlub3IgYmlnaW50IG5vdCBudWxsIGNoZWNrKGxpbWl0X21pbm9yPjApLAogY3JlYXRlZF9ieSB1dWlkIG5vdCBudWxsIHJlZmVyZW5jZXMgYXV0aC51c2VycyhpZCksCiBjcmVhdGVkX2F0IHRpbWVzdGFtcHR6IG5vdCBudWxsIGRlZmF1bHQgY2xvY2tfdGltZXN0YW1wKCksCiB1cGRhdGVkX2J5IHV1aWQgbm90IG51bGwgcmVmZXJlbmNlcyBhdXRoLnVzZXJzKGlkKSwKIHVwZGF0ZWRfYXQgdGltZXN0YW1wdHogbm90IG51bGwgZGVmYXVsdCBjbG9ja190aW1lc3RhbXAoKSwKIGlkZW1wb3RlbmN5X2tleSB1dWlkIG5vdCBudWxsLAogcmVxdWVzdF9wYXlsb2FkIGpzb25iIG5vdCBudWxsLAogcHJpbWFyeSBrZXkod29ya3NwYWNlX2lkLGlkKSwKIHVuaXF1ZSh3b3Jrc3BhY2VfaWQsaWRlbXBvdGVuY3lfa2V5KSwKIHVuaXF1ZSh3b3Jrc3BhY2VfaWQsY2F0ZWdvcnlfaWQsbW9udGhfc3RhcnQsY3VycmVuY3kpLAogZm9yZWlnbiBrZXkod29ya3NwYWNlX2lkLGNhdGVnb3J5X2lkKSByZWZlcmVuY2VzIGVudmF4LmNhdGVnb3J5KHdvcmtzcGFjZV9pZCxpZCkKKTsKY3JlYXRlIGluZGV4IGJ1ZGdldF9ieV9tb250aCBvbiBlbnZheC5idWRnZXQod29ya3NwYWNlX2lkLG1vbnRoX3N0YXJ0IGRlc2MsY2F0ZWdvcnlfaWQpOwphbHRlciB0YWJsZSBlbnZheC5idWRnZXQgZW5hYmxlIHJvdyBsZXZlbCBzZWN1cml0eTsKcmV2b2tlIGFsbCBvbiBlbnZheC5idWRnZXQgZnJvbSBwdWJsaWMsYW5vbixhdXRoZW50aWNhdGVkOwoKY3JlYXRlIGZ1bmN0aW9uIHB1YmxpYy5lbnZheF9jcmVhdGVfYnVkZ2V0KAogcF93b3Jrc3BhY2UgdXVpZCxwX2NhdGVnb3J5IHV1aWQscF9tb250aCBkYXRlLHBfYW1vdW50IGJpZ2ludCxwX2N1cnJlbmN5IHRleHQscF9rZXkgdXVpZAopIHJldHVybnMgdXVpZCBsYW5ndWFnZSBwbHBnc3FsIHNlY3VyaXR5IGRlZmluZXIgc2V0IHNlYXJjaF9wYXRoPScnIGFzICQkCmRlY2xhcmUgdl9pZCB1dWlkOyB…362 tokens truncated…GVuIHJhaXNlIGV4Y2VwdGlvbiAnQlVER0VUX0NBVEVHT1JZX05PVF9FWFBFTlNFJzsgZW5kIGlmOwogdl9wYXlsb2FkOj1qc29uYl9idWlsZF9vYmplY3QoJ2NhdGVnb3J5X2lkJyxwX2NhdGVnb3J5LCdtb250aF9zdGFydCcscF9tb250aCwnbGltaXRfbWlub3InLHBfYW1vdW50LCdjdXJyZW5jeScscF9jdXJyZW5jeSk7CiBzZWxlY3QgKiBpbnRvIHZfZXhpc3RpbmcgZnJvbSBlbnZheC5idWRnZXQgYiB3aGVyZSBiLndvcmtzcGFjZV9pZD1wX3dvcmtzcGFjZSBhbmQgYi5pZGVtcG90ZW5jeV9rZXk9cF9rZXk7CiBpZiBmb3VuZCB0aGVuCiAgaWYgdl9leGlzdGluZy5yZXF1ZXN0X3BheWxvYWQgaXMgZGlzdGluY3QgZnJvbSB2X3BheWxvYWQgb3Igdl9leGlzdGluZy5jcmVhdGVkX2J5IGlzIGRpc3RpbmN0IGZyb20gYXV0aC51aWQoKSB0aGVuCiAgIHJhaXNlIGV4Y2VwdGlvbiAnSURFTVBPVEVOQ1lfQ09ORkxJQ1QnOwogIGVuZCBpZjsKICByZXR1cm4gdl9leGlzdGluZy5pZDsKIGVuZCBpZjsKIGlmIGV4aXN0cyhzZWxlY3QgMSBmcm9tIGVudmF4LmJ1ZGdldCBiIHdoZXJlIGIud29ya3NwYWNlX2lkPXBfd29ya3NwYWNlIGFuZCBiLmNhdGVnb3J5X2lkPXBfY2F0ZWdvcnkKICBhbmQgYi5tb250aF9zdGFydD1wX21vbnRoIGFuZCBiLmN1cnJlbmN5PXBfY3VycmVuY3kpIHRoZW4gcmFpc2UgZXhjZXB0aW9uICdCVURHRVRfTU9OVEhfRVhJU1RTJzsgZW5kIGlmOwogaW5zZXJ0IGludG8gZW52YXguYnVkZ2V0KHdvcmtzcGFjZV9pZCxjYXRlZ29yeV9pZCxtb250aF9zdGFydCxjdXJyZW5jeSxsaW1pdF9taW5vcixjcmVhdGVkX2J5LHVwZGF0ZWRfYnksaWRlbXBvdGVuY3lfa2V5LHJlcXVlc3RfcGF5bG9hZCkKIHZhbHVlcyhwX3dvcmtzcGFjZSxwX2NhdGVnb3J5LHBfbW9udGgscF9jdXJyZW5jeSxwX2Ftb3VudCxhdXRoLnVpZCgpLGF1dGgudWlkKCkscF9rZXksdl9wYXlsb2FkKSByZXR1cm5pbmcgaWQgaW50byB2X2lkOwogaW5zZXJ0IGludG8gZW52YXguYXVkaXRfZXZlbnQod29ya3NwYWNlX2lkLGFjdG9yX2lkLGFjdGlvbixlbnRpdHlfaWQpCiB2YWx1ZXMocF93b3Jrc3BhY2UsYXV0aC51aWQoKSwnYnVkZ2V0LmNyZWF0ZWQnLHZfaWQpOwogcmV0dXJuIHZfaWQ7CmVuZCAkJDsKCmNyZWF0ZSBmdW5jdGlvbiBwdWJsaWMuZW52YXhfdXBkYXRlX2J1ZGdldChwX3dvcmtzcGFjZSB1dWlkLHBfYnVkZ2V0IHV1aWQscF9hbW91bnQgYmlnaW50KQpyZXR1cm5zIHZvaWQgbGFuZ3VhZ2UgcGxwZ3NxbCBzZWN1cml0eSBkZWZpbmVyIHNldCBzZWFyY2hfcGF0aD0nJyBhcyAkJApkZWNsYXJlIHZfY291bnQgaW50ZWdlcjsgdl9pZCB1dWlkOwpiZWdpbgogaWYgYXV0aC51aWQoKSBpcyBudWxsIG9yIHBfd29ya3NwYWNlIGlzIG51bGwgb3IgcF9idWRnZXQgaXMgbnVsbCBvciBwX2Ftb3VudCBpcyBudWxsIG9yIHBfYW1vdW50PD0wIHRoZW4KICByYWlzZSBleGNlcHRpb24gJ0lOVkFMSURfQlVER0VUJzsKIGVuZCBpZjsKIGlmIG5vdCBjb2FsZXNjZShlbnZheC5yb2xlX2luKHBfd29ya3NwYWNlKSBpbiAoJ293bmVyJywnYWRtaW4nKSxmYWxzZSkgdGhlbiByYWlzZSBleGNlcHRpb24gJ0ZPUkJJRERFTic7IGVuZCBpZjsKIHBlcmZvcm0gMSBmcm9tIGVudmF4LndvcmtzcGFjZSB3IHdoZXJlIHcuaWQ9cF93b3Jrc3BhY2UgZm9yIHVwZGF0ZTsKIGlmIG5vdCBmb3VuZCBvciBub3QgY29hbGVzY2UoZW52YXgucm9sZV9pbihwX3dvcmtzcGFjZSkgaW4gKCdvd25lcicsJ2FkbWluJyksZmFsc2UpIHRoZW4gcmFpc2UgZXhjZXB0aW9uICdGT1JCSURERU4nOyBlbmQgaWY7CiB1cGRhdGUgZW52YXguYnVkZ2V0IGIgc2V0IGxpbWl0X21pbm9yPXBfYW1vdW50LHVwZGF0ZWRfYnk9YXV0aC51aWQoKSx1cGRhdGVkX2F0PWNsb2NrX3RpbWVzdGFtcCgpCiB3aGVyZSBiLndvcmtzcGFjZV9pZD1wX3dvcmtzcGFjZSBhbmQgYi5pZD1wX2J1ZGdldCByZXR1cm5pbmcgYi5pZCBpbnRvIHZfaWQ7CiBnZXQgZGlhZ25vc3RpY3Mgdl9jb3VudD1yb3dfY291bnQ7CiBpZiB2X2NvdW50PTAgdGhlbiByYWlzZSBleGNlcHRpb24gJ0JVREdFVF9OT1RfRk9VTkQnOyBlbmQgaWY7CiBpbnNlcnQgaW50byBlbnZheC5hdWRpdF9ldmVudCh3b3Jrc3BhY2VfaWQsYWN0b3JfaWQsYWN0aW9uLGVudGl0eV9pZCkKIHZhbHVlcyhwX3dvcmtzcGFjZSxhdXRoLnVpZCgpLCdidWRnZXQudXBkYXRlZCcsdl9pZCk7CmVuZCAkJDsKCmNyZWF0ZSBmdW5jdGlvbiBwdWJsaWMuZW52YXhfbGlzdF9idWRnZXRzKHBfd29ya3NwYWNlIHV1aWQpCnJldHVybnMgdGFibGUoYnVkZ2V0X2lkIHV1aWQsY2F0ZWdvcnlfaWQgdXVpZCxjYXRlZ29yeV9uYW1lIHRleHQsbW9udGhfc3RhcnQgZGF0ZSxjdXJyZW5jeSB0ZXh0LAogbGltaXRfbWlub3IgYmlnaW50LGFjdHVhbF9taW5vciBudW1lcmljLHJlbWFpbmluZ19taW5vciBudW1lcmljLGNyZWF0ZWRfYXQgdGltZXN0YW1wdHosdXBkYXRlZF9hdCB0aW1lc3RhbXB0eikKbGFuZ3VhZ2UgcGxwZ3NxbCBzdGFibGUgc2VjdXJpdHkgZGVmaW5lciBzZXQgc2VhcmNoX3BhdGg9JycgYXMgJCQKYmVnaW4KIGlmIGF1dGgudWlkKCkgaXMgbnVsbCBvciBub3QgY29hbGVzY2UoZW52YXgucm9sZV9pbihwX3dvcmtzcGFjZSkgaW4gKCdvd25lcicsJ2FkbWluJyksZmFsc2UpIHRoZW4gcmFpc2UgZXhjZXB0aW9uICdGT1JCSURERU4nOyBlbmQgaWY7CiByZXR1cm4gcXVlcnkKIHNlbGVjdCBiLmlkLGIuY2F0ZWdvcnlfaWQsYy5uYW1lLGIubW9udGhfc3RhcnQsYi5jdXJyZW5jeSxiLmxpbWl0X21pbm9yLAogIGNvYWxlc2NlKGFjdHVhbC5hbW91bnQsMCksYi5saW1pdF9taW5vci1jb2FsZXNjZShhY3R1YWwuYW1vdW50LDApLGIuY3JlYXRlZF9hdCxiLnVwZGF0ZWRfYXQKIGZyb20gZW52YXguYnVkZ2V0IGIgam9pbiBlbnZheC5jYXRlZ29yeSBjIG9uIGMud29ya3NwYWNlX2lkPWIud29ya3NwYWNlX2lkIGFuZCBjLmlkPWIuY2F0ZWdvcnlfaWQKIGxlZnQgam9pbiBsYXRlcmFsICgKICBzZWxlY3Qgc3VtKHAuYW1vdW50X21pbm9yLWNvYWxlc2NlKHJldmVyc2VkLmFtb3VudCwwKSkgYXMgYW1vdW50CiAgZnJvbSBlbnZheC5wYXltZW50IHAKICBsZWZ0IGpvaW4gbGF0ZXJhbCAoCiAgIHNlbGVjdCBzdW0oci5hbW91bnRfbWlub3IpIGFzIGFtb3VudCBmcm9tIGVudmF4LnBheW1lbnRfcmV2ZXJzYWwgcgogICB3aGVyZSByLndvcmtzcGFjZV9pZD1wLndvcmtzcGFjZV9pZCBhbmQgci5wYXltZW50X2lkPXAuaWQKICApIHJldmVyc2VkIG9uIHRydWUKICB3aGVyZSBwLndvcmtzcGFjZV9pZD1iLndvcmtzcGFjZV9pZCBhbmQgcC5jYXRlZ29yeV9pZD1iLmNhdGVnb3J5X2lkIGFuZCBwLmRpcmVjdGlvbj0nb3V0JwogICBhbmQgcC5jdXJyZW5jeT1iLmN1cnJlbmN5CiAgIGFuZCBwLm9jY3VycmVkX2F0ID49IChiLm1vbnRoX3N0YXJ0Ojp0aW1lc3RhbXAgYXQgdGltZSB6b25lICdBbWVyaWNhL0JvZ290YScpCiAgIGFuZCBwLm9jY3VycmVkX2F0IDwgKChiLm1vbnRoX3N0YXJ0K2ludGVydmFsICcxIG1vbnRoJyk6OnRpbWVzdGFtcCBhdCB0aW1lIHpvbmUgJ0FtZXJpY2EvQm9nb3RhJykKICkgYWN0dWFsIG9uIHRydWUKIHdoZXJlIGIud29ya3NwYWNlX2lkPXBfd29ya3NwYWNlCiBvcmRlciBieSBiLm1vbnRoX3N0YXJ0IGRlc2MsbG93ZXIoYy5uYW1lKSxiLmN1cnJlbmN5OwplbmQgJCQ7CgpyZXZva2UgZXhlY3V0ZSBvbiBmdW5jdGlvbiBwdWJsaWMuZW52YXhfY3JlYXRlX2J1ZGdldCh1dWlkLHV1aWQsZGF0ZSxiaWdpbnQsdGV4dCx1dWlkKSwKIHB1YmxpYy5lbnZheF91cGRhdGVfYnVkZ2V0KHV1aWQsdXVpZCxiaWdpbnQpLHB1YmxpYy5lbnZheF9saXN0X2J1ZGdldHModXVpZCkgZnJvbSBwdWJsaWMsYW5vbixhdXRoZW50aWNhdGVkOwpncmFudCBleGVjdXRlIG9uIGZ1bmN0aW9uIHB1YmxpYy5lbnZheF9jcmVhdGVfYnVkZ2V0KHV1aWQsdXVpZCxkYXRlLGJpZ2ludCx0ZXh0LHV1aWQpLAogcHVibGljLmVudmF4X3VwZGF0ZV9idWRnZXQodXVpZCx1dWlkLGJpZ2ludCkscHVibGljLmVudmF4X2xpc3RfYnVkZ2V0cyh1dWlkKSB0byBhdXRoZW50aWNhdGVkOwoKY29tbWl0Owo=
+-- ENVAX Pay migration 11: privacy-scoped monthly expense budgets.
+begin;
+
+create table envax.budget (
+ workspace_id uuid not null references envax.workspace(id),
+ id uuid not null default gen_random_uuid(),
+ category_id uuid not null,
+ month_start date not null check(extract(day from month_start)=1),
+ currency text not null check(currency ~ '^[A-Z]{3}$'),
+ limit_minor bigint not null check(limit_minor>0),
+ created_by uuid not null references auth.users(id),
+ created_at timestamptz not null default clock_timestamp(),
+ updated_by uuid not null references auth.users(id),
+ updated_at timestamptz not null default clock_timestamp(),
+ idempotency_key uuid not null,
+ request_payload jsonb not null,
+ primary key(workspace_id,id),
+ unique(workspace_id,idempotency_key),
+ unique(workspace_id,category_id,month_start,currency),
+ foreign key(workspace_id,category_id) references envax.category(workspace_id,id)
+);
+create index budget_by_month on envax.budget(workspace_id,month_start desc,category_id);
+alter table envax.budget enable row level security;
+revoke all on envax.budget from public,anon,authenticated;
+
+create function public.envax_create_budget(
+ p_workspace uuid,p_category uuid,p_month date,p_amount bigint,p_currency text,p_key uuid
+) returns uuid language plpgsql security definer set search_path='' as $$
+declare v_id uuid; v_existing envax.budget%rowtype; v_payload jsonb; v_direction text;
+begin
+ if auth.uid() is null or p_workspace is null or p_category is null or p_month is null
+  or p_amount is null or p_amount<=0 or p_currency is null or p_currency !~ '^[A-Z]{3}$' or p_key is null
+  or extract(day from p_month)<>1 then raise exception 'INVALID_BUDGET'; end if;
+ if not coalesce(envax.role_in(p_workspace) in ('owner','admin'),false) then raise exception 'FORBIDDEN'; end if;
+ perform 1 from envax.workspace w where w.id=p_workspace for update;
+ if not found or not coalesce(envax.role_in(p_workspace) in ('owner','admin'),false) then raise exception 'FORBIDDEN'; end if;
+ select c.direction into v_direction from envax.category c
+ where c.workspace_id=p_workspace and c.id=p_category and c.active;
+ if not found then
+  if exists(select 1 from envax.category c where c.workspace_id=p_workspace and c.id=p_category) then
+   raise exception 'CATEGORY_INACTIVE';
+  end if;
+  raise exception foreign_key_violation using message='CATEGORY_NOT_FOUND';
+ end if;
+ if v_direction not in ('expense','both') then raise exception 'BUDGET_CATEGORY_NOT_EXPENSE'; end if;
+ v_payload:=jsonb_build_object('category_id',p_category,'month_start',p_month,'limit_minor',p_amount,'currency',p_currency);
+ select * into v_existing from envax.budget b where b.workspace_id=p_workspace and b.idempotency_key=p_key;
+ if found then
+  if v_existing.request_payload is distinct from v_payload or v_existing.created_by is distinct from auth.uid() then
+   raise exception 'IDEMPOTENCY_CONFLICT';
+  end if;
+  return v_existing.id;
+ end if;
+ if exists(select 1 from envax.budget b where b.workspace_id=p_workspace and b.category_id=p_category
+  and b.month_start=p_month and b.currency=p_currency) then raise exception 'BUDGET_MONTH_EXISTS'; end if;
+ insert into envax.budget(workspace_id,category_id,month_start,currency,limit_minor,created_by,updated_by,idempotency_key,request_payload)
+ values(p_workspace,p_category,p_month,p_currency,p_amount,auth.uid(),auth.uid(),p_key,v_payload) returning id into v_id;
+ insert into envax.audit_event(workspace_id,actor_id,action,entity_id)
+ values(p_workspace,auth.uid(),'budget.created',v_id);
+ return v_id;
+end $$;
+
+create function public.envax_update_budget(p_workspace uuid,p_budget uuid,p_amount bigint)
+returns void language plpgsql security definer set search_path='' as $$
+declare v_count integer; v_id uuid;
+begin
+ if auth.uid() is null or p_workspace is null or p_budget is null or p_amount is null or p_amount<=0 then
+  raise exception 'INVALID_BUDGET';
+ end if;
+ if not coalesce(envax.role_in(p_workspace) in ('owner','admin'),false) then raise exception 'FORBIDDEN'; end if;
+ perform 1 from envax.workspace w where w.id=p_workspace for update;
+ if not found or not coalesce(envax.role_in(p_workspace) in ('owner','admin'),false) then raise exception 'FORBIDDEN'; end if;
+ update envax.budget b set limit_minor=p_amount,updated_by=auth.uid(),updated_at=clock_timestamp()
+ where b.workspace_id=p_workspace and b.id=p_budget returning b.id into v_id;
+ get diagnostics v_count=row_count;
+ if v_count=0 then raise exception 'BUDGET_NOT_FOUND'; end if;
+ insert into envax.audit_event(workspace_id,actor_id,action,entity_id)
+ values(p_workspace,auth.uid(),'budget.updated',v_id);
+end $$;
+
+create function public.envax_list_budgets(p_workspace uuid)
+returns table(budget_id uuid,category_id uuid,category_name text,month_start date,currency text,
+ limit_minor bigint,actual_minor numeric,remaining_minor numeric,created_at timestamptz,updated_at timestamptz)
+language plpgsql stable security definer set search_path='' as $$
+begin
+ if auth.uid() is null or not coalesce(envax.role_in(p_workspace) in ('owner','admin'),false) then raise exception 'FORBIDDEN'; end if;
+ return query
+ select b.id,b.category_id,c.name,b.month_start,b.currency,b.limit_minor,
+  coalesce(actual.amount,0),b.limit_minor-coalesce(actual.amount,0),b.created_at,b.updated_at
+ from envax.budget b join envax.category c on c.workspace_id=b.workspace_id and c.id=b.category_id
+ left join lateral (
+  select sum(p.amount_minor-coalesce(reversed.amount,0)) as amount
+  from envax.payment p
+  left join lateral (
+   select sum(r.amount_minor) as amount from envax.payment_reversal r
+   where r.workspace_id=p.workspace_id and r.payment_id=p.id
+  ) reversed on true
+  where p.workspace_id=b.workspace_id and p.category_id=b.category_id and p.direction='out'
+   and p.currency=b.currency
+   and p.occurred_at >= (b.month_start::timestamp at time zone 'America/Bogota')
+   and p.occurred_at < ((b.month_start+interval '1 month')::timestamp at time zone 'America/Bogota')
+ ) actual on true
+ where b.workspace_id=p_workspace
+ order by b.month_start desc,lower(c.name),b.currency;
+end $$;
+
+revoke execute on function public.envax_create_budget(uuid,uuid,date,bigint,text,uuid),
+ public.envax_update_budget(uuid,uuid,bigint),public.envax_list_budgets(uuid) from public,anon,authenticated;
+grant execute on function public.envax_create_budget(uuid,uuid,date,bigint,text,uuid),
+ public.envax_update_budget(uuid,uuid,bigint),public.envax_list_budgets(uuid) to authenticated;
+
+commit;
+
