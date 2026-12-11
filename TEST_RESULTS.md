@@ -5,7 +5,7 @@
 | Suite | Comando | Resultado |
 |---|---|---|
 | Web typecheck | `npm.cmd run typecheck` desde `web` | PASS |
-| Web unit/integration | `npm.cmd test` desde `web` | PASS: 7 archivos / 32 tests |
+| Web unit/integration | `npm.cmd test` desde `web` | PASS actual: 7 archivos / 32 tests; requirió ejecución fuera del sandbox por un `esbuild` Access Denied del entorno |
 | Android full | `testFullDebugUnitTest` | PASS: 386 tests |
 | Android lite | `testLiteDebugUnitTest` | PASS: 386 tests |
 | Android debug | `assembleFullDebug` | PASS histórico |
