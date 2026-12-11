@@ -1,9 +1,9 @@
 # ENVAX Pay — estado de desarrollo
 
-- Última actualización: 2026-12-08
+- Última actualización: 2026-12-10
 - Repositorio: https://github.com/elisbook4588-droid/qr-libre
-- Rama local: `envax-pay/development` (seguimiento remoto configurado; no se hizo push)
-Commit local anterior a esta iteración: `1c16139` (precisión monetaria). Ninguno fue publicado ni enviado al remoto.
+- Rama local: `envax-pay/chatgpt-p0-sync`
+Rama piloto remota: `envax-pay/chatgpt-p0-sync`. Último commit remoto verificado: `4490293016697edf7f50dc6b87d5e598f5825b20`.
 Base del fork indicada por el historial del producto: `39e5ee10552c4608e343b3c754fe35d2175a0378`.
 
 ## Gates verificados en este entorno
@@ -18,15 +18,15 @@ Base del fork indicada por el historial del producto: `39e5ee10552c4608e343b3c75
 | Lint SQL | PASS | `supabase db lint --workdir backend --local --fail-on error`: “No schema errors found” con migraciones 001–017. |
 | Frontend tests / typecheck | PASS | En `web/`: Vitest 7 archivos / 32 pruebas y `npm run typecheck` PASS. Sin build ni deploy. |
 | PostgREST HTTP local | PASS | `backend/tests/postgrest_smoke.ps1`: 22 comprobaciones con Auth owner/cashier/outsider, permisos, RPCs financieras, cronogramas, anticipos y saldo exacto superior a `Number.MAX_SAFE_INTEGER`. Host/puerto de loopback validados antes de enviar HTTP; claves sólo en memoria. |
-| Android unit tests | PASS de referencia; cambios actuales NOT RUN | `testFullDebugUnitTest` pasó antes de los cambios actuales: 379 tests, 0 fallos, 0 errores, 0 omitidos. El cambio de aislamiento full/Lite requiere ejecutar nuevamente `testFullUnitTest` y `testLiteUnitTest`; no se ejecutó por la regla local de no construir después de cambios. |
-| Android APK de esta rama | NOT RUN | No se compiló APK desde `envax-pay/development`. El APK antiguo de `release-verified/` pertenece al checkout previo y no se atribuye a esta rama. |
+| Android unit tests | PASS | `testFullDebugUnitTest`: 386 tests, 0 fallos, 0 errores, ejecutado con JDK 17. |
+| Android APK de esta rama | PASS debug / release NOT READY | `assembleFullDebug` PASS. APK local en `release-verified/envax-pay-full-debug-5989ac7.apk`; no es release firmada. |
 | Teléfono Android | BLOCKED | `adb devices -l` no encontró dispositivo conectado; no hay verificación física de notificaciones, TTS, Bluetooth o permisos. |
 | Supabase remoto / cuenta | NOT RUN | No se vinculó ni modificó un proyecto remoto. No se usaron credenciales reales ni datos bancarios. |
 | Frontend web | PASS parcial | App React/TypeScript en `web/` para registro/ingreso/recuperación, espacios, cuentas, obligaciones, cuotas, operaciones, pagos, aplicación posterior, reversiones sin aplicar, traslados y actividad. No se probó contra un proyecto remoto del propietario. |
 | Aislamiento de llamadas heredadas Android | PASS parcial | La edición full niega operaciones en el transporte compartido y elimina INTERNET, componentes/permisos de email polling; Lite conserva el upstream. Prueba nueva escrita pero NOT RUN; manifiesto fusionado y comportamiento físico no verificados. |
 | APIs HTTP/PostgREST local | PASS | Suite ejecutada contra Supabase local y usuarios sintéticos; cubre auth, permisos y flujos indicados arriba. |
 | Supabase remoto del propietario / Android conectado a backend propio | BLOCKED | No se vinculó ni configuró un proyecto Supabase del usuario ni se incluyó URL/clave ficticia en cliente. |
-| Publicación | NOT RUN | No hubo push, release, GitHub Actions ni despliegue. |
+| Publicación | PASS rama piloto / release NOT RUN | La rama piloto está publicada; no se usaron GitHub Actions ni se publicó una APK debug como release. |
 
 ## Implementado en esta iteración local
 
@@ -83,3 +83,4 @@ Base del fork indicada por el historial del producto: `39e5ee10552c4608e343b3c75
 2. Ejecutar `testFullUnitTest` y `testLiteUnitTest` cuando la política de cambios permita correr pruebas Gradle; revisar manifiestos fusionados de ambos sabores.
 3. Seguir el bloque financiero con los módulos pendientes: devoluciones, evidencias, aprobaciones, reportes y sincronización.
 4. Ejecutar QA físico, revisión de seguridad por rol/cuenta y compilar APK únicamente respetando los gates del repositorio.
+
