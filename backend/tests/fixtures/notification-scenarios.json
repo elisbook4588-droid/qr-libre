@@ -1,0 +1,16 @@
+{
+  "environment": "virtual-lab-only",
+  "currency": "COP",
+  "scenarios": [
+    { "id": "nequi-received", "provider": "nequi", "direction": "in", "amount_minor": 18500000, "reference": "A7-45821" },
+    { "id": "bancolombia-sent", "provider": "bancolombia", "direction": "out", "amount_minor": 5000000, "reference": "A2-10001" },
+    { "id": "daviplata-received", "provider": "daviplata", "direction": "in", "amount_minor": 7500000, "reference": "A8-90001" },
+    { "id": "wrong-amount", "provider": "nequi", "direction": "in", "amount_minor": 18500001, "reference": "A7-45821" },
+    { "id": "delayed-notification", "provider": "nequi", "direction": "in", "amount_minor": 18500000, "reference": "A7-45821", "delay_seconds": 180 },
+    { "id": "duplicate-notification", "provider": "nequi", "direction": "in", "amount_minor": 18500000, "reference": "A7-45821", "duplicate": true },
+    { "id": "same-amount-ambiguous", "provider": "nequi", "direction": "in", "amount_minor": 18500000, "reference": "A7-45822", "ambiguous": true },
+    { "id": "offline-retry", "provider": "nequi", "direction": "in", "amount_minor": 18500000, "reference": "A7-45821", "network": "offline_then_online" },
+    { "id": "reused-evidence", "provider": "nequi", "direction": "in", "amount_minor": 18500000, "reference": "A7-45821", "reuse": true }
+  ]
+}
+
