@@ -14,3 +14,8 @@ odd/tasks/*-report.md
 
 # Kotlin compiler scratch
 .kotlin/
+
+# Local validation state and generated release evidence stay outside Git.
+/.p0-sql-validation/
+/release-verified/
+
