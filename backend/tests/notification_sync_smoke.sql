@@ -11,7 +11,7 @@ set local role authenticated;
 do $$
 declare
  w uuid; account_id uuid; obligation_id uuid; device_id uuid; retry_device uuid;
- observation_id uuid; retry_observation uuid; v_candidate_id uuid; reconciliation_id uuid;
+ observation_id uuid; retry_observation uuid; v_candidate_id uuid; v_reconciliation_id uuid;
  evidence_id uuid; token text:=repeat('a',64); request_key uuid:=gen_random_uuid();
  review_key uuid:=gen_random_uuid(); blocked boolean; before_payments bigint; before_obligations bigint; status text; amount text;
 begin
@@ -44,24 +44,24 @@ begin
   raise exception 'OBSERVATION_CREATED_FINANCIAL_RECORD';
  end if;
 
- select r.reconciliation_id into reconciliation_id
+  select r.reconciliation_id into v_reconciliation_id
  from public.envax_propose_reconciliation(w,v_candidate_id,obligation_id,'reference',gen_random_uuid()) r;
- if reconciliation_id is null then raise exception 'RECONCILIATION_NOT_PROPOSED'; end if;
- select r.status into status from public.envax_list_reconciliations(w,50) r where r.reconciliation_id=reconciliation_id;
+  if v_reconciliation_id is null then raise exception 'RECONCILIATION_NOT_PROPOSED'; end if;
+  select r.status into status from public.envax_list_reconciliations(w,50) r where r.reconciliation_id=v_reconciliation_id;
  if status is distinct from 'needs_review' then raise exception 'RECONCILIATION_AUTO_ACCEPTED'; end if;
- if (select confidence from public.envax_list_reconciliations(w,50) r where r.reconciliation_id=reconciliation_id)<>1 then raise exception 'REFERENCE_MATCH_CONFIDENCE_FAILED'; end if;
+  if (select confidence from public.envax_list_reconciliations(w,50) r where r.reconciliation_id=v_reconciliation_id)<>1 then raise exception 'REFERENCE_MATCH_CONFIDENCE_FAILED'; end if;
 
  select e.evidence_id into evidence_id
- from public.envax_attach_evidence(w,v_candidate_id,reconciliation_id,'invoice_a2','private/sync-001.jpg',repeat('c',64),gen_random_uuid()) e;
+  from public.envax_attach_evidence(w,v_candidate_id,v_reconciliation_id,'invoice_a2','private/sync-001.jpg',repeat('c',64),gen_random_uuid()) e;
  if evidence_id is null then raise exception 'EVIDENCE_NOT_ATTACHED'; end if;
- perform public.envax_review_reconciliation(w,reconciliation_id,'operator_accepted','operator reviewed',review_key);
- perform public.envax_review_reconciliation(w,reconciliation_id,'operator_accepted','operator reviewed',review_key);
+  perform public.envax_review_reconciliation(w,v_reconciliation_id,'operator_accepted','operator reviewed',review_key);
+  perform public.envax_review_reconciliation(w,v_reconciliation_id,'operator_accepted','operator reviewed',review_key);
  blocked:=false;
  begin
-  perform public.envax_review_reconciliation(w,reconciliation_id,'rejected','changed decision',review_key);
+   perform public.envax_review_reconciliation(w,v_reconciliation_id,'rejected','changed decision',review_key);
  exception when raise_exception then if sqlerrm<>'IDEMPOTENCY_CONFLICT' then raise; end if; blocked:=true; end;
  if not blocked then raise exception 'REVIEW_CHANGED_PAYLOAD_ALLOWED'; end if;
- select r.status into status from public.envax_list_reconciliations(w,50) r where r.reconciliation_id=reconciliation_id;
+  select r.status into status from public.envax_list_reconciliations(w,50) r where r.reconciliation_id=v_reconciliation_id;
  if status is distinct from 'operator_accepted' then raise exception 'RECONCILIATION_REVIEW_FAILED'; end if;
  if (select c.status from public.envax_list_payment_candidates(w,50) c where c.candidate_id=v_candidate_id) is distinct from 'reconciled' then raise exception 'CANDIDATE_STATUS_FAILED'; end if;
  if (select count(*) from envax.payment where workspace_id=w)<>before_payments then raise exception 'RECONCILIATION_CREATED_PAYMENT'; end if;
@@ -81,3 +81,4 @@ begin
 end $$;
 
 rollback;
+
